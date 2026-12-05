@@ -1,5 +1,7 @@
 # Nagy354.github.io
 
+*Built December 2026*
+
 My portfolio: projects, experience and skills, in English, Indonesian and Japanese.
 
 **Live:** https://nagy354.github.io
