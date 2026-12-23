@@ -3,522 +3,768 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elegan Basyaton Fiihudan (Nagy) · Portfolio</title>
-<meta name="description" content="Elegan Basyaton Fiihudan (Nagy): IoT and embedded engineer, full-stack web. Projects, experience and skills.">
+<title>Elegan Basyaton Fiihudan (Nagy), IoT and embedded engineer</title>
+<meta name="description" content="Portfolio of Elegan Basyaton Fiihudan (Nagy), IoT and embedded engineer from Depok, Indonesia: final project with test results, personal projects, internships and skills.">
 <link rel="canonical" href="https://nagy354.github.io/">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf4">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#151712">
+<meta name="theme-color" content="#1d6f4d">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nagy354.github.io/">
-<meta property="og:title" content="Portfolio: Elegan Basyaton Fiihudan (Nagy)">
-<meta property="og:description" content="IoT &amp; embedded engineer · full-stack web. Projects, experience and skills in English, Indonesian and Japanese.">
+<meta property="og:title" content="Elegan Basyaton Fiihudan (Nagy), IoT and embedded engineer">
+<meta property="og:description" content="Final project with test results, personal projects, internships and skills. In English, Indonesian and Japanese.">
 <meta property="og:image" content="https://nagy354.github.io/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="627">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22%23ffffff%22%20stroke%3D%22%239aa58c%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%280%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%2872%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28144%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28216%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28288%2032%2032%29%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%227%22%20fill%3D%22%23f2c94c%22%20stroke%3D%22%23c9a227%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Elegan Basyaton Fiihudan", "alternateName": "Nagy", "url": "https://nagy354.github.io/", "jobTitle": "IoT and embedded engineer", "email": "mailto:elganegan@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Depok", "addressRegion": "West Java", "addressCountry": "ID"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "IPB University"}, "knowsLanguage": ["id", "en", "ja"], "sameAs": ["https://github.com/Nagy354", "https://www.linkedin.com/in/elegan-bf"]}</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d6f4d'/%3E%3Cpath d='M3 7h26v3H3zm0 7.500h26v3H3zM3 22h26v3H3z' fill='%23d5dad6'/%3E%3Crect x='8' y='3' width='16' height='26' fill='%23171717'/%3E%3Cpath d='M13 3a3 3 0 0 0 6 0z' fill='%231d6f4d'/%3E%3Ccircle cx='11.500' cy='9' r='1.500' fill='%23999'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Elegan Basyaton Fiihudan","alternateName":"Nagy","url":"https://nagy354.github.io/","jobTitle":"IoT and embedded engineer","email":"mailto:elganegan@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Depok","addressRegion":"West Java","addressCountry":"ID"},"alumniOf":{"@type":"CollegeOrUniversity","name":"IPB University"},"knowsLanguage":["id","en","ja"],"sameAs":["https://github.com/Nagy354","https://www.linkedin.com/in/elegan-bf"]}</script>
 <style>
+  /* A component datasheet lying on the 2.54 mm perfboard the final project was built on.
+     Green, pads and row numbers come from the prototype photo; the blue is its battery. */
   :root {
-    --paper: #fbfaf4;
-    --card: #ffffff;
-    --line: #e4e2d5;
-    --ink: #1c1e17;
-    --ink-soft: #5d6455;
-    --grass: #3f7d3a;
-    --grass-deep: #26491f;
-    --grass-pale: #e6efdc;
-    --serif: "Noto Serif JP", Georgia, serif;
-    --sans: "Noto Sans JP", "Segoe UI", system-ui, sans-serif;
+    --board: #1d6f4d; --silk: #eef3ec;
+    --ink: #000; --soft: #4a4a4a; --hair: #9b9b9b; --head: #e3e5e3;
+    --blue: #0b40a8; --red: #c21f26; --chip: #171717; --leg: #d5dad6;
+    --face: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
   }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --paper: #151712; --card: #1d2019; --line: #30342b;
-      --ink: #ecebe2; --ink-soft: #a9ae9f;
-      --grass: #8fc27f; --grass-deep: #b5dba7; --grass-pale: #263022;
-    }
-  }
+  html[lang="ja"] { --face: "BIZ UDPGothic", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--grass); outline-offset: 2px; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.7; font-size: 16px; }
-  a { color: var(--grass-deep); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-  a:hover { color: var(--grass); }
-  img, video { display: block; max-width: 100%; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-
-  /* top bar */
-  .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 56px; }
-  .brand { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
-  .nav { display: flex; gap: 18px; font-size: 0.9rem; }
-  .nav a { color: var(--ink-soft); text-decoration: none; }
-  .nav a:hover { color: var(--ink); }
-  .lang { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; flex-shrink: 0; }
-  .lang button { border: 0; background: none; color: var(--ink-soft); font: 500 0.8rem var(--sans); padding: 5px 11px; cursor: pointer; }
-  .lang button[aria-pressed="true"] { background: var(--grass); color: #fff; }
-
-  /* hero */
-  .hero { padding: 64px 0 40px; }
-  .hero .loc { color: var(--ink-soft); font-size: 0.85rem; letter-spacing: 0.08em; }
-  .hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.25; margin: 8px 0 4px; }
-  .hero h1 small { display: block; font-size: 0.45em; font-weight: 400; color: var(--ink-soft); margin-top: 6px; }
-  .hero .role { font-size: 1.15rem; color: var(--grass-deep); margin: 14px 0 10px; font-weight: 500; }
-  .hero p.lead { max-width: 64ch; color: var(--ink); margin: 0 0 22px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
-  .chip { background: var(--grass-pale); color: var(--grass-deep); border-radius: 999px; padding: 4px 12px; font-size: 0.85rem; font-weight: 500; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 0.9rem; font-weight: 500; }
-  .btn:hover { border-color: var(--grass); color: var(--grass-deep); }
-  .btn.primary { background: var(--grass); border-color: var(--grass); color: #fff; }
-  .btn.primary:hover { background: var(--grass-deep); color: #fff; }
-
-  section { padding: 44px 0; border-top: 1px solid var(--line); }
-  h2 { font-family: var(--serif); font-weight: 600; font-size: 1.6rem; margin: 0 0 6px; }
-  .sub { color: var(--ink-soft); margin: 0 0 26px; }
-
-  /* featured */
-  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-  .feature video { width: 100%; aspect-ratio: 16/9; background: #000; }
-  .feature .body { padding: 24px; }
-  .feature h3 { font-family: var(--serif); font-size: 1.35rem; margin: 0 0 4px; }
-  .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 18px; }
-  .tag { border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; font-size: 0.78rem; color: var(--ink-soft); }
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .two h4 { margin: 0 0 4px; font-size: 0.95rem; color: var(--grass-deep); }
-  .two p { margin: 0 0 14px; }
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0 22px; }
-  .stat { background: var(--grass-pale); border-radius: 10px; padding: 12px 14px; }
-  .stat b { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--grass-deep); line-height: 1.2; }
-  .stat span { font-size: 0.82rem; color: var(--ink-soft); }
-  .gallery { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 10px; margin-bottom: 20px; }
-  .gallery figure { margin: 0; }
-  .gallery img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
-  .gallery img.contain { object-fit: contain; }
-  figcaption { font-size: 0.78rem; color: var(--ink-soft); margin-top: 4px; }
-  .note { font-size: 0.85rem; color: var(--ink-soft); }
-
-  /* project grid */
-  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
-  .card .shot { height: 190px; background: var(--grass-pale); display: flex; align-items: center; justify-content: center; overflow: hidden; }
-  .card .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-  .card .shot .mark { font-family: var(--serif); font-size: 1.6rem; color: var(--grass-deep); text-align: center; padding: 0 16px; }
-  .card .body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
-  .card h3 { font-size: 1.1rem; margin: 0 0 2px; }
-  .card .kind { font-size: 0.8rem; color: var(--grass); font-weight: 500; }
-  .card p { margin: 8px 0 12px; font-size: 0.95rem; }
-  .card .actions { margin-top: auto; display: flex; gap: 14px; font-size: 0.9rem; flex-wrap: wrap; }
-
-  /* experience */
-  .xp { display: grid; grid-template-columns: 150px 1fr; gap: 6px 24px; }
-  .xp .when { color: var(--grass); font-size: 0.9rem; font-weight: 500; padding-top: 2px; }
-  .xp .what { padding-bottom: 22px; }
-  .xp h3 { font-size: 1.05rem; margin: 0; }
-  .xp .org { color: var(--ink-soft); font-size: 0.9rem; }
-  .xp p { margin: 6px 0 0; }
-
-  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 28px; }
-  .skills h4 { margin: 0 0 4px; font-size: 0.95rem; color: var(--grass-deep); }
-  .skills p { margin: 0; }
-  ul.course { padding: 0; margin: 0; list-style: none; columns: 2; column-gap: 28px; }
-  ul.course li { break-inside: avoid; margin-bottom: 8px; }
-  ul.course .y { color: var(--grass); font-size: 0.85rem; margin-right: 8px; }
-
-  footer { border-top: 1px solid var(--line); padding: 36px 0 60px; }
-  footer h2 { margin-bottom: 10px; }
-
-  @media (max-width: 760px) {
-    .nav { display: none; }
-    .two, .grid, .skills { grid-template-columns: 1fr; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .gallery { grid-template-columns: 1fr 1fr; }
-    .gallery figure:first-child { grid-column: 1 / -1; }
-    .xp { grid-template-columns: 1fr; }
-    .xp .what { padding-bottom: 18px; }
-    ul.course { columns: 1; }
-    .hero { padding-top: 40px; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--ink); font: 15px/1.55 var(--face); position: relative;
+    background: var(--board) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Crect x='5' y='5' width='10' height='10' rx='1.500' fill='%23a9bfb0' fill-opacity='.3'/%3E%3Ccircle cx='10' cy='10' r='2.600' fill='%230f3b29'/%3E%3C/svg%3E") 0 0 / 20px 20px;
   }
+  a { color: var(--blue); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid #ffd21f; outline-offset: 2px; }
+  img, video { display: block; max-width: 100%; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 10px; top: 10px; background: #fff; padding: 8px 12px; z-index: 9; }
+
+  /* ---- the board: chip = menu, DIP switch = language ---- */
+  .board { max-width: 1000px; height: 260px; margin: 0 auto; position: relative; color: var(--silk); }
+  .rows { position: absolute; right: 6px; top: 0; bottom: 0; margin: 0; overflow: hidden; font: 9px/20px var(--face); color: var(--silk); opacity: .8; pointer-events: none; white-space: pre; }
+  .chip { position: absolute; z-index: 1; top: 40px; left: 50%; width: 760px; margin-left: -380px; height: 180px; }
+  .chip .body { position: absolute; left: 300px; top: 0; width: 160px; height: 180px; background: var(--chip); color: #a9a9a4; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.35; font-size: 13px; }
+  .chip .body::before { content: ""; position: absolute; top: -1px; left: 67px; width: 26px; height: 13px; border-radius: 0 0 13px 13px; background: #2f2f2f; }
+  .chip .body::after { content: ""; position: absolute; top: 13px; left: 27px; width: 9px; height: 9px; border-radius: 50%; background: #3a3a3a; }
+  .chip .body b { font-size: 21px; letter-spacing: .04em; font-weight: 700; }
+  .chip ol { list-style: none; margin: 0; padding: 10px 0; position: absolute; top: 0; width: 200px; background: var(--board); }
+  .chip ol.l { left: 100px; } .chip ol.r { right: 100px; }
+  .chip li { height: 40px; }
+  .chip a { display: flex; align-items: center; height: 40px; color: var(--silk); text-decoration: none; font-size: 17px; font-weight: 700; }
+  .chip .l a { justify-content: flex-end; } .chip .r a { flex-direction: row-reverse; justify-content: flex-end; }
+  .chip .t { padding: 1px 7px; } .chip .l .t { margin-right: 11px; } .chip .r .t { margin-left: 11px; }
+  .chip a:hover .t, .chip a:focus-visible .t { background: var(--silk); color: #123d2a; }
+  .chip li { position: relative; } .chip .n { position: absolute; z-index: 1; font-size: 12px; font-weight: 400; color: #8d8d88; line-height: 40px; top: 0; } .chip .l .n { left: 100%; margin-left: 7px; } .chip .r .n { right: 100%; margin-right: 7px; }
+  .chip i { width: 34px; height: 12px; background: var(--leg); box-shadow: inset 0 -3px 0 #9fa7a2; flex: none; position: relative; }
+  .chip i::before { content: ""; position: absolute; top: -4px; width: 20px; height: 20px; border-radius: 50%; background: #c3cbc6; box-shadow: inset -2px -3px 0 #98a29c; }
+  .chip .l i::before { left: -10px; } .chip .r i::before { right: -10px; }
+  .chip a:hover i::before, .chip a:focus-visible i::before { background: #ffd21f; box-shadow: inset -2px -3px 0 #d6a800; }
+  .des { position: absolute; background: var(--board); font-size: 13px; padding: 0 4px; line-height: 20px; }
+  .des.u1 { left: 50%; margin-left: -80px; top: 220px; }
+  .sw { position: absolute; right: 20px; top: 20px; display: flex; gap: 0; background: var(--red); padding: 5px 7px 6px; z-index: 2; }
+  .sw button { border: 0; background: none; color: #fff; font: 700 12px/1 var(--face); padding: 0; width: 46px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+  .sw span { display: block; width: 18px; height: 26px; background: #7c0f14; position: relative; }
+  .sw span::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 2px; height: 11px; background: #fff; transition: bottom .12s; }
+  .sw button[aria-pressed="true"] span::after { bottom: 13px; }
+
+  /* ---- datasheet pages ---- */
+  .sheet { background: #fff; max-width: 1000px; margin: 0 auto 40px; padding: 26px 56px 22px; position: relative; scroll-margin-top: 20px; }
+  .run { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #000; padding-bottom: 5px; font-size: 13px; }
+  .run b { font-size: 19px; line-height: 1.1; }
+  .foot { display: flex; justify-content: space-between; border-top: 1px solid #000; margin-top: 34px; padding-top: 6px; font-size: 12px; color: var(--soft); }
+  h1 { font-size: 34px; line-height: 1.15; margin: 22px 0 4px; font-weight: 700; }
+  .role { font-size: 19px; margin: 0 0 20px; line-height: 1.35; }
+  h2 { font-size: 22px; line-height: 1.25; margin: 26px 0 10px; }
+  h3 { font-size: 16px; line-height: 1.35; margin: 26px 0 6px; }
+  h2 .no, h3 .no { display: inline-block; min-width: 34px; }
+  h3 .no { min-width: 40px; }
+  p { margin: 0 0 12px; max-width: 74ch; }
+  html[lang="ja"] p { max-width: 46em; line-height: 1.75; }
+  .front { display: grid; grid-template-columns: 1.12fr 1fr; gap: 0 44px; }
+  .front h2 { font-size: 18px; margin: 0 0 6px; }
+  .front ul { margin: 0 0 20px; padding: 0 0 0 18px; }
+  .front li { margin-bottom: 4px; padding-left: 2px; }
+
+  table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.45; border-top: 2px solid #000; border-bottom: 2px solid #000; margin: 4px 0 14px; }
+  caption { font-weight: 700; text-align: center; padding: 0 0 5px; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 10px; border-top: 1px solid var(--hair); }
+  thead th { background: var(--head); border-top: 0; }
+  tbody th { font-weight: 700; }
+  td.num { white-space: nowrap; font-weight: 700; }
+  td + td, th + td, th + th { border-left: 1px solid var(--hair); }
+
+  figure { margin: 0 0 16px; }
+  figcaption { font-weight: 700; font-size: 13px; text-align: center; margin-top: 7px; line-height: 1.4; }
+  figure img, figure video { border: 1px solid #000; width: 100%; height: auto; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; align-items: start; }
+  .row { display: flex; gap: 18px; align-items: flex-start; }
+
+  /* timing diagram */
+  .timing { border: 1px solid #000; }
+  .timing .plot { display: grid; grid-template-columns: 128px 1fr; }
+  .timing .sig { border-right: 1px solid #000; font-size: 13px; font-weight: 700; line-height: 1.2; }
+  .timing .sig div { height: 46px; display: flex; align-items: center; padding: 0 8px; border-bottom: 1px solid var(--hair); }
+  .timing .sig div:last-child { border-bottom: 0; height: 24px; font-weight: 400; font-size: 12px; }
+  .timing canvas { display: block; width: 100%; height: 208px; }
+  .timing .ctl { display: flex; align-items: center; gap: 16px; border-top: 1px solid #000; padding: 10px; flex-wrap: wrap; }
+  .hold { font: 700 15px/1.2 var(--face); background: var(--blue); color: #fff; border: 0; border-bottom: 5px solid #062566; padding: 12px 18px 9px; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  .hold.on { border-bottom-width: 1px; margin-top: 4px; }
+  .timing output { font-size: 14.500px; flex: 1; min-width: 200px; }
+
+  /* block diagram */
+  .blocks { display: grid; align-items: stretch; grid-template-columns: 1.05fr 62px 1.25fr 78px 1fr 78px 1.25fr 62px 1.1fr; margin: 6px 0 4px; }
+  .blk { border: 2px solid #000; padding: 9px 9px 10px; min-height: 104px; font-size: 12.500px; line-height: 1.35; display: flex; flex-direction: column; justify-content: center; }
+  .blk b { font-size: 14px; display: block; margin-bottom: 3px; }
+  .wire { align-self: center; position: relative; height: 40px; font-size: 11px; line-height: 1.15; text-align: center; }
+  .wire span { position: absolute; left: 2px; right: 6px; bottom: 24px; }
+  .wire::before { content: ""; position: absolute; left: 0; right: 7px; top: 19px; height: 2px; background: #000; }
+  .wire::after { content: ""; position: absolute; right: 0; top: 14px; border-left: 9px solid #000; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+
+  /* projects */
+  .part { display: grid; grid-template-columns: 348px 1fr; gap: 0 28px; padding: 18px 0 20px; border-top: 1px solid #000; }
+  .part:first-of-type { border-top: 2px solid #000; }
+  .part h3 { font-size: 18px; margin: 0 0 1px; }
+  .part .meta { font-size: 13.500px; color: var(--soft); margin: 0 0 8px; }
+  .part p { margin-bottom: 8px; }
+  .part .with { font-size: 13.500px; }
+  .part .go { margin: 0; font-weight: 700; }
+  .part .go a { margin-right: 18px; }
+  .part img { width: 100%; height: 196px; object-fit: cover; object-position: left top; border: 1px solid #000; }
+
+  @media (max-width: 1130px) { .rows { display: none; } }
+  @media screen and (max-width: 820px) {
+    .sheet { padding: 18px 18px 16px; margin-bottom: 24px; }
+    .front, .pair, .part { grid-template-columns: 1fr; }
+    .part { gap: 12px; }
+    .row { gap: 10px; }
+    h1 { font-size: 28px; } .role { font-size: 17px; }
+    .board { height: 300px; }
+    .chip { top: 80px; width: 360px; margin-left: -180px; }
+    .chip ol { width: 130px; } .chip ol.l { left: 0; } .chip ol.r { right: 0; } .chip .body { left: 130px; width: 100px; }
+    .chip .body::before { left: 37px; }
+    .chip .body b { font-size: 13px; } .chip .body { font-size: 11px; } .chip .body::after { left: 20px; width: 7px; height: 7px; }
+    .chip a { font-size: 14px; } .chip i { width: 18px; } .chip i::before { width: 16px; height: 16px; top: -2px; } .chip .l i::before { left: -8px; } .chip .r i::before { right: -8px; }
+    .chip .n { font-size: 10px; } .chip .l .n { margin-left: 4px; } .chip .r .n { margin-right: 4px; } .chip .t { padding: 1px 2px; line-height: 1.15; }
+    .chip .l .t { text-align: right; }
+    .des.u1 { margin-left: -50px; top: 262px; }
+    .timing .plot { grid-template-columns: 82px 1fr; }
+    .timing .sig { font-size: 11.500px; }
+    .timing .sig div { padding: 0 5px; }
+    table { font-size: 13px; } th, td { padding: 5px 6px; }
+    .blocks { grid-template-columns: 1fr; }
+    .blk { min-height: 0; }
+    .wire { height: 34px; text-align: left; }
+    .wire span { left: 34px; right: 0; bottom: 10px; font-size: 12px; }
+    .wire::before { left: 19px; right: auto; top: 0; width: 2px; height: 27px; }
+    .wire::after { left: 14px; right: auto; top: 25px; border: 6px solid transparent; border-bottom: 0; border-top: 9px solid #000; }
+    .part img { height: auto; max-height: 230px; }
+  }
+  @media print {
+    body { background: none; font-size: 10.500pt; } .board, .rows, .timing .ctl { display: none; }
+    .sheet { padding: 0; margin: 0 0 18px; max-width: none; } #final, #projects, #experience, #contact { break-before: page; }
+    .part, figure, tr, .blocks, .timing { break-inside: avoid; } h2, h3 { break-after: avoid; }
+    .part { grid-template-columns: 210px 1fr; padding: 10px 0; } .part img { height: 118px; } .front, .pair { gap: 0 24px; }
+    video { display: none; } .po { display: block !important; } .sheet > .foot { margin-top: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sw span::after { transition: none; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#about" data-i18n="skip">Skip to content</a>
+<pre class="rows" aria-hidden="true"></pre>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#">Nagy</a>
-    <nav class="nav">
-      <a href="#projects" data-i18n="nav_projects">Projects</a>
-      <a href="#experience" data-i18n="nav_experience">Experience</a>
-      <a href="#skills" data-i18n="nav_skills">Skills</a>
-      <a href="#contact" data-i18n="nav_contact">Contact</a>
-    </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button data-lang="en" aria-pressed="true">EN</button>
-      <button data-lang="id" aria-pressed="false">ID</button>
-      <button data-lang="ja" aria-pressed="false">日本語</button>
-    </div>
+<header class="board">
+  <div class="sw" role="group" aria-label="Language">
+    <button data-lang="en" aria-pressed="true"><span></span>EN</button>
+    <button data-lang="id" aria-pressed="false"><span></span>ID</button>
+    <button data-lang="ja" aria-pressed="false" lang="ja"><span></span>日本語</button>
   </div>
+  <nav class="chip" aria-label="Menu">
+    <ol class="l">
+      <li><a href="#final"><span class="t" data-i18n="pin1">Final project</span><span class="n" aria-hidden="true">1</span><i></i></a></li>
+      <li><a href="#projects"><span class="t" data-i18n="pin2">Projects</span><span class="n" aria-hidden="true">2</span><i></i></a></li>
+      <li><a href="#experience"><span class="t" data-i18n="pin3">Experience</span><span class="n" aria-hidden="true">3</span><i></i></a></li>
+      <li><a href="#skills"><span class="t" data-i18n="pin4">Skills</span><span class="n" aria-hidden="true">4</span><i></i></a></li>
+    </ol>
+    <div class="body" aria-hidden="true"><b>NAGY354</b>2652 ID</div>
+    <ol class="r">
+      <li><a href="https://github.com/Nagy354"><span class="t">GitHub</span><span class="n" aria-hidden="true">8</span><i></i></a></li>
+      <li><a href="https://www.linkedin.com/in/elegan-bf"><span class="t">LinkedIn</span><span class="n" aria-hidden="true">7</span><i></i></a></li>
+      <li><a href="mailto:elganegan@gmail.com"><span class="t" data-i18n="pin6">Email</span><span class="n" aria-hidden="true">6</span><i></i></a></li>
+      <li><a href="https://nagy354.github.io/nagy-bio/"><span class="t" data-i18n="pin5">About me</span><span class="n" aria-hidden="true">5</span><i></i></a></li>
+    </ol>
+  </nav>
+  <span class="des u1" aria-hidden="true">U1</span>
 </header>
 
-<main class="wrap">
-  <div class="hero">
-    <div class="loc" data-i18n="loc">Depok, West Java, Indonesia</div>
-    <h1>Elegan Basyaton Fiihudan<small data-i18n="goesby">Goes by Nagy</small></h1>
-    <div class="role" data-i18n="role">IoT &amp; embedded engineer · full-stack web</div>
-    <p class="lead" data-i18n="lead">I build systems end to end: sensors and microcontroller firmware, cloud services and AI, and the web dashboard people actually use. I like measuring first, then fixing.</p>
-    <div class="chips">
-      <span class="chip" data-i18n="chip_degree">D4 Computer Engineering Technology, IPB University (2026)</span>
-      <span class="chip" data-i18n="chip_jlpt">JLPT N2 (Japanese)</span>
-      <span class="chip" data-i18n="chip_lang">Indonesian · English · Japanese</span>
+<main>
+<section class="sheet" id="about">
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <h1>Elegan Basyaton Fiihudan</h1>
+  <p class="role" data-i18n="role">IoT and embedded engineer who also builds for the web. Goes by Nagy.</p>
+  <div class="front">
+    <div>
+      <h2><span class="no">1</span> <span data-i18n="s1">Features</span></h2>
+      <ul>
+        <li data-i18n="ft1">Builds the whole chain: circuit, ESP32 firmware, cloud service, web dashboard</li>
+        <li data-i18n="ft2">Tested work: 95 trials on the final project, with 0 false alarms in the 50 where nobody stayed</li>
+        <li data-i18n="ft3">Speaks Japanese (JLPT N2), English and Indonesian</li>
+        <li data-i18n="ft4">Two internships: an IoT dashboard and a Linux server</li>
+        <li data-i18n="ft5">D4 in Computer Engineering Technology, IPB University, 2026, GPA 3.53 of 4.00</li>
+        <li data-i18n="ft6">Seven personal projects you can open or download today</li>
+      </ul>
+      <h2><span class="no">2</span> <span data-i18n="s2">Applications</span></h2>
+      <ul>
+        <li data-i18n="ap1">Embedded and IoT systems</li>
+        <li data-i18n="ap2">Monitoring dashboards and alerts</li>
+        <li data-i18n="ap3">Small tools that remove a daily annoyance</li>
+      </ul>
     </div>
-    <div class="links">
-      <a class="btn primary" href="#projects" data-i18n="cta_projects">See projects</a>
-      <a class="btn" href="https://github.com/Nagy354">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/elegan-bf">LinkedIn</a>
-      <a class="btn" href="mailto:elganegan@gmail.com" data-i18n="cta_email">Email</a>
+    <div>
+      <h2><span class="no">3</span> <span data-i18n="s3">Description</span></h2>
+      <p data-i18n="lead">I build systems from the sensor up: the firmware on the microcontroller, the cloud service that checks its data, and the dashboard people look at. I like measuring first, then fixing. I'm looking for engineering work, especially in Japan.</p>
+      <table>
+        <caption data-i18n="dev_c">Device information</caption>
+        <tbody>
+          <tr><th data-i18n="dev1">Status</th><td data-i18n="dev1v">Active, looking for engineering work</td></tr>
+          <tr><th data-i18n="dev2">Location</th><td data-i18n="dev2v">Depok, West Java, Indonesia</td></tr>
+          <tr><th data-i18n="dev3">Part number</th><td>NAGY354</td></tr>
+          <tr><th data-i18n="dev4">Date code</th><td data-i18n="dev4v">2652: last updated in year 26, week 52</td></tr>
+        </tbody>
+      </table>
+      <figure><img src="assets/prototype.jpg" width="1053" height="525" alt="Open case with the ESP32-CAM, PIR sensor and battery on a green perfboard, next to the closed white case"><figcaption data-i18n="cap5">Figure 1. The prototype, open and closed</figcaption></figure>
+    </div>
+  </div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="1">Page 1 of 5</span></div>
+</section>
+
+<section class="sheet" id="final">
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <h2><span class="no">4</span> <span data-i18n="s4">Final project: a warehouse alarm that waits 12 seconds</span></h2>
+  <p data-i18n="f_sub">Dwell-time logic on an ESP32-CAM to reduce false alarms. D4 final project (Proyek Akhir), IPB University, October 2025 to July 2026.</p>
+
+  <div class="pair">
+    <div>
+      <h3 style="margin-top:8px"><span class="no">4.1</span> <span data-i18n="s41">The problem and the idea</span></h3>
+      <p data-i18n="f_p1">A PIR motion sensor reacts to everything: people walking past, animals, moving objects. When there are too many alerts, people stop looking at them.</p>
+      <p data-i18n="f_p2">So this device waits. It only takes a photo when someone stays for 12 seconds, and it only sends a Telegram alert when an AI model finds a person in that photo. If Wi-Fi drops, the photos wait on the SD card and go out later.</p>
+      <p><a href="https://github.com/Nagy354/esp32cam-dwell-time-security" data-i18n="f_code">Code, full results and photos on GitHub</a></p>
+    </div>
+    <figure>
+      <video controls preload="none" poster="assets/demo-poster.jpg" playsinline><source src="assets/demo.mp4" type="video/mp4"></video>
+      <img class="po" src="assets/demo-poster.jpg" alt="" loading="lazy" style="display:none">
+      <figcaption data-i18n="cap1">Figure 2. Demo: the sensor log and the alerts while someone stays in front of it</figcaption>
+    </figure>
+  </div>
+
+  <h3><span class="no">4.2</span> <span data-i18n="s42">Timing diagram</span></h3>
+  <p data-i18n="t_p">Try it: hold the button to stand in front of the sensor. Let go early, like someone walking past, and nothing is sent. Time runs four times faster here.</p>
+  <figure>
+    <div class="timing">
+      <div class="plot">
+        <div class="sig">
+          <div data-i18n="sig1">Motion sensor</div><div data-i18n="sig2">Dwell timer</div><div data-i18n="sig3">Photo</div><div data-i18n="sig4">Telegram alert</div><div data-i18n="sig5">Seconds</div>
+        </div>
+        <canvas id="tcv" role="img" aria-label="Timing diagram of the motion sensor, dwell timer, photo and alert"></canvas>
+      </div>
+      <div class="ctl"><button class="hold" id="hold" type="button" data-i18n="hold">Hold to stand here</button><output id="tst" aria-live="polite"></output></div>
+    </div>
+    <figcaption data-i18n="cap2">Figure 3. How long someone stays decides what happens. The alert follows 7 s after the photo here, the fastest time measured.</figcaption>
+  </figure>
+
+  <h3><span class="no">4.3</span> <span data-i18n="s43">Block diagram</span></h3>
+  <figure>
+    <div class="blocks">
+      <div class="blk"><b data-i18n="b1">PIR sensor</b><span data-i18n="b1d">HC-SR501, 2.25 m up, tilted 15° down</span></div>
+      <div class="wire"></div>
+      <div class="blk"><b>ESP32-CAM</b><span data-i18n="b2d">12 s timer, camera, SD card as backup</span></div>
+      <div class="wire"><span>Wi-Fi, HTTPS</span></div>
+      <div class="blk"><b>Supabase</b><span data-i18n="b3d">Photo storage and database</span></div>
+      <div class="wire"><span data-i18n="w3">checked every 5 s</span></div>
+      <div class="blk"><b data-i18n="b4">Python service</b><span data-i18n="b4d">YOLOv8n looks for a person, on DigitalOcean</span></div>
+      <div class="wire"></div>
+      <div class="blk"><b data-i18n="b5">Alert</b><span data-i18n="b5d">Telegram message with the photo, plus the web dashboard</span></div>
+    </div>
+    <figcaption data-i18n="cap3">Figure 4. From the sensor to the phone</figcaption>
+  </figure>
+
+  <h3><span class="no">4.4</span> <span data-i18n="s44">Test results</span></h3>
+  <table>
+    <thead><tr><th data-i18n="th1">Parameter</th><th data-i18n="th2">Conditions</th><th data-i18n="th3">Result</th></tr></thead>
+    <tbody>
+      <tr><td data-i18n="r1a">False alarms</td><td data-i18n="r1b">50 trials where nobody stayed: 40 people walking past, 5 animals, 5 objects</td><td class="num">0</td></tr>
+      <tr><td data-i18n="r2a">Sensor triggers held back</td><td data-i18n="r2b">Same 50 trials</td><td class="num">71</td></tr>
+      <tr><td data-i18n="r3a">One person staying, detected</td><td data-i18n="r3b">10 trials at each of 4 times of day (Figure 5)</td><td class="num" data-i18n="r3c">17 of 40</td></tr>
+      <tr><td data-i18n="r4a">Two people staying, detected</td><td data-i18n="r4b">5 trials</td><td class="num" data-i18n="r4c">5 of 5</td></tr>
+      <tr><td data-i18n="r5a">Correct in total</td><td data-i18n="r5b">All 95 trials</td><td class="num" data-i18n="r5c">72 (75.8%)</td></tr>
+      <tr><td data-i18n="r6a">AI check of one photo</td><td data-i18n="r6b">YOLOv8n on a server without a GPU, average</td><td class="num">295 ms</td></tr>
+      <tr><td data-i18n="r7a">Alert, after the 12 s</td><td data-i18n="r7b">The upload from the ESP32 is the slow part, 13.1 s on average</td><td class="num" data-i18n="r7c">7 to 35 s</td></tr>
+    </tbody>
+  </table>
+
+  <div class="pair" style="margin-top:20px">
+    <figure>
+      <svg viewBox="0 0 420 250" role="img" aria-labelledby="c4" style="display:block;width:100%;font:13px var(--face)">
+        <path d="M46 20h350M46 59h350M46 98h350M46 137h350M46 176h350M46 215h350M46 20v195M396 20v195M133.500 20v195M221 20v195M308.500 20v195" stroke="#b5b5b5" fill="none"/>
+        <path d="M46 20v195h350" stroke="#000" stroke-width="2" fill="none"/>
+        <g text-anchor="end"><text x="40" y="24">10</text><text x="40" y="63">8</text><text x="40" y="102">6</text><text x="40" y="141">4</text><text x="40" y="180">2</text><text x="40" y="219">0</text></g>
+        <path d="M89.750 20 177.250 195.500 264.750 98 352.250 215" stroke="#0b40a8" stroke-width="2.500" fill="none"/>
+        <g fill="#0b40a8"><path d="M84 14h12v12H84zM171 190h12v12h-12zM259 92h12v12h-12zM346 209h12v12h-12z"/></g>
+        <g font-weight="700"><text x="102" y="38">10</text><text x="189" y="192">1</text><text x="277" y="95">6</text><text x="362" y="206">0</text></g>
+        <g text-anchor="middle"><text x="89.750" y="238" data-i18n="g1">Morning</text><text x="177.250" y="238" data-i18n="g2">Midday</text><text x="264.750" y="238" data-i18n="g3">Afternoon</text><text x="352.250" y="238" data-i18n="g4">Night</text></g>
+      </svg>
+      <figcaption id="c4" data-i18n="cap4">Figure 5. One person staying, detected out of 10 trials, by time of day</figcaption>
+    </figure>
+    <div>
+      <h3 style="margin-top:0"><span class="no">4.5</span> <span data-i18n="s45">Errata</span></h3>
+      <p data-i18n="er_p">What still goes wrong, and what I'd try next.</p>
+      <table>
+        <thead><tr><th data-i18n="eh1">Problem and cause</th><th data-i18n="eh2">Next step</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="e1a">Misses people at night. The flash is too weak for the camera.</td><td data-i18n="e1b">Infrared camera</td></tr>
+          <tr><td data-i18n="e2a">Misses most people at midday. Direct sun overheats the board and uploads fail.</td><td data-i18n="e2b">Better cooling</td></tr>
+          <tr><td data-i18n="e3a">The timer restarts by itself. Heat makes the sensor signal flicker.</td><td data-i18n="e3b">Ignore very short drops</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 
-  <section id="projects">
-    <h2 data-i18n="h_featured">Featured project</h2>
-    <p class="sub" data-i18n="sub_featured">Final project (Proyek Akhir), IPB University, 2026</p>
+  <h3><span class="no">4.6</span> <span data-i18n="s46">What I did</span></h3>
+  <p data-i18n="did">The circuit, the 3D-printed case, the firmware, the cloud service and all 95 trials. The dashboard is my module in a platform I share with teammates.</p>
+  <div class="row">
+    <figure style="flex:1.872"><img src="assets/case-design-fusion360.jpg" width="863" height="461" alt="3D model of the case in Fusion 360" loading="lazy"><figcaption data-i18n="cap6">Figure 6. The case in Fusion 360, printed in PLA</figcaption></figure>
+    <figure style="flex:.7925"><img src="assets/telegram-alert.jpg" width="718" height="906" alt="Telegram alert with a photo of a person and the time" loading="lazy"><figcaption data-i18n="cap7">Figure 7. An alert</figcaption></figure>
+  </div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="2">Page 2 of 5</span></div>
+</section>
 
-    <article class="feature">
-      <video controls preload="none" poster="assets/demo-poster.jpg" playsinline>
-        <source src="assets/demo.mp4" type="video/mp4">
-      </video>
-      <div class="body">
-        <h3 data-i18n="f_title">Dwell-time warehouse security with ESP32-CAM and AI</h3>
-        <div class="tag-row">
-          <span class="tag">ESP32-CAM</span><span class="tag">C++ / Arduino</span><span class="tag">PIR HC-SR501</span><span class="tag">Python</span><span class="tag">YOLOv8n</span><span class="tag">Supabase</span><span class="tag">DigitalOcean</span><span class="tag">Telegram Bot API</span><span class="tag">Fusion 360</span>
-        </div>
+<section class="sheet" id="projects">
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <h2><span class="no">5</span> <span data-i18n="s5">Projects</span></h2>
 
-        <div class="stats">
-          <div class="stat"><b>0</b><span data-i18n="s1">false alarms in 50 non-loitering trials</span></div>
-          <div class="stat"><b>71</b><span data-i18n="s2">raw PIR triggers filtered out</span></div>
-          <div class="stat"><b>75.8%</b><span data-i18n="s3">correct overall (72 of 95 trials)</span></div>
-          <div class="stat"><b>12 s</b><span data-i18n="s4">dwell threshold, set by field testing</span></div>
-        </div>
-
-        <div class="two">
-          <div>
-            <h4 data-i18n="f_prob_h">Problem</h4>
-            <p data-i18n="f_prob">A PIR motion sensor fires for everything: people walking past, animals, moving objects. Staff get flooded with alerts and start ignoring the real ones.</p>
-            <h4 data-i18n="f_sol_h">What I built</h4>
-            <p data-i18n="f_sol">Three filters in a row. The ESP32-CAM only takes a photo after someone stays for 12 seconds; a Python service on DigitalOcean checks the photo with YOLOv8n; only a confirmed person triggers a Telegram alert with the photo. If WiFi drops, photos are saved to the SD card and re-sent.</p>
-          </div>
-          <div>
-            <h4 data-i18n="f_did_h">My part</h4>
-            <p data-i18n="f_did">Everything on the device and cloud side: circuit and 3D-printed case, firmware state machine and chunked HTTPS upload, the YOLOv8n service, and 95 field trials across four times of day.</p>
-            <h4 data-i18n="f_lim_h">Honest limits</h4>
-            <p data-i18n="f_lim">Night detection failed (the camera is too dark), midday sun overheated the board, and heat made the PIR signal flicker. Fixes I'd try next: an IR camera, better heat dissipation, and ignoring very short signal drops.</p>
-          </div>
-        </div>
-
-        <div class="gallery">
-          <figure><img class="contain" src="assets/architecture.jpg" alt="System architecture diagram" loading="lazy"><figcaption data-i18n="cap_arch">Architecture: edge → cloud → alert</figcaption></figure>
-          <figure><img src="assets/prototype.jpg" alt="Prototype circuit and case" loading="lazy"><figcaption data-i18n="cap_proto">Prototype: circuit and case</figcaption></figure>
-          <figure><img src="assets/telegram-alert.jpg" alt="Telegram alert with photo" loading="lazy" style="object-position:top"><figcaption data-i18n="cap_tg">Telegram alert (93% confidence)</figcaption></figure>
-        </div>
-
-        <div class="links">
-          <a class="btn primary" href="https://github.com/Nagy354/esp32cam-dwell-time-security" data-i18n="btn_code">Code, results and photos on GitHub</a>
-        </div>
-      </div>
-    </article>
-
-    <h2 style="margin-top:44px" data-i18n="h_more">More projects</h2>
-    <p class="sub" data-i18n="sub_more">Things I built on my own or during internships.</p>
-
-    <div class="grid">
-      <article class="card">
-        <div class="shot" style="background:#111"><img src="assets/titip-tokyo.jpg" alt="Titip Tokyo catalog page" loading="lazy"></div>
-        <div class="body">
-          <h3>Titip Tokyo</h3>
-          <div class="kind" data-i18n="k_web">Full-stack web app · 2026</div>
-          <p data-i18n="p_titip">A pre-order (jastip) shop for Japanese goods shipped to Indonesia. Prices in Rupiah are calculated from yen on the server, customers check out with a down payment and track their order, and an admin dashboard manages products, pricing and order status. Includes rate limiting and server-side validation.</p>
-          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Railway</span></div>
-          <div class="actions"><a href="https://titip-tokyo-production.up.railway.app" data-i18n="a_live">Live site →</a><span class="note" data-i18n="a_private">Code is private</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot"><img src="assets/dashboard.jpg" alt="Security monitoring dashboard" loading="lazy"></div>
-        <div class="body">
-          <h3 data-i18n="t_dash">Warehouse security dashboard</h3>
-          <div class="kind" data-i18n="k_intern">Internship, PT Synergy Dua Kawan Sejati · 2025</div>
-          <p data-i18n="p_dash">The security module of the company's IoT monitoring platform: live detections with photos and confidence scores, review status, statistics and CSV export, connected to Telegram alerts.</p>
-          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Telegram Bot API</span></div>
-          <div class="actions"><a href="https://github.com/zufar1228/synergy-frontend/tree/main/features/keamanan" data-i18n="a_module">Module code →</a><span class="note" data-i18n="a_shared">Shared team platform</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#111317"><img src="assets/kitbeat.jpg" alt="Kitbeat virtual drum kit with labeled pads and key bindings" loading="lazy" style="object-position:center 62%"></div>
-        <div class="body">
-          <h3>Kitbeat</h3>
-          <div class="kind" data-i18n="k_webapp">Browser app · 2026</div>
-          <p data-i18n="p_kitbeat">A virtual drum kit you build yourself, with recorded sounds that change with how hard you hit. Drag and resize pieces, load your own samples, remap keys, choke cymbals, or connect an electronic kit over MIDI. It plays along to any song with slow-down and looping, and records takes as MIDI that Chartbeat can turn into a chart.</p>
-          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Web Audio</span><span class="tag">Web MIDI</span><span class="tag">GitHub Pages</span></div>
-          <div class="actions"><a href="https://nagy354.github.io/kitbeat/" data-i18n="a_play">Play it →</a><a href="https://github.com/Nagy354/kitbeat">GitHub</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#0e1014"><img src="assets/chartbeat.jpg" alt="Chartbeat window with a drum MIDI loaded and its chart shown as colored notes" loading="lazy" style="object-position:left top"></div>
-        <div class="body">
-          <h3>Chartbeat</h3>
-          <div class="kind" data-i18n="k_desktop">Python desktop app · 2026</div>
-          <p data-i18n="p_chartbeat">Turns a drum MIDI into a ready-to-play Clone Hero Pro Drums song: all four difficulties, drum fills and star power, intro alignment by whole bars, and audio converted to .ogg. It validates every chart before writing, because one out-of-order line makes the game silently drop the song.</p>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">MIDI</span><span class="tag">ffmpeg</span><span class="tag">GitHub Actions</span></div>
-          <div class="actions"><a href="https://github.com/Nagy354/chartbeat/releases" data-i18n="a_dl">Download →</a><a href="https://github.com/Nagy354/chartbeat">GitHub</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#0f1612"><img src="assets/wifi-watchdog.jpg" alt="WiFi Watchdog result: adapter restarted at 12:44:06, connection back at 12:45:14" loading="lazy" style="object-fit:contain;object-position:center"></div>
-        <div class="body">
-          <h3>WiFi Watchdog</h3>
-          <div class="kind" data-i18n="k_wd">Windows background program · 2026</div>
-          <p data-i18n="p_wd">My USB Wi-Fi adapter kept dying. This checks it every 10 seconds, works out whether the adapter or the internet provider is down, and restarts the adapter only when that's the cause. In its first week it brought the connection back six times, each in about a minute.</p>
-          <div class="tag-row"><span class="tag">PowerShell</span><span class="tag">Windows Task Scheduler</span></div>
-          <div class="actions"><a href="https://github.com/Nagy354/wifi-watchdog">GitHub →</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#101826"><img src="assets/ps4-steam.jpg" alt="The tool with a folder of screenshots loaded, each shown with its detected date" loading="lazy" style="object-position:left top"></div>
-        <div class="body">
-          <h3>PS4-to-Steam Screenshot Tool</h3>
-          <div class="kind" data-i18n="k_ps4">Python desktop app · 2025–2026</div>
-          <p data-i18n="p_ps4">Converts PS4 screenshots into the format Steam's uploader expects, keeping the original date. I rewrote an unreliable batch script as a GUI app with folder pickers and a progress bar, fixed its date-parsing bugs, and added tests and a one-file .exe build.</p>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Pillow</span><span class="tag">PyInstaller</span><span class="tag">GitHub Actions</span></div>
-          <div class="actions"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool/releases" data-i18n="a_dl">Download →</a><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">GitHub</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#1a1f45"><img src="assets/sportacus.jpg" alt="Sportacus workout tracker timer screen" loading="lazy" style="object-fit:contain"></div>
-        <div class="body">
-          <h3>Sportacus</h3>
-          <div class="kind" data-i18n="k_pwa">Installable web app · 2026</div>
-          <p data-i18n="p_sport">A 9-week home workout tracker I use on my phone: daily plan, exercise checklist, a timer that keeps time even when the phone is locked, push-up progression and a weight log. Works offline, no frameworks.</p>
-          <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-          <div class="actions"><a href="https://nagy354.github.io/personal-workout/" data-i18n="a_open">Open the app →</a><a href="https://github.com/Nagy354/personal-workout">GitHub</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#f3eee6"><img src="assets/pairwise.jpg" alt="Pairwise Ranker showing two items to choose between" loading="lazy" style="object-fit:contain;object-position:center"></div>
-        <div class="body">
-          <h3>Pairwise Ranker</h3>
-          <div class="kind" data-i18n="k_webapp">Browser app · 2026</div>
-          <p data-i18n="p_pair">Ranks any list by asking you to pick between two items at a time. Binary insertion keeps it short: 20 items take about 60–70 choices instead of all 190 pairs. Has undo, ties and saved progress.</p>
-          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-          <div class="actions"><a href="https://nagy354.github.io/pairwise-ranker/" data-i18n="a_open">Open the app →</a><a href="https://github.com/Nagy354/pairwise-ranker">GitHub</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot"><img src="assets/case-design-fusion360.jpg" alt="Device case designed in Fusion 360" loading="lazy"></div>
-        <div class="body">
-          <h3 data-i18n="t_case">3D-printed device case</h3>
-          <div class="kind" data-i18n="k_case">Hardware design · 2026</div>
-          <p data-i18n="p_case">The enclosure for my final project, designed in Fusion 360 and printed in PLA, with openings for the camera and PIR sensor and room for the battery and boards.</p>
-          <div class="tag-row"><span class="tag">Fusion 360</span><span class="tag" data-i18n="tag_3d">3D printing</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#313338"><img src="assets/nagy-chan.png" alt="Nagy-Chan bot in Discord" loading="lazy" style="width:auto;height:auto;max-width:80%;transform:scale(1.8)"></div>
-        <div class="body">
-          <h3>Nagy-Chan</h3>
-          <div class="kind" data-i18n="k_bot">Discord bot · 2026</div>
-          <p data-i18n="p_bot">A Discord chatbot that talks in Indonesian, remembers the recent conversation in each channel, and adds a generated image when you ask for a picture.</p>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">discord.py</span><span class="tag">Groq API</span></div>
-          <div class="actions"><span class="note" data-i18n="a_private">Code is private</span></div>
-        </div>
-      </article>
+  <article class="part">
+    <a href="https://titip-tokyo-production.up.railway.app"><img src="assets/titip-tokyo.jpg" alt="Titip Tokyo catalog" loading="lazy"></a>
+    <div>
+      <h3>Titip Tokyo</h3>
+      <p class="meta" data-i18n="m_titip">Online shop, 2026</p>
+      <p data-i18n="p_titip">A shop for pre-ordering Japanese goods from Indonesia (jastip). The server turns yen into a Rupiah price, customers pay part up front and follow their order, and an admin page handles products, prices and order status.</p>
+      <p class="with" data-i18n="w_titip">Next.js, TypeScript, Prisma and PostgreSQL, hosted on Railway. The code is private.</p>
+      <p class="go"><a href="https://titip-tokyo-production.up.railway.app" data-i18n="a_shop">Open the shop</a></p>
     </div>
-  </section>
+  </article>
 
-  <section id="experience">
-    <h2 data-i18n="h_xp">Experience</h2>
-    <p class="sub" data-i18n="sub_xp">Internships during my degree</p>
-    <div class="xp">
-      <div class="when" data-i18n="x1_w">2025 Aug–Dec</div>
-      <div class="what">
-        <h3 data-i18n="x1_t">IoT Engineer Intern</h3>
-        <div class="org" data-i18n="x1_o">PT Synergy Dua Kawan Sejati, South Jakarta</div>
-        <p data-i18n="x1_d">Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</p>
-      </div>
-      <div class="when" data-i18n="x2_w">2025 Feb–Jun</div>
-      <div class="what">
-        <h3 data-i18n="x2_t">Linux Engineer Intern</h3>
-        <div class="org" data-i18n="x2_o">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</div>
-        <p data-i18n="x2_d">Part of a three-person intern team that built a Linux server. I set up Munin to monitor the server and network traffic, and installed OwnCloud for file storage.</p>
-      </div>
+  <article class="part">
+    <a href="https://nagy354.github.io/kitbeat/"><img src="assets/kitbeat.jpg" alt="Kitbeat drum kit seen from above, with a key on each piece" loading="lazy"></a>
+    <div>
+      <h3>Kitbeat</h3>
+      <p class="meta" data-i18n="m_kit">Drum kit in the browser, 2026</p>
+      <p data-i18n="p_kit">A drum kit you arrange yourself. Play it with the keyboard, by touch or with a real electronic kit, slow down any song to play along, and save your take as MIDI.</p>
+      <p class="with">JavaScript, Web Audio, Web MIDI.</p>
+      <p class="go"><a href="https://nagy354.github.io/kitbeat/" data-i18n="a_play">Play it</a><a href="https://github.com/Nagy354/kitbeat" data-i18n="a_code">Code</a></p>
     </div>
-  </section>
+  </article>
 
-  <section id="skills">
-    <h2 data-i18n="h_skills">Skills</h2>
-    <p class="sub" data-i18n="sub_skills">What I've used in real projects</p>
-    <div class="skills">
-      <div><h4 data-i18n="sk1">Embedded &amp; hardware</h4><p data-i18n="sk1_d">ESP32, Arduino (C++), sensors, circuit assembly, Fusion 360, Linux</p></div>
-      <div><h4 data-i18n="sk2">Software &amp; cloud</h4><p>Python, JavaScript / TypeScript, Next.js, PostgreSQL, Supabase, Prisma, DigitalOcean, Railway, Git, GitHub Actions</p></div>
-      <div><h4 data-i18n="sk3">AI</h4><p data-i18n="sk3_d">YOLOv8n object detection, LLM APIs (Groq)</p></div>
-      <div><h4 data-i18n="sk4">Networking</h4><p data-i18n="sk4_d">MikroTik and Cisco; CCNAv7 courses (2022–2024)</p></div>
-      <div><h4 data-i18n="sk5">Certifications</h4><p data-i18n="sk5_d">Hardware Installation Supervisor (BNSP, 2026); JLPT N3 (2025), N2 (2026); Kaggle Learn: Intro to Deep Learning, Computer Vision (2026)</p></div>
-      <div><h4 data-i18n="sk6">Languages</h4><p data-i18n="sk6_d">Indonesian (native), English, Japanese (JLPT N2, self-taught daily for 2 years)</p></div>
+  <article class="part">
+    <a href="https://github.com/Nagy354/chartbeat"><img src="assets/chartbeat.jpg" alt="Chartbeat with a drum MIDI loaded" loading="lazy"></a>
+    <div>
+      <h3>Chartbeat</h3>
+      <p class="meta" data-i18n="m_chart">Windows app, 2026</p>
+      <p data-i18n="p_chart">Turns a drum MIDI into a playable Clone Hero song with all four difficulties. It checks every chart before saving, because a single line out of order makes the game drop the song without saying why.</p>
+      <p class="with">Python, Tkinter, GitHub Actions.</p>
+      <p class="go"><a href="https://github.com/Nagy354/chartbeat/releases" data-i18n="a_dl">Download</a><a href="https://github.com/Nagy354/chartbeat" data-i18n="a_code">Code</a></p>
     </div>
+  </article>
 
-    <h2 style="margin-top:40px;font-size:1.25rem" data-i18n="h_course">University group projects</h2>
-    <ul class="course">
-      <li><span class="y">2025</span><span data-i18n="c1">Early fire detection with a sensor turret and Telegram alerts</span></li>
-      <li><span class="y">2024</span><span data-i18n="c2">SoltharinE: solar charging station with a sun-tracking panel and IoT monitoring</span></li>
-      <li><span class="y">2024</span><span data-i18n="c3">Hallent: automated pesticide sprayer for chili crops with IoT monitoring</span></li>
-      <li><span class="y">2024</span><span data-i18n="c4">Travel agency app (CodeIgniter, Android Studio)</span></li>
-      <li><span class="y">2023</span><span data-i18n="c5">Heartbeat sensor with pulse detection and alarm</span></li>
-    </ul>
-  </section>
-
-  <footer id="contact">
-    <h2 data-i18n="h_contact">Contact</h2>
-    <p class="sub" data-i18n="sub_contact">I'm looking for engineering roles, especially in Japan. Feel free to reach out.</p>
-    <div class="links">
-      <a class="btn primary" href="mailto:elganegan@gmail.com">elganegan@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/elegan-bf">LinkedIn</a>
-      <a class="btn" href="https://github.com/Nagy354">GitHub</a>
-      <a class="btn" href="https://nagy354.github.io/nagy-bio/" data-i18n="a_bio">About me</a>
+  <article class="part">
+    <a href="https://github.com/zufar1228/synergy-frontend/tree/main/features/keamanan"><img src="assets/dashboard.jpg" alt="Security dashboard with a detection photo and its confidence" loading="lazy"></a>
+    <div>
+      <h3 data-i18n="t_dash">Warehouse security dashboard</h3>
+      <p class="meta" data-i18n="m_dash">Internship at PT Synergy Dua Kawan Sejati, 2025</p>
+      <p data-i18n="p_dash">The security part of the company's IoT platform. It lists every detection with its photo and confidence, and staff can review them, see statistics and export a CSV.</p>
+      <p class="with" data-i18n="w_dash">Next.js and Supabase. The platform is shared by the team; this module is mine.</p>
+      <p class="go"><a href="https://github.com/zufar1228/synergy-frontend/tree/main/features/keamanan" data-i18n="a_module">Code of my module</a></p>
     </div>
-  </footer>
+  </article>
+
+  <article class="part">
+    <a href="https://github.com/Nagy354/wifi-watchdog"><img src="assets/wifi-watchdog.jpg" alt="Log: adapter restarted at 12:44:06, connection back at 12:45:14" loading="lazy" style="object-position:center"></a>
+    <div>
+      <h3>WiFi Watchdog</h3>
+      <p class="meta" data-i18n="m_wd">Windows background program, 2026</p>
+      <p data-i18n="p_wd">My USB Wi-Fi adapter kept dying. This checks it every 10 seconds, works out whether the adapter or the provider is down, and restarts the adapter only when it's to blame. In its first week it got me back online six times, each in about a minute.</p>
+      <p class="with">PowerShell.</p>
+      <p class="go"><a href="https://github.com/Nagy354/wifi-watchdog" data-i18n="a_code">Code</a></p>
+    </div>
+  </article>
+
+  <article class="part">
+    <a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool"><img src="assets/ps4-steam.jpg" alt="The tool with a folder of screenshots loaded" loading="lazy"></a>
+    <div>
+      <h3>PS4-to-Steam Screenshot Tool</h3>
+      <p class="meta" data-i18n="m_ps4">Windows app, 2025 to 2026</p>
+      <p data-i18n="p_ps4">Puts PS4 screenshots into Steam with the date they were really taken. It began as a batch script that got dates wrong and could overwrite files. The rewrite fixed both, and it has tests now.</p>
+      <p class="with">Python, Tkinter, Pillow, GitHub Actions.</p>
+      <p class="go"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool/releases" data-i18n="a_dl">Download</a><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool" data-i18n="a_code">Code</a></p>
+    </div>
+  </article>
+
+  <article class="part">
+    <a href="https://nagy354.github.io/personal-workout/"><img src="assets/sportacus.jpg" alt="Sportacus workout tracker" loading="lazy"></a>
+    <div>
+      <h3>Sportacus</h3>
+      <p class="meta" data-i18n="m_sport">Web app for the phone, 2026</p>
+      <p data-i18n="p_sport">My 9-week home workout plan as an app: today's exercises, a timer that survives a locked screen, a push-up ladder and a weight log. It works offline.</p>
+      <p class="with">HTML, CSS, JavaScript.</p>
+      <p class="go"><a href="https://nagy354.github.io/personal-workout/" data-i18n="a_open">Open the app</a><a href="https://github.com/Nagy354/personal-workout" data-i18n="a_code">Code</a></p>
+    </div>
+  </article>
+
+  <article class="part">
+    <a href="https://nagy354.github.io/pairwise-ranker/"><img src="assets/pairwise.jpg" alt="Pairwise Ranker asking which of two items is better" loading="lazy" style="object-position:center"></a>
+    <div>
+      <h3>Pairwise Ranker</h3>
+      <p class="meta" data-i18n="m_pair">Web app, 2026</p>
+      <p data-i18n="p_pair">Ranks any list by asking about two items at a time. Twenty items take about 60 to 70 choices, not all 190 pairs.</p>
+      <p class="with">JavaScript.</p>
+      <p class="go"><a href="https://nagy354.github.io/pairwise-ranker/" data-i18n="a_open">Open the app</a><a href="https://github.com/Nagy354/pairwise-ranker" data-i18n="a_code">Code</a></p>
+    </div>
+  </article>
+
+  <article class="part">
+    <img src="assets/nagy-chan.png" alt="Nagy-Chan in Discord" loading="lazy" style="object-fit:scale-down;object-position:center;background:#313338">
+    <div>
+      <h3>Nagy-Chan</h3>
+      <p class="meta" data-i18n="m_bot">Discord bot, 2026</p>
+      <p data-i18n="p_bot">Chats in Indonesian and remembers the last ten messages of each channel. Ask for a picture and it adds one.</p>
+      <p class="with" data-i18n="w_bot">Python, discord.py and the Groq API. The code is private.</p>
+    </div>
+  </article>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="3">Page 3 of 5</span></div>
+</section>
+
+<section class="sheet" id="experience">
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <h2><span class="no">6</span> <span data-i18n="s6">Experience and education</span></h2>
+  <table>
+    <thead><tr><th data-i18n="xh1">When</th><th data-i18n="xh2">What</th></tr></thead>
+    <tbody>
+      <tr><td class="num" data-i18n="x1w">Aug to Dec 2025</td><td><b data-i18n="x1t">IoT Engineer Intern</b><br><span data-i18n="x1o">PT Synergy Dua Kawan Sejati, South Jakarta</span><br><span data-i18n="x1d">Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</span></td></tr>
+      <tr><td class="num" data-i18n="x2w">Feb to Jun 2025</td><td><b data-i18n="x2t">Linux Engineer Intern</b><br><span data-i18n="x2o">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</span><br><span data-i18n="x2d">Part of a three-person intern team that built a Linux server. I set up Munin to monitor the server and network traffic, and installed OwnCloud for file storage.</span></td></tr>
+      <tr><td class="num" data-i18n="x3w">Jul 2022 to Aug 2026</td><td><b data-i18n="x3t">D4, Computer Engineering Technology</b><br><span data-i18n="x3d">IPB University, Bogor. GPA 3.53 of 4.00, cum laude.</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="skills" style="scroll-margin-top:20px"><span class="no">7</span> <span data-i18n="s7">Skills and certificates</span></h2>
+  <table>
+    <tbody>
+      <tr><th data-i18n="k1">Hardware</th><td data-i18n="k1d">ESP32, Arduino (C++), sensors, circuit assembly, Fusion 360</td></tr>
+      <tr><th data-i18n="k2">Software</th><td>Python, JavaScript, TypeScript, Next.js, PostgreSQL, Supabase, Prisma</td></tr>
+      <tr><th data-i18n="k3">Servers and tools</th><td>Linux, DigitalOcean, Railway, Git, GitHub Actions</td></tr>
+      <tr><th>AI</th><td data-i18n="k4d">Object detection with YOLOv8n, language model APIs (Groq)</td></tr>
+      <tr><th data-i18n="k5">Networking</th><td data-i18n="k5d">MikroTik and Cisco routers, three CCNAv7 courses (2022 to 2024)</td></tr>
+      <tr><th data-i18n="k6">Languages</th><td data-i18n="k6d">Indonesian (native), English, Japanese (JLPT N2, self-taught with daily study for two years)</td></tr>
+      <tr><th data-i18n="k7">Certificates</th><td data-i18n="k7d">Hardware Installation Supervisor, BNSP (October 2026). JLPT N2 (July 2026) and N3 (July 2025). Kaggle Learn: Intro to Deep Learning, Computer Vision (December 2026).</td></tr>
+    </tbody>
+  </table>
+
+  <h3><span class="no">7.1</span> <span data-i18n="s71">Group projects at university</span></h3>
+  <table>
+    <tbody>
+      <tr><td class="num">2025</td><td data-i18n="c1">Early fire detection: a turret with fire, gas and temperature sensors that sends Telegram alerts</td></tr>
+      <tr><td class="num">2024</td><td data-i18n="c2">SoltharinE: a solar charging station whose panel follows the sun, with IoT monitoring</td></tr>
+      <tr><td class="num">2024</td><td data-i18n="c3">Hallent: an automatic pesticide sprayer for chili crops, with IoT monitoring</td></tr>
+      <tr><td class="num">2024</td><td data-i18n="c4">Travel agency app and website (CodeIgniter, Android Studio)</td></tr>
+      <tr><td class="num">2023</td><td data-i18n="c5">Heartbeat sensor with a buzzer</td></tr>
+    </tbody>
+  </table>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="4">Page 4 of 5</span></div>
+</section>
+
+<section class="sheet" id="contact">
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <div class="pair">
+    <div>
+      <h2><span class="no">8</span> <span data-i18n="s8">Ordering information</span></h2>
+      <p data-i18n="or_p">There is one in stock. For a job, a project or a question, write to me in English, Indonesian or Japanese.</p>
+      <table>
+        <tbody>
+          <tr><th data-i18n="pin6">Email</th><td><a href="mailto:elganegan@gmail.com">elganegan@gmail.com</a></td></tr>
+          <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/in/elegan-bf">elegan-bf</a></td></tr>
+          <tr><th>GitHub</th><td><a href="https://github.com/Nagy354">Nagy354</a></td></tr>
+          <tr><th data-i18n="pin5">About me</th><td><a href="https://nagy354.github.io/nagy-bio/" data-i18n="or_bio">The less formal page</a></td></tr>
+          <tr><th data-i18n="or_pdf">On paper</th><td><a href="#" id="print" data-i18n="or_pdf2">Print this, or save it as a PDF</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h2><span class="no">9</span> <span data-i18n="s9">Revision history</span></h2>
+      <table>
+        <tbody>
+          <tr><td class="num">D</td><td data-i18n="rv4">23 December 2026. Redrawn as a datasheet. Added the timing diagram you can try and the errata.</td></tr>
+          <tr><td class="num">C</td><td data-i18n="rv3">23 December 2026. Corrected what I did in the Linux internship. Added WiFi Watchdog and Pairwise Ranker.</td></tr>
+          <tr><td class="num">B</td><td data-i18n="rv2">6 December 2026. Added Chartbeat and Kitbeat.</td></tr>
+          <tr><td class="num">A</td><td data-i18n="rv1">6 December 2026. First version, in three languages.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="5">Page 5 of 5</span></div>
+</section>
 </main>
 
 <script>
 const T = {
   id: {
-    nav_projects:"Proyek", nav_experience:"Pengalaman", nav_skills:"Keahlian", nav_contact:"Kontak",
-    loc:"Depok, Jawa Barat, Indonesia", goesby:"Biasa dipanggil Nagy",
-    role:"IoT &amp; embedded engineer · full-stack web",
-    lead:"Saya membangun sistem dari ujung ke ujung: sensor dan firmware mikrokontroler, layanan cloud dan AI, sampai dashboard web yang benar-benar dipakai orang. Saya suka mengukur dulu, baru memperbaiki.",
-    chip_degree:"D4 Teknologi Rekayasa Komputer, IPB University (2026)", chip_jlpt:"JLPT N2 (bahasa Jepang)", chip_lang:"Indonesia · Inggris · Jepang",
-    cta_projects:"Lihat proyek", cta_email:"Email",
-    h_featured:"Proyek utama", sub_featured:"Proyek Akhir, IPB University, 2026",
-    f_title:"Keamanan gudang berbasis dwell time dengan ESP32-CAM dan AI",
-    s1:"alarm palsu dari 50 percobaan non-loitering", s2:"pemicu PIR mentah yang berhasil disaring", s3:"benar secara keseluruhan (72 dari 95 percobaan)", s4:"ambang dwell time, ditentukan lewat uji lapangan",
-    f_prob_h:"Masalah", f_prob:"Sensor gerak PIR bereaksi terhadap apa saja: orang yang lewat, hewan, benda bergerak. Petugas kebanjiran notifikasi dan mulai mengabaikan yang benar-benar penting.",
-    f_sol_h:"Yang saya bangun", f_sol:"Tiga lapis penyaring. ESP32-CAM hanya memotret setelah seseorang diam di area selama 12 detik; layanan Python di DigitalOcean memeriksa foto dengan YOLOv8n; hanya manusia yang terkonfirmasi yang memicu notifikasi Telegram beserta fotonya. Jika WiFi putus, foto disimpan di kartu SD lalu dikirim ulang.",
-    f_did_h:"Bagian saya", f_did:"Seluruh sisi perangkat dan cloud: rangkaian dan casing cetak 3D, state machine firmware dan upload HTTPS bertahap, layanan YOLOv8n, serta 95 percobaan lapangan di empat waktu berbeda.",
-    f_lim_h:"Keterbatasan", f_lim:"Deteksi malam gagal (kamera terlalu gelap), terik siang membuat board kepanasan, dan panas membuat sinyal PIR putus-putus. Perbaikan berikutnya: kamera inframerah, pendinginan yang lebih baik, dan mengabaikan putusnya sinyal yang sangat singkat.",
-    cap_arch:"Arsitektur: edge → cloud → notifikasi", cap_proto:"Prototipe: rangkaian dan casing", cap_tg:"Notifikasi Telegram (keyakinan 93%)",
-    btn_code:"Kode, hasil, dan foto di GitHub",
-    h_more:"Proyek lainnya", sub_more:"Yang saya buat sendiri atau saat magang.",
-    k_web:"Aplikasi web full-stack · 2026",
-    p_titip:"Toko pre-order (jastip) untuk barang Jepang yang dikirim ke Indonesia. Harga Rupiah dihitung dari yen di server, pelanggan checkout dengan DP dan melacak pesanan, dan dashboard admin mengelola produk, harga, serta status pesanan. Dilengkapi rate limiting dan validasi di server.",
-    a_live:"Lihat situs →", a_dl:"Unduh →", a_private:"Kode bersifat privat",
-    t_dash:"Dashboard keamanan gudang", k_intern:"Magang, PT Synergy Dua Kawan Sejati · 2025",
-    p_dash:"Modul keamanan pada platform monitoring IoT perusahaan: deteksi terbaru dengan foto dan skor keyakinan, status peninjauan, statistik, dan ekspor CSV, terhubung dengan notifikasi Telegram.",
-    a_module:"Kode modul →", a_shared:"Platform bersama tim",
-    k_pwa:"Aplikasi web yang bisa di-install · 2026",
-    p_sport:"Pelacak latihan di rumah selama 9 minggu yang saya pakai di HP: rencana harian, checklist latihan, timer yang tetap jalan saat HP terkunci, tahapan push-up, dan catatan berat badan. Bisa dipakai offline, tanpa framework.",
-    a_open:"Buka aplikasi →",
-    k_desktop:"Aplikasi desktop Python · 2026",
-    k_ps4:"Aplikasi desktop Python · 2025–2026",
-    k_webapp:"Aplikasi browser · 2026", a_play:"Mainkan →",
-    p_kitbeat:"Drum kit virtual yang kamu rakit sendiri, dengan suara rekaman yang berubah sesuai kerasnya pukulan. Geser dan ubah ukuran tiap bagian, pakai sampel sendiri, atur ulang tombol, redam simbal, atau sambungkan drum elektrik lewat MIDI. Bisa mengiringi lagu apa pun dengan fitur perlambat dan loop, dan merekam permainan sebagai MIDI yang bisa diubah Chartbeat menjadi chart.",
-    p_chartbeat:"Mengubah MIDI drum menjadi lagu Clone Hero Pro Drums yang siap dimainkan: keempat tingkat kesulitan, drum fill dan star power, penyelarasan intro per bar, serta audio yang dikonversi ke .ogg. Setiap chart divalidasi sebelum ditulis, karena satu baris yang urutannya salah membuat game diam-diam menghapus lagu dari daftar.",
-    p_ps4:"Mengubah screenshot PS4 ke format yang diminta uploader Steam, dengan tetap menjaga tanggal aslinya. Saya menulis ulang skrip batch yang tidak andal menjadi aplikasi GUI dengan pemilih folder dan progress bar, memperbaiki bug pembacaan tanggal, dan menambahkan tes serta build .exe satu file.",
-    k_wd:"Program latar belakang Windows · 2026",
-    p_wd:"Adapter WiFi USB saya sering mati sendiri. Program ini memeriksanya setiap 10 detik, membedakan apakah adapter atau ISP yang bermasalah, dan me-restart adapter hanya kalau memang itu penyebabnya. Di minggu pertama, koneksi dipulihkan enam kali, masing-masing sekitar satu menit.",
-    p_pair:"Mengurutkan daftar apa pun dengan memilih di antara dua item setiap kali. Berkat binary insertion, 20 item cukup sekitar 60–70 pilihan, bukan 190 pasangan. Ada undo, nilai seri, dan progres yang tersimpan.",
-    k_bot:"Bot Discord · 2026",
-    p_bot:"Chatbot Discord yang berbicara dalam bahasa Indonesia, mengingat percakapan terakhir di tiap channel, dan menambahkan gambar hasil AI kalau diminta.",
-    t_case:"Casing perangkat cetak 3D", k_case:"Desain hardware · 2026",
-    p_case:"Casing untuk proyek akhir saya, didesain di Fusion 360 dan dicetak dengan PLA, dengan lubang untuk kamera dan sensor PIR serta ruang untuk baterai dan board.", tag_3d:"Cetak 3D",
-    h_xp:"Pengalaman", sub_xp:"Magang selama kuliah", x1_w:"Agu–Des 2025", x2_w:"Feb–Jun 2025", x1_o:"PT Synergy Dua Kawan Sejati, Jakarta Selatan", x2_o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor",
-    x1_t:"IoT Engineer Intern", x1_d:"Membangun modul keamanan pada dashboard monitoring IoT perusahaan (Next.js, Supabase), dengan data real-time dan notifikasi Telegram.",
-    x2_t:"Linux Engineer Intern", x2_d:"Bagian dari tim magang tiga orang yang membangun server Linux. Saya menyiapkan Munin untuk memantau server dan trafik jaringan, serta menginstal OwnCloud untuk penyimpanan file.",
-    h_skills:"Keahlian", sub_skills:"Yang sudah saya pakai di proyek nyata",
-    sk1:"Embedded &amp; hardware", sk1_d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360, Linux", sk2:"Software &amp; cloud", sk3:"AI", sk3_d:"Deteksi objek YOLOv8n, API LLM (Groq)",
-    sk4:"Jaringan", sk4_d:"MikroTik dan Cisco; kursus CCNAv7 (2022–2024)",
-    sk5:"Sertifikasi", sk5_d:"Hardware Installation Supervisor (BNSP, 2026); JLPT N3 (2025), N2 (2026); Kaggle Learn: Intro to Deep Learning, Computer Vision (2026)",
-    sk6:"Bahasa", sk6_d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar mandiri setiap hari selama 2 tahun)",
-    h_course:"Proyek kelompok di kampus",
-    c1:"Deteksi dini kebakaran dengan turret sensor dan notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya dengan panel pelacak matahari dan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai dengan monitoring IoT", c4:"Aplikasi agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan deteksi denyut dan alarm",
-    h_contact:"Kontak", sub_contact:"Saya sedang mencari posisi engineer, terutama di Jepang. Silakan hubungi saya.",
-    a_bio:"Tentang saya"
+    skip:"Langsung ke isi", pin1:"Proyek akhir", pin2:"Proyek", pin3:"Pengalaman", pin4:"Keahlian", pin5:"Tentang saya", pin6:"Email",
+    rev:"Rev. D, Desember 2026", fb:"Ada yang salah? Beri tahu saya", pg:"Halaman # dari 5",
+    role:"Engineer IoT dan embedded yang juga membuat aplikasi web. Biasa dipanggil Nagy.",
+    s1:"Fitur", s2:"Penggunaan", s3:"Deskripsi",
+    ft1:"Mengerjakan seluruh rantai: rangkaian, firmware ESP32, layanan cloud, sampai dashboard web",
+    ft2:"Menguji hasilnya: 95 percobaan di proyek akhir, dengan 0 alarm palsu pada 50 percobaan tanpa orang yang menetap",
+    ft3:"Berbahasa Indonesia, Inggris, dan Jepang (JLPT N2)",
+    ft4:"Dua kali magang: dashboard IoT dan server Linux",
+    ft5:"D4 Teknologi Rekayasa Komputer, IPB University, 2026, IPK 3,53 dari 4,00",
+    ft6:"Tujuh proyek pribadi yang bisa dibuka atau diunduh sekarang",
+    ap1:"Sistem embedded dan IoT", ap2:"Dashboard monitoring dan notifikasi", ap3:"Alat kecil yang menghilangkan kerepotan sehari-hari",
+    lead:"Saya membangun sistem mulai dari sensornya: firmware di mikrokontroler, layanan cloud yang memeriksa datanya, sampai dashboard yang dilihat orang. Saya suka mengukur dulu, baru memperbaiki. Saya sedang mencari pekerjaan sebagai engineer, terutama di Jepang.",
+    dev_c:"Informasi perangkat", dev1:"Status", dev1v:"Aktif, sedang mencari pekerjaan sebagai engineer", dev2:"Lokasi", dev2v:"Depok, Jawa Barat, Indonesia", dev3:"Nomor part", dev4:"Kode tanggal", dev4v:"2652: terakhir diperbarui tahun 26, minggu 52",
+    s4:"Proyek akhir: alarm gudang yang menunggu 12 detik",
+    f_sub:"Implementasi logika dwell time pada ESP32-CAM untuk mengurangi alarm palsu. Proyek Akhir D4, IPB University, Oktober 2025 sampai Juli 2026.",
+    s41:"Masalah dan idenya",
+    f_p1:"Sensor gerak PIR bereaksi terhadap apa saja: orang lewat, hewan, benda bergerak. Kalau notifikasinya terlalu banyak, akhirnya tidak ada yang melihat.",
+    f_p2:"Jadi alat ini menunggu dulu. Foto baru diambil kalau seseorang menetap selama 12 detik, dan notifikasi Telegram baru dikirim kalau model AI menemukan orang di foto itu. Kalau WiFi putus, fotonya disimpan di kartu SD dan dikirim belakangan.",
+    f_code:"Kode, hasil lengkap, dan foto di GitHub",
+    cap1:"Gambar 2. Demo: log sensor dan notifikasi saat seseorang menetap di depannya",
+    s42:"Diagram waktu",
+    t_p:"Coba sendiri: tahan tombolnya untuk berdiri di depan sensor. Kalau dilepas cepat, seperti orang yang hanya lewat, tidak ada yang dikirim. Di sini waktu berjalan empat kali lebih cepat.",
+    sig1:"Sensor gerak", sig2:"Timer dwell", sig3:"Foto", sig4:"Notifikasi Telegram", sig5:"Detik", hold:"Tahan untuk berdiri di sini",
+    cap2:"Gambar 3. Lamanya seseorang menetap menentukan hasilnya. Di sini notifikasi muncul 7 detik setelah foto, waktu tercepat yang terukur.",
+    st0:"Contoh: satu orang lewat, lalu satu orang lagi menetap.", st1:"Ada orang: # detik", st2:"Sudah 12 detik. Foto diambil dan dikirim ke cloud.", st3:"AI menemukan orang. Notifikasi Telegram dikirim.", st4:"Pergi setelah # detik. Tidak ada foto, tidak ada notifikasi.", st5:"Sudah pergi. Fotonya masih diperiksa.",
+    s43:"Diagram blok", b1:"Sensor PIR", b1d:"HC-SR501, setinggi 2,25 m, miring 15° ke bawah", b2d:"Timer 12 detik, kamera, kartu SD sebagai cadangan", b3d:"Penyimpanan foto dan database", w3:"dicek tiap 5 detik", b4:"Layanan Python", b4d:"YOLOv8n mencari orang, di DigitalOcean", b5:"Notifikasi", b5d:"Pesan Telegram beserta fotonya, dan dashboard web",
+    cap3:"Gambar 4. Dari sensor sampai ke HP",
+    s44:"Hasil uji", th1:"Parameter", th2:"Kondisi", th3:"Hasil",
+    r1a:"Alarm palsu", r1b:"50 percobaan tanpa orang yang menetap: 40 orang lewat, 5 hewan, 5 benda",
+    r2a:"Pemicu sensor yang ditahan", r2b:"50 percobaan yang sama",
+    r3a:"Satu orang menetap, terdeteksi", r3b:"10 percobaan di masing-masing 4 waktu (Gambar 5)", r3c:"17 dari 40",
+    r4a:"Dua orang menetap, terdeteksi", r4b:"5 percobaan", r4c:"5 dari 5",
+    r5a:"Benar secara keseluruhan", r5b:"Semua 95 percobaan", r5c:"72 (75,8%)",
+    r6a:"Pemeriksaan AI per foto", r6b:"YOLOv8n di server tanpa GPU, rata-rata",
+    r7a:"Notifikasi, setelah 12 detik", r7b:"Upload dari ESP32 paling lama, rata-rata 13,1 detik", r7c:"7 sampai 35 s",
+    g1:"Pagi", g2:"Siang", g3:"Sore", g4:"Malam", cap4:"Gambar 5. Satu orang menetap, terdeteksi dari 10 percobaan, per waktu",
+    s45:"Errata", er_p:"Yang masih salah, dan yang ingin saya coba berikutnya.", eh1:"Masalah dan penyebab", eh2:"Langkah berikutnya",
+    e1a:"Tidak mendeteksi orang di malam hari. Lampu flash terlalu lemah untuk kameranya.", e1b:"Kamera inframerah",
+    e2a:"Sering gagal di siang hari. Terik matahari membuat board kepanasan dan upload gagal.", e2b:"Pendinginan yang lebih baik",
+    e3a:"Timer mengulang sendiri. Panas membuat sinyal sensor putus-putus.", e3b:"Abaikan putus yang sangat singkat",
+    s46:"Bagian saya", did:"Rangkaian, casing cetak 3D, firmware, layanan cloud, dan semua 95 percobaan. Dashboard-nya adalah modul saya di platform yang dipakai bersama teman satu tim.",
+    cap5:"Gambar 1. Prototipe, terbuka dan tertutup", cap6:"Gambar 6. Casing di Fusion 360, dicetak dengan PLA", cap7:"Gambar 7. Notifikasi",
+    s5:"Proyek", a_shop:"Buka tokonya", a_play:"Mainkan", a_code:"Kode", a_dl:"Unduh", a_open:"Buka aplikasinya", a_module:"Kode modul saya",
+    m_titip:"Toko online, 2026", p_titip:"Toko untuk pre-order barang Jepang dari Indonesia (jastip). Server mengubah yen menjadi harga Rupiah, pelanggan membayar DP dan melacak pesanannya, dan halaman admin mengatur produk, harga, serta status pesanan.", w_titip:"Next.js, TypeScript, Prisma, dan PostgreSQL, di Railway. Kodenya privat.",
+    m_kit:"Drum kit di browser, 2026", p_kit:"Drum kit yang kamu susun sendiri. Mainkan dengan keyboard, sentuhan, atau drum elektrik sungguhan, perlambat lagu apa pun untuk mengiringinya, dan simpan permainanmu sebagai MIDI.",
+    m_chart:"Aplikasi Windows, 2026", p_chart:"Mengubah MIDI drum menjadi lagu Clone Hero yang bisa dimainkan, dengan keempat tingkat kesulitan. Setiap chart diperiksa sebelum disimpan, karena satu baris yang salah urutan membuat game menghapus lagunya tanpa memberi tahu alasannya.",
+    t_dash:"Dashboard keamanan gudang", m_dash:"Magang di PT Synergy Dua Kawan Sejati, 2025", p_dash:"Bagian keamanan dari platform IoT perusahaan. Setiap deteksi ditampilkan dengan foto dan tingkat keyakinannya, dan staf bisa meninjau, melihat statistik, serta mengekspor CSV.", w_dash:"Next.js dan Supabase. Platformnya dipakai bersama tim; modul ini buatan saya.",
+    m_wd:"Program latar belakang Windows, 2026", p_wd:"Adapter WiFi USB saya sering mati. Program ini memeriksanya setiap 10 detik, mencari tahu apakah adapter atau ISP yang bermasalah, dan me-restart adapter hanya kalau memang itu penyebabnya. Di minggu pertama, internet saya kembali enam kali, masing-masing sekitar satu menit.",
+    m_ps4:"Aplikasi Windows, 2025 sampai 2026", p_ps4:"Memasukkan screenshot PS4 ke Steam dengan tanggal pengambilan yang asli. Awalnya skrip batch yang salah membaca tanggal dan bisa menimpa file. Versi barunya memperbaiki keduanya, dan sekarang ada tesnya.",
+    m_sport:"Aplikasi web untuk HP, 2026", p_sport:"Rencana latihan rumah 9 minggu saya dalam bentuk aplikasi: latihan hari ini, timer yang tetap jalan saat layar terkunci, tahapan push-up, dan catatan berat badan. Bisa dipakai offline.",
+    m_pair:"Aplikasi web, 2026", p_pair:"Mengurutkan daftar apa pun dengan menanyakan dua item setiap kali. Dua puluh item cukup sekitar 60 sampai 70 pilihan, bukan 190 pasangan.",
+    m_bot:"Bot Discord, 2026", p_bot:"Mengobrol dalam bahasa Indonesia dan mengingat sepuluh pesan terakhir di tiap channel. Minta gambar, dan bot ini akan menambahkannya.", w_bot:"Python, discord.py, dan Groq API. Kodenya privat.",
+    s6:"Pengalaman dan pendidikan", xh1:"Kapan", xh2:"Apa",
+    x1w:"Agu sampai Des 2025", x1t:"IoT Engineer Intern", x1o:"PT Synergy Dua Kawan Sejati, Jakarta Selatan", x1d:"Membangun modul keamanan pada dashboard monitoring IoT perusahaan (Next.js, Supabase), dengan data real-time dan notifikasi Telegram.",
+    x2w:"Feb sampai Jun 2025", x2t:"Linux Engineer Intern", x2o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor", x2d:"Bagian dari tim magang tiga orang yang membangun server Linux. Saya menyiapkan Munin untuk memantau server dan trafik jaringan, serta menginstal OwnCloud untuk penyimpanan file.",
+    x3w:"Jul 2022 sampai Agu 2026", x3t:"D4 Teknologi Rekayasa Komputer", x3d:"IPB University, Bogor. IPK 3,53 dari 4,00, cum laude.",
+    s7:"Keahlian dan sertifikat", k1:"Hardware", k1d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360", k2:"Software", k3:"Server dan alat", k4d:"Deteksi objek dengan YOLOv8n, API model bahasa (Groq)", k5:"Jaringan", k5d:"Router MikroTik dan Cisco, tiga kursus CCNAv7 (2022 sampai 2024)", k6:"Bahasa", k6d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar sendiri setiap hari selama dua tahun)", k7:"Sertifikat", k7d:"Hardware Installation Supervisor, BNSP (Oktober 2026). JLPT N2 (Juli 2026) dan N3 (Juli 2025). Kaggle Learn: Intro to Deep Learning, Computer Vision (Desember 2026).",
+    s71:"Proyek kelompok di kampus", c1:"Deteksi dini kebakaran: turret dengan sensor api, gas, dan suhu yang mengirim notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya yang panelnya mengikuti matahari, dengan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai, dengan monitoring IoT", c4:"Aplikasi dan situs web agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan buzzer",
+    s8:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Halaman yang lebih santai", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
+    s9:"Riwayat revisi", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
   },
   ja: {
-    nav_projects:"プロジェクト", nav_experience:"経験", nav_skills:"スキル", nav_contact:"連絡先",
-    loc:"インドネシア・西ジャワ州デポック", goesby:"ニックネーム：ナギ（Nagy）",
-    role:"IoT・組み込みエンジニア／フルスタックWeb",
-    lead:"センサーとマイコンのファームウェアから、クラウドとAI、実際に使われるWebダッシュボードまで、システムを一通り作ります。「まず測って、それから直す」ことを大切にしています。",
-    chip_degree:"IPB大学 コンピュータ工学技術学科（D4）2026年卒", chip_jlpt:"日本語能力試験 N2", chip_lang:"インドネシア語・英語・日本語",
-    cta_projects:"プロジェクトを見る", cta_email:"メール",
-    h_featured:"代表プロジェクト", sub_featured:"卒業研究、IPB大学、2026年",
-    f_title:"ESP32-CAMとAIによる「滞留時間」判定の倉庫セキュリティ",
-    s1:"留まらない50回のテストで誤報0件", s2:"件のPIR反応をすべて除外", s3:"全体の正解率（95回中72回）", s4:"滞留時間のしきい値（現場テストで決定）",
-    f_prob_h:"課題", f_prob:"PIR人感センサーは、通り過ぎる人、動物、動く物など、あらゆる動きに反応します。通知が多すぎて、担当者が本物の警報を見過ごしてしまいます。",
-    f_sol_h:"作ったもの", f_sol:"3段階のフィルターです。ESP32-CAMは人が12秒留まったときだけ撮影し、DigitalOcean上のPythonサービスがYOLOv8nで写真を確認し、人が確認できた場合だけ写真つきでTelegramに通知します。Wi-Fiが切れたときは写真をSDカードに保存し、あとで再送します。",
-    f_did_h:"担当", f_did:"デバイスとクラウドの全体：回路と3Dプリントのケース、ファームウェアの状態遷移と分割HTTPS送信、YOLOv8nのサービス、そして4つの時間帯での95回の現場テストです。",
-    f_lim_h:"うまくいかなかった点", f_lim:"夜はカメラが暗く検知できず、昼の直射日光でボードが発熱し、熱でPIRの信号が途切れました。改善案は、赤外線カメラ、放熱の強化、ごく短い信号の途切れを無視する処理です。",
-    cap_arch:"構成：エッジ → クラウド → 通知", cap_proto:"試作機：回路とケース", cap_tg:"Telegram通知（信頼度93%）",
-    btn_code:"コード・結果・写真（GitHub）",
-    h_more:"その他のプロジェクト", sub_more:"個人やインターンシップで作ったもの",
-    k_web:"フルスタックWebアプリ・2026年",
-    p_titip:"日本の商品をインドネシアへ届ける予約販売（ジャスティップ）のWebショップです。円からルピアへの価格計算はサーバーで行い、お客様は前金で注文して配送状況を確認でき、管理画面で商品・価格・注文状況を管理します。レート制限とサーバー側の入力チェックも実装しました。",
-    a_live:"サイトを見る →", a_dl:"ダウンロード →", a_private:"コードは非公開",
-    t_dash:"倉庫セキュリティのダッシュボード", k_intern:"インターンシップ、PT Synergy Dua Kawan Sejati・2025年",
-    p_dash:"会社のIoT監視プラットフォームのセキュリティ機能です。写真と信頼度つきの検知一覧、確認状況、統計、CSV出力を作り、Telegram通知と連携しました。",
-    a_module:"モジュールのコード →", a_shared:"チームの共同プラットフォーム",
-    k_pwa:"インストールできるWebアプリ・2026年",
-    p_sport:"自分のスマホで使っている9週間の自宅トレーニング記録アプリです。毎日のメニュー、チェックリスト、画面ロック中も正確なタイマー、腕立て伏せの段階、体重記録があります。オフラインでも動き、フレームワークは使っていません。",
-    a_open:"アプリを開く →",
-    k_desktop:"Pythonデスクトップアプリ・2026年",
-    k_ps4:"Pythonデスクトップアプリ・2025〜2026年",
-    k_webapp:"ブラウザアプリ・2026年", a_play:"遊んでみる →",
-    p_kitbeat:"自分で組み立てるバーチャルドラムキットです。録音した音が、叩く強さで変わります。パーツの移動やサイズ変更、自作サンプルの読み込み、キーの割り当て変更、シンバルのチョークができ、電子ドラムをMIDIでつなぐこともできます。好きな曲に合わせて速度を落としたりループしたりしながら練習でき、演奏をMIDIで録音すればChartbeatで譜面にできます。",
-    p_chartbeat:"ドラムのMIDIから、すぐに遊べるClone HeroのPro Drums用の曲を作ります。4つの難易度、ドラムフィルとスターパワー、小節単位でのイントロ合わせ、音声の.oggへの変換まで行います。順番が1行でも狂うとゲームが曲を黙って一覧から外してしまうため、書き出す前に必ず譜面を検証します。",
-    p_ps4:"PS4のスクリーンショットを、元の日付を保ったままSteamのアップローダー用の形式に変換します。不安定だったバッチスクリプトを、フォルダ選択と進捗バーのあるGUIアプリに書き直し、日付の読み取りのバグを直し、テストと1ファイルの.exeビルドを追加しました。",
-    k_wd:"Windowsの常駐プログラム・2026年",
-    p_wd:"USBのWi-Fiアダプターがよく止まるので作りました。10秒ごとに確認し、原因がアダプターか回線かを見分けて、アダプターのときだけ自動で再起動します。最初の1週間で6回、どれも約1分で接続が戻りました。",
-    p_pair:"2つのうち上だと思うほうを選んでいくだけで、どんなリストにも順位をつけられます。二分挿入を使うので、20項目なら190通りの総当たりではなく約60〜70回で終わります。元に戻す、同順位、途中保存ができます。",
-    k_bot:"Discordボット・2026年",
-    p_bot:"インドネシア語で会話するDiscordのチャットボットです。チャンネルごとに直近の会話を覚え、画像を頼むとAIで作った画像を付けて返信します。",
-    t_case:"3Dプリントのデバイスケース", k_case:"ハードウェア設計・2026年",
-    p_case:"卒業研究のケースです。Fusion 360で設計してPLAで印刷し、カメラとPIRセンサー用の穴と、バッテリーと基板のスペースを作りました。", tag_3d:"3Dプリント",
-    h_xp:"経験", sub_xp:"在学中のインターンシップ", x1_w:"2025年8月〜12月", x2_w:"2025年2月〜6月", x1_o:"PT Synergy Dua Kawan Sejati、南ジャカルタ", x2_o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian、ボゴール",
-    x1_t:"IoTエンジニア（インターン）", x1_d:"会社のIoT監視ダッシュボードのセキュリティ機能（Next.js、Supabase）を開発しました。リアルタイムのデータ表示とTelegram通知があります。",
-    x2_t:"Linuxエンジニア（インターン）", x2_d:"インターン3人のチームでLinuxサーバーを作りました。私はMunin（サーバーとネットワークの監視ツール）と、OwnCloud（ファイル共有）のインストールを担当しました。",
-    h_skills:"スキル", sub_skills:"実際のプロジェクトで使ったもの",
-    sk1:"組み込み・ハードウェア", sk1_d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360、Linux", sk2:"ソフトウェア・クラウド", sk3:"AI", sk3_d:"YOLOv8nによる物体検出、LLMのAPI（Groq）",
-    sk4:"ネットワーク", sk4_d:"MikroTik、Cisco、CCNAv7の講座（2022〜2024年）",
-    sk5:"資格", sk5_d:"Hardware Installation Supervisor（BNSP、2026年）、日本語能力試験N3（2025年）・N2（2026年）、Kaggle Learn：Intro to Deep Learning・Computer Vision（2026年）",
-    sk6:"言語", sk6_d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）",
-    h_course:"大学のグループプロジェクト",
-    c1:"センサー付き旋回台とTelegram通知による火災の早期検知", c2:"SoltharinE：太陽を追尾するパネルとIoT監視の太陽光充電ステーション", c3:"Hallent：IoT監視つきの、唐辛子畑用の自動農薬散布機", c4:"旅行代理店アプリ（CodeIgniter、Android Studio）", c5:"脈拍を検出して知らせる心拍センサー",
-    h_contact:"連絡先", sub_contact:"日本でのエンジニア職を中心に探しています。お気軽にご連絡ください。",
-    a_bio:"自己紹介ページ"
+    skip:"本文へ", pin1:"卒業研究", pin2:"プロジェクト", pin3:"経験", pin4:"スキル", pin5:"自己紹介", pin6:"メール",
+    rev:"Rev. D　2026年12月", fb:"間違いがあれば教えてください", pg:"# / 5ページ",
+    role:"IoT・組み込みエンジニア。Webアプリも作ります。ニックネームはナギ（Nagy）です。",
+    s1:"特長", s2:"用途", s3:"概要",
+    ft1:"回路、ESP32のファームウェア、クラウド、Webダッシュボードまで一通り作れます",
+    ft2:"作ったものはテストで確かめます。卒業研究では95回テストし、人がとどまらない50回で誤報は0件でした",
+    ft3:"日本語（JLPT N2）、英語、インドネシア語が使えます",
+    ft4:"インターンを2回経験（IoTダッシュボード、Linuxサーバー）",
+    ft5:"IPB大学 コンピュータ工学技術学科（4年制）2026年卒業、GPA 3.53/4.00",
+    ft6:"すぐに開ける、またはダウンロードできる個人プロジェクトが7つ",
+    ap1:"組み込み・IoTシステム", ap2:"監視ダッシュボードと通知", ap3:"毎日の小さな不便をなくすツール",
+    lead:"センサーから画面まで、システム全体を作ります。マイコンのファームウェア、そのデータを確認するクラウド、人が見るダッシュボードまでです。まず測って、それから直すのが好きです。今、エンジニアの仕事を、特に日本で探しています。",
+    dev_c:"製品情報", dev1:"状態", dev1v:"稼働中。エンジニアの仕事を探しています", dev2:"所在地", dev2v:"インドネシア 西ジャワ州 デポック", dev3:"型番", dev4:"製造週", dev4v:"2652（最終更新：26年 第52週）",
+    s4:"卒業研究：12秒待ってから知らせる倉庫の警報",
+    f_sub:"ESP32-CAMの滞留時間ロジックによる誤報の削減。IPB大学 卒業研究、2025年10月〜2026年7月。",
+    s41:"課題とアイデア",
+    f_p1:"PIRセンサーは、通り過ぎる人、動物、動く物など、何にでも反応します。通知が多すぎると、だれも見なくなります。",
+    f_p2:"そこで、この装置は少し待ちます。人が12秒とどまったときだけ写真を撮り、AIがその写真に人を見つけたときだけ、Telegramに通知します。Wi-Fiが切れたときは、写真をSDカードに保存して、あとで送ります。",
+    f_code:"コード、結果の詳細、写真（GitHub）",
+    cap1:"図2　デモ動画：人がとどまったときのセンサーのログと通知",
+    s42:"タイミングチャート",
+    t_p:"試してみてください。ボタンを押している間、センサーの前に立っていることになります。早く離すと、通り過ぎた人と同じで、何も送られません。ここでは時間が4倍の速さで進みます。",
+    sig1:"人感センサー", sig2:"滞留タイマー", sig3:"写真", sig4:"Telegram通知", sig5:"秒", hold:"押している間、ここに立つ",
+    cap2:"図3　とどまる時間で結果が変わります。ここでは写真の7秒後に通知が届きます（測定した中で一番速い時間）。",
+    st0:"例：1人は通り過ぎ、もう1人はとどまります。", st1:"人がいます：#秒", st2:"12秒たちました。写真を撮って、クラウドに送りました。", st3:"AIが人を見つけました。Telegramに通知しました。", st4:"#秒でいなくなりました。写真も通知もありません。", st5:"いなくなりました。写真はまだ確認中です。",
+    s43:"ブロック図", b1:"PIRセンサー", b1d:"HC-SR501、高さ2.25 m、下向き15°", b2d:"12秒タイマー、カメラ、予備のSDカード", b3d:"写真の保存とデータベース", w3:"5秒ごとに確認", b4:"Pythonサービス", b4d:"YOLOv8nで人を探す（DigitalOcean）", b5:"通知", b5d:"写真つきのTelegram通知とWebダッシュボード",
+    cap3:"図4　センサーからスマホまで",
+    s44:"試験結果", th1:"項目", th2:"条件", th3:"結果",
+    r1a:"誤報", r1b:"人がとどまらない50回（通行人40、動物5、物5）",
+    r2a:"止めたセンサー反応", r2b:"同じ50回",
+    r3a:"1人がとどまった場合の検知", r3b:"4つの時間帯で10回ずつ（図5）", r3c:"40回中17回",
+    r4a:"2人がとどまった場合の検知", r4b:"5回", r4c:"5回中5回",
+    r5a:"全体の正解", r5b:"95回すべて", r5c:"72回（75.8%）",
+    r6a:"写真1枚のAI確認", r6b:"GPUなしのサーバーでYOLOv8n、平均",
+    r7a:"12秒後から通知まで", r7b:"ESP32からの送信に一番時間がかかる（平均13.1秒）", r7c:"7〜35 s",
+    g1:"朝", g2:"昼", g3:"夕方", g4:"夜", cap4:"図5　1人がとどまった場合の検知数（10回中、時間帯別）",
+    s45:"エラッタ（既知の問題）", er_p:"まだうまくいかない点と、次に試したいことです。", eh1:"問題と原因", eh2:"次の対策",
+    e1a:"夜は人を検知できない。フラッシュがカメラに対して弱すぎる。", e1b:"赤外線カメラ",
+    e2a:"昼はほとんど検知できない。直射日光でボードが熱くなり、送信に失敗する。", e2b:"放熱の改善",
+    e3a:"タイマーが勝手に最初に戻る。熱でセンサーの信号が途切れる。", e3b:"ごく短い途切れを無視する",
+    s46:"担当したこと", did:"回路、3Dプリントのケース、ファームウェア、クラウドのサービス、95回のテストをすべて担当しました。ダッシュボードは、チームで共有しているプラットフォームの中の、自分のモジュールです。",
+    cap5:"図1　試作機（中と外）", cap6:"図6　Fusion 360で設計したケース（PLAで印刷）", cap7:"図7　通知",
+    s5:"プロジェクト", a_shop:"ショップを開く", a_play:"遊んでみる", a_code:"コード", a_dl:"ダウンロード", a_open:"アプリを開く", a_module:"担当モジュールのコード",
+    m_titip:"オンラインショップ、2026年", p_titip:"日本の商品をインドネシアから予約できるショップ（ジャスティップ）です。サーバーが円からルピアの価格を計算し、お客様は前金を払って注文の状況を確認できます。管理画面で商品、価格、注文状況を管理します。", w_titip:"Next.js、TypeScript、Prisma、PostgreSQL。Railwayで公開。コードは非公開です。",
+    m_kit:"ブラウザのドラムキット、2026年", p_kit:"自分で並べて作るドラムキットです。キーボード、タッチ、本物の電子ドラムで叩けます。好きな曲をゆっくり流して練習でき、演奏はMIDIで保存できます。",
+    m_chart:"Windowsアプリ、2026年", p_chart:"ドラムのMIDIから、すぐに遊べるClone Heroの曲を作ります。難易度は4つです。1行でも順番が違うと、ゲームが理由も言わずに曲を消してしまうので、保存する前に必ず譜面を確認します。",
+    t_dash:"倉庫セキュリティのダッシュボード", m_dash:"PT Synergy Dua Kawan Sejatiでのインターン、2025年", p_dash:"会社のIoTプラットフォームのセキュリティ機能です。検知を写真と信頼度つきで一覧にし、担当者が確認したり、統計を見たり、CSVで出力したりできます。", w_dash:"Next.js、Supabase。プラットフォームはチームの共同開発で、このモジュールを担当しました。",
+    m_wd:"Windowsの常駐プログラム、2026年", p_wd:"USBのWi-Fiアダプターがよく止まるので作りました。10秒ごとに確認し、原因がアダプターか回線かを見分けて、アダプターのときだけ再起動します。最初の1週間で6回、どれも約1分でネットが戻りました。",
+    m_ps4:"Windowsアプリ、2025〜2026年", p_ps4:"PS4のスクリーンショットを、本当に撮った日付のままSteamに入れます。最初は日付を間違えたり、ファイルを上書きしたりするバッチファイルでした。作り直して両方を直し、テストも付けました。",
+    m_sport:"スマホ用Webアプリ、2026年", p_sport:"自分の9週間の自宅トレーニングをアプリにしました。今日のメニュー、画面をロックしても止まらないタイマー、腕立て伏せの段階、体重の記録があります。オフラインでも使えます。",
+    m_pair:"Webアプリ、2026年", p_pair:"2つずつ比べるだけで、どんなリストにも順位をつけられます。20項目なら、190通り全部ではなく、約60〜70回で終わります。",
+    m_bot:"Discordボット、2026年", p_bot:"インドネシア語で会話し、チャンネルごとに最後の10件を覚えています。画像を頼むと、画像も付けて返します。", w_bot:"Python、discord.py、Groq API。コードは非公開です。",
+    s6:"経験と学歴", xh1:"期間", xh2:"内容",
+    x1w:"2025年8月〜12月", x1t:"IoTエンジニア（インターン）", x1o:"PT Synergy Dua Kawan Sejati、南ジャカルタ", x1d:"会社のIoT監視ダッシュボードのセキュリティ機能（Next.js、Supabase）を開発しました。リアルタイムのデータ表示とTelegram通知があります。",
+    x2w:"2025年2月〜6月", x2t:"Linuxエンジニア（インターン）", x2o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian、ボゴール", x2d:"インターン3人のチームでLinuxサーバーを作りました。私はMuninを使ったサーバーとネットワークの監視と、OwnCloud（ファイル共有）のインストールを担当しました。",
+    x3w:"2022年7月〜2026年8月", x3t:"応用科学学士（D4）コンピュータ工学技術学科", x3d:"IPB大学、ボゴール。GPA 3.53/4.00、優等。",
+    s7:"スキルと資格", k1:"ハードウェア", k1d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360", k2:"ソフトウェア", k3:"サーバー・ツール", k4d:"YOLOv8nによる物体検出、LLMのAPI（Groq）", k5:"ネットワーク", k5d:"MikroTikとCiscoのルーター、CCNAv7の講座3つ（2022〜2024年）", k6:"言語", k6d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）", k7:"資格・講座", k7d:"Hardware Installation Supervisor、BNSP（2026年10月）。日本語能力試験N2（2026年7月）、N3（2025年7月）。Kaggle Learn：Intro to Deep Learning、Computer Vision（2026年12月）。",
+    s71:"大学のグループプロジェクト", c1:"火災の早期検知：炎・ガス・温度センサー付きの旋回台とTelegram通知", c2:"SoltharinE：パネルが太陽を追いかける充電ステーション（IoT監視つき）", c3:"Hallent：唐辛子畑の自動農薬散布機（IoT監視つき）", c4:"旅行代理店のアプリとWebサイト（CodeIgniter、Android Studio）", c5:"ブザー付きの心拍センサー",
+    s8:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"もっと気軽な自己紹介ページ", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
+    s9:"改訂履歴", rv4:"2026年12月23日　データシートの形に作り直し。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
   }
 };
-const nodes = document.querySelectorAll('[data-i18n]');
-nodes.forEach(n => { n.dataset.en = n.innerHTML; });
+const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", pg:"Page # of 5" };
+let lang = 'en';
+const tr = (k, n) => ((T[lang] && T[lang][k]) || EN[k]).replace('#', n);
+
+/* language switch: English is in the page itself, the rest is in T under the same key */
+const nodes = [...document.querySelectorAll('[data-i18n]')];
+nodes.forEach(n => { n.dataset.en = n.textContent; });
 function setLang(l) {
-  nodes.forEach(n => { const k = n.dataset.i18n; n.innerHTML = (l === 'en' || !T[l] || !T[l][k]) ? n.dataset.en : T[l][k]; });
+  lang = l;
+  if (l === 'ja' && !document.getElementById('jaf')) {
+    const f = document.createElement('link'); f.id = 'jaf'; f.rel = 'stylesheet';
+    f.href = 'https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap'; document.head.append(f);
+  }
+  nodes.forEach(n => { n.textContent = (T[l] && T[l][n.dataset.i18n]) || n.dataset.en; });
+  document.querySelectorAll('.pg').forEach(n => { n.textContent = tr('pg', n.dataset.n); });
   document.documentElement.lang = l;
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+  document.querySelectorAll('.sw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   try { localStorage.setItem('lang', l); } catch (e) {}
+  timing.relabel();
 }
-document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-let start = 'en';
+
+/* timing diagram: the firmware's rules, sped up */
+const timing = (() => {
+  const cv = document.getElementById('tcv'), ctx = cv.getContext('2d'), out = document.getElementById('tst'), btn = document.getElementById('hold');
+  const DWELL = 12, AGAIN = 10, DELAY = 7, SPEED = 4, SPAN = 40, DT = .1;
+  let s, said = ['st0'], raf = 0, last = 0;
+  const fresh = () => ({ t: 0, here: false, stay: 0, next: DWELL, photos: [], alerts: [], pir: [], ramp: [], quiet: 0 });
+  function step(q) {
+    q.t += DT;
+    if (q.here) {
+      q.stay += DT; q.quiet = 0;
+      if (q.stay >= q.next) { q.photos.push(q.t); q.alerts.push(q.t + DELAY); q.next += AGAIN; }
+    } else q.quiet += DT;
+    q.pir.push(q.here ? 1 : 0); q.ramp.push(q.here ? Math.min(1, q.stay / DWELL) : 0);
+  }
+  function leave(q) { q.here = false; q.stay = 0; q.next = DWELL; }
+  function example() {
+    s = fresh();
+    while (s.t < SPAN) {
+      const want = (s.t >= 3 && s.t < 8) || (s.t >= 14 && s.t < 31);
+      if (want && !s.here) s.here = true; else if (!want && s.here) leave(s);
+      step(s);
+    }
+  }
+  function say(k, n) { said = [k, n]; out.textContent = tr(k, n); }
+  function draw() {
+    const dpr = devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+    if (!W) return;
+    if (cv.width !== Math.round(W * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    const t0 = Math.max(0, s.t - SPAN), x = t => (t - t0) / SPAN * W, R = 46;
+    ctx.font = '12px Arial, sans-serif'; ctx.textAlign = 'center';
+    for (let t = Math.ceil(t0 / 4) * 4; t <= t0 + SPAN; t += 4) {
+      ctx.fillStyle = '#c4c4c4'; ctx.fillRect(Math.round(x(t)), 0, 1, R * 4);
+      ctx.fillStyle = '#000'; if (x(t) > 8 && x(t) < W - 8 && (W > 420 || t % 8 === 0)) ctx.fillText(t, x(t), R * 4 + 16);
+    }
+    ctx.fillStyle = '#9b9b9b'; for (let r = 1; r < 5; r++) ctx.fillRect(0, R * r - 1, W, 1);
+    const line = (r, f, colour) => {
+      ctx.strokeStyle = colour; ctx.lineWidth = 2.2; ctx.lineJoin = 'miter'; ctx.beginPath();
+      const a = Math.floor(t0 / DT); let prev = null;
+      for (let i = a; i < s.pir.length; i++) {
+        const v = f(i), px = x(i * DT), py = R * r + 36 - v * 26;
+        if (prev === null) ctx.moveTo(px, py); else if (v !== prev && Math.abs(v - prev) > .5) { ctx.lineTo(px, R * r + 36 - prev * 26); ctx.lineTo(px, py); } else ctx.lineTo(px, py);
+        prev = v;
+      }
+      ctx.stroke();
+    };
+    line(0, i => s.pir[i], '#000');
+    ctx.setLineDash([4, 3]); ctx.strokeStyle = '#c21f26'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, R + 10); ctx.lineTo(W, R + 10); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = '#c21f26'; ctx.textAlign = 'right'; ctx.fillText('12 s', W - 4, R + 22);
+    line(1, i => s.ramp[i], '#0b40a8');
+    const pulse = (r, list, colour, w) => {
+      const y = R * r + 36; ctx.strokeStyle = colour; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.moveTo(0, y);
+      list.filter(t => t <= s.t && t + w > t0).forEach(t => { ctx.lineTo(x(t), y); ctx.lineTo(x(t), y - 26); ctx.lineTo(x(Math.min(t + w, s.t)), y - 26); if (t + w <= s.t) ctx.lineTo(x(t + w), y); });
+      const end = list.find(t => t <= s.t && t + w > s.t); if (!end) ctx.lineTo(x(s.t), y); ctx.stroke();
+    };
+    pulse(2, s.photos, '#000', 1); pulse(3, s.alerts, '#c21f26', 1.6);
+  }
+  function loop(now) {
+    let n = Math.min(12, Math.round((now - last) / 1000 * SPEED / DT)); if (n > 0) last = now;
+    while (n-- > 0) {
+      const p = s.photos.length, a = s.alerts.filter(t => t <= s.t).length;
+      step(s);
+      if (s.photos.length > p && s.photos.length === 1) say('st2');
+      else if (s.alerts.filter(t => t <= s.t).length > a) say('st3');
+      else if (s.here && !s.photos.length) say('st1', Math.floor(s.stay));
+    }
+    draw();
+    const pending = s.alerts.some(t => t > s.t - 3);
+    raf = s.here || pending || s.quiet < 5 ? requestAnimationFrame(loop) : 0;
+  }
+  function down(e) {
+    if (e) e.preventDefault();
+    if (s && s.live && s.here) return;
+    if (!raf) { s = fresh(); s.live = true; for (let i = 0; i < 10; i++) step(s); last = performance.now(); raf = requestAnimationFrame(loop); }
+    s.photos = s.photos.filter(t => t > s.t - SPAN); s.here = true; s.first = s.photos.length; btn.classList.add('on'); btn.focus({ preventScroll: true });
+    if (s.photos.length) { s.photos = []; s.alerts = []; }
+  }
+  function up() {
+    if (!s || !s.live || !s.here) return;
+    const n = Math.floor(s.stay); btn.classList.remove('on');
+    if (s.stay < DWELL) say('st4', n); else if (s.alerts.some(t => t > s.t)) say('st5');
+    leave(s);
+  }
+  btn.addEventListener('pointerdown', down); addEventListener('pointerup', up); addEventListener('pointercancel', up); addEventListener('blur', up);
+  btn.addEventListener('contextmenu', e => e.preventDefault());
+  btn.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) down(e); else if (e.key === ' ' || e.key === 'Enter') e.preventDefault(); });
+  btn.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') up(); });
+  addEventListener('resize', draw);
+  example();
+  return { relabel() { say(...said); draw(); } };
+})();
+
+document.querySelectorAll('.sw button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+let start = '';
 try { start = localStorage.getItem('lang') || ''; } catch (e) {}
 if (!start) { const nl = (navigator.language || 'en').slice(0, 2); start = ['id', 'ja'].includes(nl) ? nl : 'en'; }
 setLang(start);
+
+document.getElementById('print').addEventListener('click', e => { e.preventDefault(); print(); });
+
+/* row numbers printed along the edge, like on the real board */
+const rows = document.querySelector('.rows');
+const number = () => { rows.textContent = ''; const n = Math.floor(document.documentElement.scrollHeight / 20); rows.textContent = Array.from({ length: n }, (_, i) => String(i + 1).padStart(2, '0')).join('\n'); };
+addEventListener('load', number); addEventListener('resize', number);
 </script>
 </body>
 </html>
