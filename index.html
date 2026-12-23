@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nagy · Portfolio</title>
+<title>Elegan Basyaton Fiihudan (Nagy) · Portfolio</title>
 <meta name="description" content="Elegan Basyaton Fiihudan (Nagy): IoT and embedded engineer, full-stack web. Projects, experience and skills.">
+<link rel="canonical" href="https://nagy354.github.io/">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#151712">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nagy354.github.io/">
 <meta property="og:title" content="Portfolio: Elegan Basyaton Fiihudan (Nagy)">
@@ -17,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Elegan Basyaton Fiihudan", "alternateName": "Nagy", "url": "https://nagy354.github.io/", "jobTitle": "IoT and embedded engineer", "email": "mailto:elganegan@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Depok", "addressRegion": "West Java", "addressCountry": "ID"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "IPB University"}, "knowsLanguage": ["id", "en", "ja"], "sameAs": ["https://github.com/Nagy354", "https://www.linkedin.com/in/elegan-bf"]}</script>
 <style>
   :root {
     --paper: #fbfaf4;
@@ -38,7 +42,9 @@
     }
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--grass); outline-offset: 2px; }
   body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.7; font-size: 16px; }
   a { color: var(--grass-deep); text-underline-offset: 3px; text-decoration-thickness: 1px; }
   a:hover { color: var(--grass); }
@@ -252,24 +258,13 @@
       </article>
 
       <article class="card">
-        <div class="shot" style="background:#1a1f45"><img src="assets/sportacus.jpg" alt="Sportacus workout tracker timer screen" loading="lazy" style="object-fit:contain"></div>
+        <div class="shot" style="background:#111317"><img src="assets/kitbeat.jpg" alt="Kitbeat virtual drum kit with labeled pads and key bindings" loading="lazy" style="object-position:center 62%"></div>
         <div class="body">
-          <h3>Sportacus</h3>
-          <div class="kind" data-i18n="k_pwa">Installable web app · 2026</div>
-          <p data-i18n="p_sport">A 9-week home workout tracker I use on my phone: daily plan, exercise checklist, a timer that keeps time even when the phone is locked, push-up progression and a weight log. One HTML file, no frameworks.</p>
-          <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
-          <div class="actions"><a href="https://nagy354.github.io/personal-workout/" data-i18n="a_open">Open the app →</a><a href="https://github.com/Nagy354/personal-workout">GitHub</a></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shot" style="background:#000"><img src="assets/ps4-steam.jpg" alt="PS4 to Steam" loading="lazy" style="object-fit:contain;object-position:center;padding:0 24px"></div>
-        <div class="body">
-          <h3>PS4-to-Steam Screenshot Tool</h3>
-          <div class="kind" data-i18n="k_desktop">Python desktop app · 2026</div>
-          <p data-i18n="p_ps4">Converts PS4 screenshots into the format Steam's uploader expects, keeping the original date. I rewrote an unreliable batch script as a GUI app with folder pickers and a progress bar, fixed its date-parsing bugs, and added tests and a one-file .exe build.</p>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Pillow</span><span class="tag">PyInstaller</span><span class="tag">GitHub Actions</span></div>
-          <div class="actions"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">GitHub →</a></div>
+          <h3>Kitbeat</h3>
+          <div class="kind" data-i18n="k_webapp">Browser app · 2026</div>
+          <p data-i18n="p_kitbeat">A virtual drum kit you build yourself, with recorded sounds that change with how hard you hit. Drag and resize pieces, load your own samples, remap keys, choke cymbals, or connect an electronic kit over MIDI. It plays along to any song with slow-down and looping, and records takes as MIDI that Chartbeat can turn into a chart.</p>
+          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Web Audio</span><span class="tag">Web MIDI</span><span class="tag">GitHub Pages</span></div>
+          <div class="actions"><a href="https://nagy354.github.io/kitbeat/" data-i18n="a_play">Play it →</a><a href="https://github.com/Nagy354/kitbeat">GitHub</a></div>
         </div>
       </article>
 
@@ -285,24 +280,46 @@
       </article>
 
       <article class="card">
-        <div class="shot" style="background:#111317"><img src="assets/kitbeat.jpg" alt="Kitbeat virtual drum kit with labeled pads and key bindings" loading="lazy" style="object-position:center 70%"></div>
+        <div class="shot" style="background:#0f1612"><img src="assets/wifi-watchdog.jpg" alt="WiFi Watchdog result: adapter restarted at 12:44:06, connection back at 12:45:14" loading="lazy" style="object-fit:contain;object-position:center"></div>
         <div class="body">
-          <h3>Kitbeat</h3>
-          <div class="kind" data-i18n="k_webapp">Browser app · 2026</div>
-          <p data-i18n="p_kitbeat">A virtual drum kit you build yourself: drag and resize pieces, load your own samples, remap keys, or play it with an electronic kit over MIDI. It plays along to any song with slow-down and looping, and records takes as MIDI that Chartbeat can turn into a chart.</p>
-          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Web Audio</span><span class="tag">Web MIDI</span><span class="tag">GitHub Pages</span></div>
-          <div class="actions"><a href="https://nagy354.github.io/kitbeat/" data-i18n="a_play">Play it →</a><a href="https://github.com/Nagy354/kitbeat">GitHub →</a></div>
+          <h3>WiFi Watchdog</h3>
+          <div class="kind" data-i18n="k_wd">Windows background program · 2026</div>
+          <p data-i18n="p_wd">My USB Wi-Fi adapter kept dying. This checks it every 10 seconds, works out whether the adapter or the internet provider is down, and restarts the adapter only when that's the cause. In its first week it brought the connection back six times, each in about a minute.</p>
+          <div class="tag-row"><span class="tag">PowerShell</span><span class="tag">Windows Task Scheduler</span></div>
+          <div class="actions"><a href="https://github.com/Nagy354/wifi-watchdog">GitHub →</a></div>
         </div>
       </article>
 
       <article class="card">
-        <div class="shot" style="background:#313338"><img src="assets/nagy-chan.png" alt="Nagy-Chan bot in Discord" loading="lazy" style="width:auto;height:auto;max-width:80%;transform:scale(1.8)"></div>
+        <div class="shot" style="background:#000"><img src="assets/ps4-steam.jpg" alt="PS4 to Steam" loading="lazy" style="object-fit:contain;object-position:center;padding:0 24px"></div>
         <div class="body">
-          <h3>Nagy-Chan</h3>
-          <div class="kind" data-i18n="k_bot">Discord bot · 2026</div>
-          <p data-i18n="p_bot">A Discord chatbot that talks in Indonesian, remembers the recent conversation in each channel, and can reply with generated images. Runs as a Linux service.</p>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">discord.py</span><span class="tag">Groq API</span><span class="tag">systemd</span></div>
-          <div class="actions"><span class="note" data-i18n="a_private">Code is private</span></div>
+          <h3>PS4-to-Steam Screenshot Tool</h3>
+          <div class="kind" data-i18n="k_ps4">Python desktop app · 2025–2026</div>
+          <p data-i18n="p_ps4">Converts PS4 screenshots into the format Steam's uploader expects, keeping the original date. I rewrote an unreliable batch script as a GUI app with folder pickers and a progress bar, fixed its date-parsing bugs, and added tests and a one-file .exe build.</p>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Pillow</span><span class="tag">PyInstaller</span><span class="tag">GitHub Actions</span></div>
+          <div class="actions"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">GitHub →</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot" style="background:#1a1f45"><img src="assets/sportacus.jpg" alt="Sportacus workout tracker timer screen" loading="lazy" style="object-fit:contain"></div>
+        <div class="body">
+          <h3>Sportacus</h3>
+          <div class="kind" data-i18n="k_pwa">Installable web app · 2026</div>
+          <p data-i18n="p_sport">A 9-week home workout tracker I use on my phone: daily plan, exercise checklist, a timer that keeps time even when the phone is locked, push-up progression and a weight log. Works offline, no frameworks.</p>
+          <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+          <div class="actions"><a href="https://nagy354.github.io/personal-workout/" data-i18n="a_open">Open the app →</a><a href="https://github.com/Nagy354/personal-workout">GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot" style="background:#f3eee6"><img src="assets/pairwise.jpg" alt="Pairwise Ranker showing two items to choose between" loading="lazy" style="object-fit:contain;object-position:center"></div>
+        <div class="body">
+          <h3>Pairwise Ranker</h3>
+          <div class="kind" data-i18n="k_webapp">Browser app · 2026</div>
+          <p data-i18n="p_pair">Ranks any list by asking you to pick between two items at a time. Binary insertion keeps it short: 20 items take about 60–70 choices instead of all 190 pairs. Has undo, ties and saved progress.</p>
+          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+          <div class="actions"><a href="https://nagy354.github.io/pairwise-ranker/" data-i18n="a_open">Open the app →</a><a href="https://github.com/Nagy354/pairwise-ranker">GitHub</a></div>
         </div>
       </article>
 
@@ -312,7 +329,18 @@
           <h3 data-i18n="t_case">3D-printed device case</h3>
           <div class="kind" data-i18n="k_case">Hardware design · 2026</div>
           <p data-i18n="p_case">The enclosure for my final project, designed in Fusion 360 and printed in PLA, with openings for the camera and PIR sensor and room for the battery and boards.</p>
-          <div class="tag-row"><span class="tag">Fusion 360</span><span class="tag">3D printing</span></div>
+          <div class="tag-row"><span class="tag">Fusion 360</span><span class="tag" data-i18n="tag_3d">3D printing</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot" style="background:#313338"><img src="assets/nagy-chan.png" alt="Nagy-Chan bot in Discord" loading="lazy" style="width:auto;height:auto;max-width:80%;transform:scale(1.8)"></div>
+        <div class="body">
+          <h3>Nagy-Chan</h3>
+          <div class="kind" data-i18n="k_bot">Discord bot · 2026</div>
+          <p data-i18n="p_bot">A Discord chatbot that talks in Indonesian, remembers the recent conversation in each channel, and adds a generated image when you ask for a picture.</p>
+          <div class="tag-row"><span class="tag">Python</span><span class="tag">discord.py</span><span class="tag">Groq API</span></div>
+          <div class="actions"><span class="note" data-i18n="a_private">Code is private</span></div>
         </div>
       </article>
     </div>
@@ -322,17 +350,17 @@
     <h2 data-i18n="h_xp">Experience</h2>
     <p class="sub" data-i18n="sub_xp">Internships during my degree</p>
     <div class="xp">
-      <div class="when">2025 Aug–Dec</div>
+      <div class="when" data-i18n="x1_w">2025 Aug–Dec</div>
       <div class="what">
         <h3 data-i18n="x1_t">IoT Engineer Intern</h3>
-        <div class="org">PT Synergy Dua Kawan Sejati, Jakarta</div>
-        <p data-i18n="x1_d">Built the web dashboard for the company's warehouse security platform (Next.js, Supabase) with Telegram alerts.</p>
+        <div class="org" data-i18n="x1_o">PT Synergy Dua Kawan Sejati, South Jakarta</div>
+        <p data-i18n="x1_d">Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</p>
       </div>
-      <div class="when">2025 Feb–Jun</div>
+      <div class="when" data-i18n="x2_w">2025 Feb–Jun</div>
       <div class="what">
         <h3 data-i18n="x2_t">Linux Engineer Intern</h3>
-        <div class="org">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</div>
-        <p data-i18n="x2_d">Set up cloud file storage (OwnCloud) and IT asset tracking (Snipe-IT) on Ubuntu servers.</p>
+        <div class="org" data-i18n="x2_o">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</div>
+        <p data-i18n="x2_d">Part of a three-person intern team that built a Linux server. I set up Munin to monitor the server and network traffic, and installed OwnCloud for file storage.</p>
       </div>
     </div>
   </section>
@@ -341,11 +369,11 @@
     <h2 data-i18n="h_skills">Skills</h2>
     <p class="sub" data-i18n="sub_skills">What I've used in real projects</p>
     <div class="skills">
-      <div><h4 data-i18n="sk1">Embedded &amp; hardware</h4><p>ESP32, Arduino (C++), sensors, circuit assembly, Fusion 360, Linux</p></div>
-      <div><h4 data-i18n="sk2">Software &amp; cloud</h4><p>Python, JavaScript / TypeScript, Next.js, PostgreSQL, Supabase, Prisma, DigitalOcean, Railway, Git</p></div>
+      <div><h4 data-i18n="sk1">Embedded &amp; hardware</h4><p data-i18n="sk1_d">ESP32, Arduino (C++), sensors, circuit assembly, Fusion 360, Linux</p></div>
+      <div><h4 data-i18n="sk2">Software &amp; cloud</h4><p>Python, JavaScript / TypeScript, Next.js, PostgreSQL, Supabase, Prisma, DigitalOcean, Railway, Git, GitHub Actions</p></div>
       <div><h4 data-i18n="sk3">AI</h4><p data-i18n="sk3_d">YOLOv8n object detection, LLM APIs (Groq)</p></div>
       <div><h4 data-i18n="sk4">Networking</h4><p data-i18n="sk4_d">MikroTik and Cisco; CCNAv7 courses (2022–2024)</p></div>
-      <div><h4 data-i18n="sk5">Certifications</h4><p data-i18n="sk5_d">Hardware Installation Supervisor (BNSP, 2026); JLPT N3 (2025), N2 (2026)</p></div>
+      <div><h4 data-i18n="sk5">Certifications</h4><p data-i18n="sk5_d">Hardware Installation Supervisor (BNSP, 2026); JLPT N3 (2025), N2 (2026); Kaggle Learn: Intro to Deep Learning, Computer Vision (2026)</p></div>
       <div><h4 data-i18n="sk6">Languages</h4><p data-i18n="sk6_d">Indonesian (native), English, Japanese (JLPT N2, self-taught daily for 2 years)</p></div>
     </div>
 
@@ -353,7 +381,7 @@
     <ul class="course">
       <li><span class="y">2025</span><span data-i18n="c1">Early fire detection with a sensor turret and Telegram alerts</span></li>
       <li><span class="y">2024</span><span data-i18n="c2">SoltharinE: solar charging station with a sun-tracking panel and IoT monitoring</span></li>
-      <li><span class="y">2024</span><span data-i18n="c3">Hallent: automated pest-repellent sprayer with IoT monitoring</span></li>
+      <li><span class="y">2024</span><span data-i18n="c3">Hallent: automated pesticide sprayer for chili crops with IoT monitoring</span></li>
       <li><span class="y">2024</span><span data-i18n="c4">Travel agency app (CodeIgniter, Android Studio)</span></li>
       <li><span class="y">2023</span><span data-i18n="c5">Heartbeat sensor with pulse detection and alarm</span></li>
     </ul>
@@ -397,27 +425,31 @@ const T = {
     p_dash:"Modul keamanan pada platform monitoring IoT perusahaan: deteksi terbaru dengan foto dan skor keyakinan, status peninjauan, statistik, dan ekspor CSV, terhubung dengan notifikasi Telegram.",
     a_module:"Kode modul →", a_shared:"Platform bersama tim",
     k_pwa:"Aplikasi web yang bisa di-install · 2026",
-    p_sport:"Pelacak latihan di rumah selama 9 minggu yang saya pakai di HP: rencana harian, checklist latihan, timer yang tetap jalan saat HP terkunci, tahapan push-up, dan catatan berat badan. Satu file HTML, tanpa framework.",
+    p_sport:"Pelacak latihan di rumah selama 9 minggu yang saya pakai di HP: rencana harian, checklist latihan, timer yang tetap jalan saat HP terkunci, tahapan push-up, dan catatan berat badan. Bisa dipakai offline, tanpa framework.",
     a_open:"Buka aplikasi →",
     k_desktop:"Aplikasi desktop Python · 2026",
+    k_ps4:"Aplikasi desktop Python · 2025–2026",
     k_webapp:"Aplikasi browser · 2026", a_play:"Mainkan →",
-    p_kitbeat:"Drum kit virtual yang kamu rakit sendiri: geser dan ubah ukuran tiap bagian, pakai sampel suara sendiri, atur ulang tombol, atau mainkan dengan drum elektrik lewat MIDI. Bisa mengiringi lagu apa pun dengan fitur perlambat dan loop, dan merekam permainan sebagai MIDI yang bisa diubah Chartbeat menjadi chart.",
+    p_kitbeat:"Drum kit virtual yang kamu rakit sendiri, dengan suara rekaman yang berubah sesuai kerasnya pukulan. Geser dan ubah ukuran tiap bagian, pakai sampel sendiri, atur ulang tombol, redam simbal, atau sambungkan drum elektrik lewat MIDI. Bisa mengiringi lagu apa pun dengan fitur perlambat dan loop, dan merekam permainan sebagai MIDI yang bisa diubah Chartbeat menjadi chart.",
     p_chartbeat:"Mengubah MIDI drum menjadi lagu Clone Hero Pro Drums yang siap dimainkan: keempat tingkat kesulitan, drum fill dan star power, penyelarasan intro per bar, serta audio yang dikonversi ke .ogg. Setiap chart divalidasi sebelum ditulis, karena satu baris yang urutannya salah membuat game diam-diam menghapus lagu dari daftar.",
     p_ps4:"Mengubah screenshot PS4 ke format yang diminta uploader Steam, dengan tetap menjaga tanggal aslinya. Saya menulis ulang skrip batch yang tidak andal menjadi aplikasi GUI dengan pemilih folder dan progress bar, memperbaiki bug pembacaan tanggal, dan menambahkan tes serta build .exe satu file.",
+    k_wd:"Program latar belakang Windows · 2026",
+    p_wd:"Adapter WiFi USB saya sering mati sendiri. Program ini memeriksanya setiap 10 detik, membedakan apakah adapter atau ISP yang bermasalah, dan me-restart adapter hanya kalau memang itu penyebabnya. Di minggu pertama, koneksi dipulihkan enam kali, masing-masing sekitar satu menit.",
+    p_pair:"Mengurutkan daftar apa pun dengan memilih di antara dua item setiap kali. Berkat binary insertion, 20 item cukup sekitar 60–70 pilihan, bukan 190 pasangan. Ada undo, nilai seri, dan progres yang tersimpan.",
     k_bot:"Bot Discord · 2026",
-    p_bot:"Chatbot Discord yang berbicara dalam bahasa Indonesia, mengingat percakapan terakhir di tiap channel, dan bisa membalas dengan gambar. Berjalan sebagai service di Linux.",
+    p_bot:"Chatbot Discord yang berbicara dalam bahasa Indonesia, mengingat percakapan terakhir di tiap channel, dan menambahkan gambar hasil AI kalau diminta.",
     t_case:"Casing perangkat cetak 3D", k_case:"Desain hardware · 2026",
-    p_case:"Casing untuk proyek akhir saya, didesain di Fusion 360 dan dicetak dengan PLA, dengan lubang untuk kamera dan sensor PIR serta ruang untuk baterai dan board.",
-    h_xp:"Pengalaman", sub_xp:"Magang selama kuliah",
-    x1_t:"IoT Engineer Intern", x1_d:"Membangun dashboard web untuk platform keamanan gudang perusahaan (Next.js, Supabase) dengan notifikasi Telegram.",
-    x2_t:"Linux Engineer Intern", x2_d:"Menyiapkan penyimpanan file cloud (OwnCloud) dan pelacakan aset IT (Snipe-IT) di server Ubuntu.",
+    p_case:"Casing untuk proyek akhir saya, didesain di Fusion 360 dan dicetak dengan PLA, dengan lubang untuk kamera dan sensor PIR serta ruang untuk baterai dan board.", tag_3d:"Cetak 3D",
+    h_xp:"Pengalaman", sub_xp:"Magang selama kuliah", x1_w:"Agu–Des 2025", x2_w:"Feb–Jun 2025", x1_o:"PT Synergy Dua Kawan Sejati, Jakarta Selatan", x2_o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor",
+    x1_t:"IoT Engineer Intern", x1_d:"Membangun modul keamanan pada dashboard monitoring IoT perusahaan (Next.js, Supabase), dengan data real-time dan notifikasi Telegram.",
+    x2_t:"Linux Engineer Intern", x2_d:"Bagian dari tim magang tiga orang yang membangun server Linux. Saya menyiapkan Munin untuk memantau server dan trafik jaringan, serta menginstal OwnCloud untuk penyimpanan file.",
     h_skills:"Keahlian", sub_skills:"Yang sudah saya pakai di proyek nyata",
-    sk1:"Embedded &amp; hardware", sk2:"Software &amp; cloud", sk3:"AI", sk3_d:"Deteksi objek YOLOv8n, API LLM (Groq)",
+    sk1:"Embedded &amp; hardware", sk1_d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360, Linux", sk2:"Software &amp; cloud", sk3:"AI", sk3_d:"Deteksi objek YOLOv8n, API LLM (Groq)",
     sk4:"Jaringan", sk4_d:"MikroTik dan Cisco; kursus CCNAv7 (2022–2024)",
-    sk5:"Sertifikasi", sk5_d:"Hardware Installation Supervisor (BNSP, 2026); JLPT N3 (2025), N2 (2026)",
+    sk5:"Sertifikasi", sk5_d:"Hardware Installation Supervisor (BNSP, 2026); JLPT N3 (2025), N2 (2026); Kaggle Learn: Intro to Deep Learning, Computer Vision (2026)",
     sk6:"Bahasa", sk6_d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar mandiri setiap hari selama 2 tahun)",
     h_course:"Proyek kelompok di kampus",
-    c1:"Deteksi dini kebakaran dengan turret sensor dan notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya dengan panel pelacak matahari dan monitoring IoT", c3:"Hallent: penyemprot pengusir hama otomatis dengan monitoring IoT", c4:"Aplikasi agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan deteksi denyut dan alarm",
+    c1:"Deteksi dini kebakaran dengan turret sensor dan notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya dengan panel pelacak matahari dan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai dengan monitoring IoT", c4:"Aplikasi agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan deteksi denyut dan alarm",
     h_contact:"Kontak", sub_contact:"Saya sedang mencari posisi engineer, terutama di Jepang. Silakan hubungi saya.",
     a_bio:"Tentang saya"
   },
@@ -445,27 +477,31 @@ const T = {
     p_dash:"会社のIoT監視プラットフォームのセキュリティ機能です。写真と信頼度つきの検知一覧、確認状況、統計、CSV出力を作り、Telegram通知と連携しました。",
     a_module:"モジュールのコード →", a_shared:"チームの共同プラットフォーム",
     k_pwa:"インストールできるWebアプリ・2026年",
-    p_sport:"自分のスマホで使っている9週間の自宅トレーニング記録アプリです。毎日のメニュー、チェックリスト、画面ロック中も正確なタイマー、腕立て伏せの段階、体重記録があります。HTMLファイル1つで、フレームワークは使っていません。",
+    p_sport:"自分のスマホで使っている9週間の自宅トレーニング記録アプリです。毎日のメニュー、チェックリスト、画面ロック中も正確なタイマー、腕立て伏せの段階、体重記録があります。オフラインでも動き、フレームワークは使っていません。",
     a_open:"アプリを開く →",
     k_desktop:"Pythonデスクトップアプリ・2026年",
+    k_ps4:"Pythonデスクトップアプリ・2025〜2026年",
     k_webapp:"ブラウザアプリ・2026年", a_play:"遊んでみる →",
-    p_kitbeat:"自分で組み立てるバーチャルドラムキットです。パーツの移動やサイズ変更、自作サンプルの読み込み、キーの割り当て変更ができ、電子ドラムをMIDIでつないで叩くこともできます。好きな曲に合わせて速度を落としたりループしたりしながら練習でき、演奏をMIDIで録音すればChartbeatで譜面にできます。",
+    p_kitbeat:"自分で組み立てるバーチャルドラムキットです。録音した音が、叩く強さで変わります。パーツの移動やサイズ変更、自作サンプルの読み込み、キーの割り当て変更、シンバルのチョークができ、電子ドラムをMIDIでつなぐこともできます。好きな曲に合わせて速度を落としたりループしたりしながら練習でき、演奏をMIDIで録音すればChartbeatで譜面にできます。",
     p_chartbeat:"ドラムのMIDIから、すぐに遊べるClone HeroのPro Drums用の曲を作ります。4つの難易度、ドラムフィルとスターパワー、小節単位でのイントロ合わせ、音声の.oggへの変換まで行います。順番が1行でも狂うとゲームが曲を黙って一覧から外してしまうため、書き出す前に必ず譜面を検証します。",
     p_ps4:"PS4のスクリーンショットを、元の日付を保ったままSteamのアップローダー用の形式に変換します。不安定だったバッチスクリプトを、フォルダ選択と進捗バーのあるGUIアプリに書き直し、日付の読み取りのバグを直し、テストと1ファイルの.exeビルドを追加しました。",
+    k_wd:"Windowsの常駐プログラム・2026年",
+    p_wd:"USBのWi-Fiアダプターがよく止まるので作りました。10秒ごとに確認し、原因がアダプターか回線かを見分けて、アダプターのときだけ自動で再起動します。最初の1週間で6回、どれも約1分で接続が戻りました。",
+    p_pair:"2つのうち上だと思うほうを選んでいくだけで、どんなリストにも順位をつけられます。二分挿入を使うので、20項目なら190通りの総当たりではなく約60〜70回で終わります。元に戻す、同順位、途中保存ができます。",
     k_bot:"Discordボット・2026年",
-    p_bot:"インドネシア語で会話するDiscordのチャットボットです。チャンネルごとに直近の会話を覚え、画像で返信することもできます。Linuxのサービスとして動いています。",
+    p_bot:"インドネシア語で会話するDiscordのチャットボットです。チャンネルごとに直近の会話を覚え、画像を頼むとAIで作った画像を付けて返信します。",
     t_case:"3Dプリントのデバイスケース", k_case:"ハードウェア設計・2026年",
-    p_case:"卒業研究のケースです。Fusion 360で設計してPLAで印刷し、カメラとPIRセンサー用の穴と、バッテリーと基板のスペースを作りました。",
-    h_xp:"経験", sub_xp:"在学中のインターンシップ",
-    x1_t:"IoTエンジニア（インターン）", x1_d:"会社の倉庫セキュリティ用プラットフォームのWebダッシュボード（Next.js、Supabase）とTelegram通知を開発しました。",
-    x2_t:"Linuxエンジニア（インターン）", x2_d:"Ubuntuサーバーで、クラウドのファイル共有（OwnCloud）とIT資産管理（Snipe-IT）を構築しました。",
+    p_case:"卒業研究のケースです。Fusion 360で設計してPLAで印刷し、カメラとPIRセンサー用の穴と、バッテリーと基板のスペースを作りました。", tag_3d:"3Dプリント",
+    h_xp:"経験", sub_xp:"在学中のインターンシップ", x1_w:"2025年8月〜12月", x2_w:"2025年2月〜6月", x1_o:"PT Synergy Dua Kawan Sejati、南ジャカルタ", x2_o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian、ボゴール",
+    x1_t:"IoTエンジニア（インターン）", x1_d:"会社のIoT監視ダッシュボードのセキュリティ機能（Next.js、Supabase）を開発しました。リアルタイムのデータ表示とTelegram通知があります。",
+    x2_t:"Linuxエンジニア（インターン）", x2_d:"インターン3人のチームでLinuxサーバーを作りました。私はMunin（サーバーとネットワークの監視ツール）と、OwnCloud（ファイル共有）のインストールを担当しました。",
     h_skills:"スキル", sub_skills:"実際のプロジェクトで使ったもの",
-    sk1:"組み込み・ハードウェア", sk2:"ソフトウェア・クラウド", sk3:"AI", sk3_d:"YOLOv8nによる物体検出、LLMのAPI（Groq）",
+    sk1:"組み込み・ハードウェア", sk1_d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360、Linux", sk2:"ソフトウェア・クラウド", sk3:"AI", sk3_d:"YOLOv8nによる物体検出、LLMのAPI（Groq）",
     sk4:"ネットワーク", sk4_d:"MikroTik、Cisco、CCNAv7の講座（2022〜2024年）",
-    sk5:"資格", sk5_d:"Hardware Installation Supervisor（BNSP、2026年）、日本語能力試験N3（2025年）・N2（2026年）",
+    sk5:"資格", sk5_d:"Hardware Installation Supervisor（BNSP、2026年）、日本語能力試験N3（2025年）・N2（2026年）、Kaggle Learn：Intro to Deep Learning・Computer Vision（2026年）",
     sk6:"言語", sk6_d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）",
     h_course:"大学のグループプロジェクト",
-    c1:"センサー付き旋回台とTelegram通知による火災の早期検知", c2:"SoltharinE：太陽を追尾するパネルとIoT監視の太陽光充電ステーション", c3:"Hallent：IoT監視つきの自動害虫よけ噴霧器", c4:"旅行代理店アプリ（CodeIgniter、Android Studio）", c5:"脈拍を検出して知らせる心拍センサー",
+    c1:"センサー付き旋回台とTelegram通知による火災の早期検知", c2:"SoltharinE：太陽を追尾するパネルとIoT監視の太陽光充電ステーション", c3:"Hallent：IoT監視つきの、唐辛子畑用の自動農薬散布機", c4:"旅行代理店アプリ（CodeIgniter、Android Studio）", c5:"脈拍を検出して知らせる心拍センサー",
     h_contact:"連絡先", sub_contact:"日本でのエンジニア職を中心に探しています。お気軽にご連絡ください。",
     a_bio:"自己紹介ページ"
   }
