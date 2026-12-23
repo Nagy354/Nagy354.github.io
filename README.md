@@ -2,7 +2,7 @@
 
 *Built December 2026*
 
-My portfolio: final project, personal projects, experience and skills, in English, Indonesian and Japanese.
+My portfolio: final project, personal projects, experience, skills and a few drawings, in English, Indonesian and Japanese.
 
 **Live:** https://nagy354.github.io
 
@@ -17,4 +17,4 @@ It's laid out as a component datasheet lying on the green perfboard my final pro
 
 - English text lives in the HTML. Every piece has a `data-i18n` key, and the Indonesian and Japanese versions are in `T` near the bottom of the file under the same key.
 - A new project is one `<article class="part">` plus its keys in `T.id` and `T.ja`.
-- After an update, add a line to the revision history (section 9) and change the date code on the chip: two digits for the year, two for the week.
+- After an update, add a line to the revision history (section 10) and change the date code on the chip: two digits for the year, two for the week.

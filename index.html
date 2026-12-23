@@ -99,6 +99,7 @@
   figure img, figure video { border: 1px solid #000; width: 100%; height: auto; }
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; align-items: start; }
   .row { display: flex; gap: 18px; align-items: flex-start; }
+  .four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 18px; }
 
   /* timing diagram */
   .timing { border: 1px solid #000; }
@@ -138,6 +139,7 @@
     .front, .pair, .part { grid-template-columns: 1fr; }
     .part { gap: 12px; }
     .row { gap: 10px; }
+    .four { grid-template-columns: 1fr 1fr; gap: 0 10px; }
     h1 { font-size: 28px; } .role { font-size: 17px; }
     .board { height: 300px; }
     .chip { top: 80px; width: 360px; margin-left: -180px; }
@@ -201,7 +203,7 @@
 
 <main>
 <section class="sheet" id="about">
-  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
   <h1>Elegan Basyaton Fiihudan</h1>
   <p class="role" data-i18n="role">IoT and embedded engineer who also builds for the web. Goes by Nagy.</p>
   <div class="front">
@@ -237,11 +239,11 @@
       <figure><img src="assets/prototype.jpg" width="1053" height="525" alt="Open case with the ESP32-CAM, PIR sensor and battery on a green perfboard, next to the closed white case"><figcaption data-i18n="cap5">Figure 1. The prototype, open and closed</figcaption></figure>
     </div>
   </div>
-  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="1">Page 1 of 5</span></div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="1">Page 1 of 6</span></div>
 </section>
 
 <section class="sheet" id="final">
-  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
   <h2><span class="no">4</span> <span data-i18n="s4">Final project: a warehouse alarm that waits 12 seconds</span></h2>
   <p data-i18n="f_sub">Dwell-time logic on an ESP32-CAM to reduce false alarms. D4 final project (Proyek Akhir), IPB University, October 2025 to July 2026.</p>
 
@@ -337,11 +339,11 @@
     <figure style="flex:1.872"><img src="assets/case-design-fusion360.jpg" width="863" height="461" alt="3D model of the case in Fusion 360" loading="lazy"><figcaption data-i18n="cap6">Figure 6. The case in Fusion 360, printed in PLA</figcaption></figure>
     <figure style="flex:.7925"><img src="assets/telegram-alert.jpg" width="718" height="906" alt="Telegram alert with a photo of a person and the time" loading="lazy"><figcaption data-i18n="cap7">Figure 7. An alert</figcaption></figure>
   </div>
-  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="2">Page 2 of 5</span></div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="2">Page 2 of 6</span></div>
 </section>
 
 <section class="sheet" id="projects">
-  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
   <h2><span class="no">5</span> <span data-i18n="s5">Projects</span></h2>
 
   <article class="part">
@@ -437,15 +439,15 @@
     <div>
       <h3>Nagy-Chan</h3>
       <p class="meta" data-i18n="m_bot">Discord bot, 2026</p>
-      <p data-i18n="p_bot">Chats in Indonesian and remembers the last ten messages of each channel. Ask for a picture and it adds one.</p>
+      <p data-i18n="p_bot">A cat with changing moods who chats in Indonesian. He remembers people, sets reminders, looks at the pictures you send and shows your latest osu! score.</p>
       <p class="with" data-i18n="w_bot">Python, discord.py and the Groq API. The code is private.</p>
     </div>
   </article>
-  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="3">Page 3 of 5</span></div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="3">Page 3 of 6</span></div>
 </section>
 
 <section class="sheet" id="experience">
-  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
   <h2><span class="no">6</span> <span data-i18n="s6">Experience and education</span></h2>
   <table>
     <thead><tr><th data-i18n="xh1">When</th><th data-i18n="xh2">What</th></tr></thead>
@@ -479,14 +481,28 @@
       <tr><td class="num">2023</td><td data-i18n="c5">Heartbeat sensor with a buzzer</td></tr>
     </tbody>
   </table>
-  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="4">Page 4 of 5</span></div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="4">Page 4 of 6</span></div>
+</section>
+
+<section class="sheet" id="hobbies">
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
+  <h2><span class="no">8</span> <span data-i18n="s8">Undocumented features</span></h2>
+  <h3 style="margin-top:8px"><span class="no">8.1</span> <span data-i18n="s81">Drawing</span></h3>
+  <p data-i18n="dr_p">I set out to draw something every day in Clip Studio Paint and got to day 37. These four are my favorites. Open one to see all of it.</p>
+  <div class="four">
+    <figure><a href="assets/drawing-28.jpg"><img src="assets/drawing-28-small.jpg" width="520" height="520" alt="Drawing of a girl with pink twin tails reaching one big hand toward you" loading="lazy"></a><figcaption data-i18n="cap8">Figure 8. Day 28</figcaption></figure>
+    <figure><a href="assets/drawing-29.jpg"><img src="assets/drawing-29-small.jpg" width="520" height="520" alt="Drawing of an elf with pale hair, a hat with white feathers and a black glove at her chin" loading="lazy"></a><figcaption data-i18n="cap9">Figure 9. Day 29</figcaption></figure>
+    <figure><a href="assets/drawing-30.jpg"><img src="assets/drawing-30-small.jpg" width="520" height="520" alt="Drawing of a girl with cat ears and long purple hair, next to the Japanese word nyan" loading="lazy"></a><figcaption data-i18n="cap10">Figure 10. Day 30.5</figcaption></figure>
+    <figure><a href="assets/drawing-37.jpg"><img src="assets/drawing-37-small.jpg" width="520" height="520" alt="Drawing of a girl with short dark blue hair taking a photo of herself in a mirror" loading="lazy"></a><figcaption data-i18n="cap11">Figure 11. Day 37</figcaption></figure>
+  </div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="5">Page 5 of 6</span></div>
 </section>
 
 <section class="sheet" id="contact">
-  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. D, December 2026</span></div>
+  <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
   <div class="pair">
     <div>
-      <h2><span class="no">8</span> <span data-i18n="s8">Ordering information</span></h2>
+      <h2><span class="no">9</span> <span data-i18n="s9">Ordering information</span></h2>
       <p data-i18n="or_p">There is one in stock. For a job, a project or a question, write to me in English, Indonesian or Japanese.</p>
       <table>
         <tbody>
@@ -499,9 +515,10 @@
       </table>
     </div>
     <div>
-      <h2><span class="no">9</span> <span data-i18n="s9">Revision history</span></h2>
+      <h2><span class="no">10</span> <span data-i18n="s10">Revision history</span></h2>
       <table>
         <tbody>
+          <tr><td class="num">E</td><td data-i18n="rv5">23 December 2026. Added four of my drawings and updated the description of Nagy-Chan.</td></tr>
           <tr><td class="num">D</td><td data-i18n="rv4">23 December 2026. Redrawn as a datasheet, with new pictures of every project. Added the timing diagram you can try and the errata.</td></tr>
           <tr><td class="num">C</td><td data-i18n="rv3">23 December 2026. Corrected what I did in the Linux internship. Added WiFi Watchdog and Pairwise Ranker.</td></tr>
           <tr><td class="num">B</td><td data-i18n="rv2">6 December 2026. Added Chartbeat and Kitbeat.</td></tr>
@@ -510,7 +527,7 @@
       </table>
     </div>
   </div>
-  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="5">Page 5 of 5</span></div>
+  <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="6">Page 6 of 6</span></div>
 </section>
 </main>
 
@@ -518,7 +535,7 @@
 const T = {
   id: {
     skip:"Langsung ke isi", pin1:"Proyek akhir", pin2:"Proyek", pin3:"Pengalaman", pin4:"Keahlian", pin5:"Tentang saya", pin6:"Email",
-    rev:"Rev. D, Desember 2026", fb:"Ada yang salah? Beri tahu saya", pg:"Halaman # dari 5",
+    rev:"Rev. E, Desember 2026", fb:"Ada yang salah? Beri tahu saya", pg:"Halaman # dari 6",
     role:"Engineer IoT dan embedded yang juga membuat aplikasi web. Biasa dipanggil Nagy.",
     s1:"Fitur", s2:"Penggunaan", s3:"Deskripsi",
     ft1:"Mengerjakan seluruh rantai: rangkaian, firmware ESP32, layanan cloud, sampai dashboard web",
@@ -568,19 +585,20 @@ const T = {
     m_ps4:"Aplikasi Windows, 2025 sampai 2026", p_ps4:"Memasukkan screenshot PS4 ke Steam dengan tanggal pengambilan yang asli. Awalnya skrip batch yang salah membaca tanggal dan bisa menimpa file. Versi barunya memperbaiki keduanya, dan sekarang ada tesnya.",
     m_sport:"Aplikasi web untuk HP, 2026", p_sport:"Rencana latihan rumah 9 minggu saya dalam bentuk aplikasi: latihan hari ini, timer yang tetap jalan saat layar terkunci, tahapan push-up, dan catatan berat badan. Bisa dipakai offline.",
     m_pair:"Aplikasi web, 2026", p_pair:"Mengurutkan daftar apa pun dengan menanyakan dua item setiap kali. Dua puluh item cukup sekitar 60 sampai 70 pilihan, bukan 190 pasangan.",
-    m_bot:"Bot Discord, 2026", p_bot:"Mengobrol dalam bahasa Indonesia dan mengingat sepuluh pesan terakhir di tiap channel. Minta gambar, dan bot ini akan menambahkannya.", w_bot:"Python, discord.py, dan Groq API. Kodenya privat.",
+    m_bot:"Bot Discord, 2026", p_bot:"Kucing dengan mood yang berganti-ganti, yang mengobrol dalam bahasa Indonesia. Dia mengingat orang, memasang pengingat, melihat gambar yang kamu kirim, dan menampilkan skor osu! terakhirmu.", w_bot:"Python, discord.py, dan Groq API. Kodenya privat.",
     s6:"Pengalaman dan pendidikan", xh1:"Kapan", xh2:"Apa",
     x1w:"Agu sampai Des 2025", x1t:"IoT Engineer Intern", x1o:"PT Synergy Dua Kawan Sejati, Jakarta Selatan", x1d:"Membangun modul keamanan pada dashboard monitoring IoT perusahaan (Next.js, Supabase), dengan data real-time dan notifikasi Telegram.",
     x2w:"Feb sampai Jun 2025", x2t:"Linux Engineer Intern", x2o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor", x2d:"Bagian dari tim magang tiga orang yang membangun server Linux. Saya menyiapkan Munin untuk memantau server dan trafik jaringan, serta menginstal OwnCloud untuk penyimpanan file.",
     x3w:"Jul 2022 sampai Agu 2026", x3t:"D4 Teknologi Rekayasa Komputer", x3d:"IPB University, Bogor. IPK 3,53 dari 4,00, cum laude.",
     s7:"Keahlian dan sertifikat", k1:"Hardware", k1d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360", k2:"Software", k3:"Server dan alat", k4d:"Deteksi objek dengan YOLOv8n, API model bahasa (Groq)", k5:"Jaringan", k5d:"Router MikroTik dan Cisco, tiga kursus CCNAv7 (2022 sampai 2024)", k6:"Bahasa", k6d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar sendiri setiap hari selama dua tahun)", k7:"Sertifikat", k7d:"Hardware Installation Supervisor, BNSP (Oktober 2026). JLPT N2 (Juli 2026) dan N3 (Juli 2025). Kaggle Learn: Intro to Deep Learning, Computer Vision (Desember 2026).",
     s71:"Proyek kelompok di kampus", c1:"Deteksi dini kebakaran: turret dengan sensor api, gas, dan suhu yang mengirim notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya yang panelnya mengikuti matahari, dengan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai, dengan monitoring IoT", c4:"Aplikasi dan situs web agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan buzzer",
-    s8:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Formulir riwayat hidup ala Jepang yang bisa dicoret-coret", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
-    s9:"Riwayat revisi", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet, dengan gambar baru untuk semua proyek. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
+    s8:"Fitur yang tidak tercantum", s81:"Menggambar", dr_p:"Saya bertekad menggambar setiap hari di Clip Studio Paint, dan sampai di hari ke-37. Empat ini favorit saya. Buka salah satu untuk melihat seluruh gambarnya.", cap8:"Gambar 8. Hari ke-28", cap9:"Gambar 9. Hari ke-29", cap10:"Gambar 10. Hari ke-30,5", cap11:"Gambar 11. Hari ke-37",
+    s9:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Formulir riwayat hidup ala Jepang yang bisa dicoret-coret", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
+    s10:"Riwayat revisi", rv5:"23 Desember 2026. Menambahkan empat gambar saya dan memperbarui deskripsi Nagy-Chan.", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet, dengan gambar baru untuk semua proyek. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
   },
   ja: {
     skip:"本文へ", pin1:"卒業研究", pin2:"プロジェクト", pin3:"経験", pin4:"スキル", pin5:"自己紹介", pin6:"メール",
-    rev:"Rev. D　2026年12月", fb:"間違いがあれば教えてください", pg:"# / 5ページ",
+    rev:"Rev. E　2026年12月", fb:"間違いがあれば教えてください", pg:"# / 6ページ",
     role:"IoT・組み込みエンジニア。Webアプリも作ります。ニックネームはナギ（Nagy）です。",
     s1:"特長", s2:"用途", s3:"概要",
     ft1:"回路、ESP32のファームウェア、クラウド、Webダッシュボードまで一通り作れます",
@@ -630,18 +648,19 @@ const T = {
     m_ps4:"Windowsアプリ、2025〜2026年", p_ps4:"PS4のスクリーンショットを、本当に撮った日付のままSteamに入れます。最初は日付を間違えたり、ファイルを上書きしたりするバッチファイルでした。作り直して両方を直し、テストも付けました。",
     m_sport:"スマホ用Webアプリ、2026年", p_sport:"自分の9週間の自宅トレーニングをアプリにしました。今日のメニュー、画面をロックしても止まらないタイマー、腕立て伏せの段階、体重の記録があります。オフラインでも使えます。",
     m_pair:"Webアプリ、2026年", p_pair:"2つずつ比べるだけで、どんなリストにも順位をつけられます。20項目なら、190通り全部ではなく、約60〜70回で終わります。",
-    m_bot:"Discordボット、2026年", p_bot:"インドネシア語で会話し、チャンネルごとに最後の10件を覚えています。画像を頼むと、画像も付けて返します。", w_bot:"Python、discord.py、Groq API。コードは非公開です。",
+    m_bot:"Discordボット、2026年", p_bot:"気分がころころ変わる猫のボットです。インドネシア語で会話し、相手のことを覚え、リマインダーを設定し、送られた画像を見て、osu!の最新スコアも表示します。", w_bot:"Python、discord.py、Groq API。コードは非公開です。",
     s6:"経験と学歴", xh1:"期間", xh2:"内容",
     x1w:"2025年8月〜12月", x1t:"IoTエンジニア（インターン）", x1o:"PT Synergy Dua Kawan Sejati、南ジャカルタ", x1d:"会社のIoT監視ダッシュボードのセキュリティ機能（Next.js、Supabase）を開発しました。リアルタイムのデータ表示とTelegram通知があります。",
     x2w:"2025年2月〜6月", x2t:"Linuxエンジニア（インターン）", x2o:"Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian、ボゴール", x2d:"インターン3人のチームでLinuxサーバーを作りました。私はMuninを使ったサーバーとネットワークの監視と、OwnCloud（ファイル共有）のインストールを担当しました。",
     x3w:"2022年7月〜2026年8月", x3t:"応用科学学士（D4）コンピュータ工学技術学科", x3d:"IPB大学、ボゴール。GPA 3.53/4.00、優等。",
     s7:"スキルと資格", k1:"ハードウェア", k1d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360", k2:"ソフトウェア", k3:"サーバー・ツール", k4d:"YOLOv8nによる物体検出、LLMのAPI（Groq）", k5:"ネットワーク", k5d:"MikroTikとCiscoのルーター、CCNAv7の講座3つ（2022〜2024年）", k6:"言語", k6d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）", k7:"資格・講座", k7d:"Hardware Installation Supervisor、BNSP（2026年10月）。日本語能力試験N2（2026年7月）、N3（2025年7月）。Kaggle Learn：Intro to Deep Learning、Computer Vision（2026年12月）。",
     s71:"大学のグループプロジェクト", c1:"火災の早期検知：炎・ガス・温度センサー付きの旋回台とTelegram通知", c2:"SoltharinE：パネルが太陽を追いかける充電ステーション（IoT監視つき）", c3:"Hallent：唐辛子畑の自動農薬散布機（IoT監視つき）", c4:"旅行代理店のアプリとWebサイト（CodeIgniter、Android Studio）", c5:"ブザー付きの心拍センサー",
-    s8:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"ペンで落書きできる履歴書", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
-    s9:"改訂履歴", rv4:"2026年12月23日　データシートの形に作り直し、各プロジェクトの画像を更新。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
+    s8:"仕様書にない機能", s81:"イラスト", dr_p:"Clip Studio Paintで毎日1枚描くことに挑戦し、37日目まで続けました。特に気に入っている4枚です。開くと全体が見られます。", cap8:"図8　28日目", cap9:"図9　29日目", cap10:"図10　30.5日目", cap11:"図11　37日目",
+    s9:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"ペンで落書きできる履歴書", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
+    s10:"改訂履歴", rv5:"2026年12月23日　イラスト4枚を追加。Nagy-Chanの説明を更新。", rv4:"2026年12月23日　データシートの形に作り直し、各プロジェクトの画像を更新。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
   }
 };
-const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", pg:"Page # of 5" };
+const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", pg:"Page # of 6" };
 let lang = 'en';
 const tr = (k, n) => ((T[lang] && T[lang][k]) || EN[k]).replace('#', n);
 
