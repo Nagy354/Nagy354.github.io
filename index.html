@@ -514,16 +514,16 @@
   </div>
   <h3><span class="no">8.2</span> <span data-i18n="s82">Drums</span></h3>
   <div class="pair">
-    <figure><img src="assets/drums.jpg" width="1000" height="562" alt="Electronic drum kit in front of a green curtain, two drumsticks coming in from the right" loading="lazy"><figcaption data-i18n="cap12">Figure 12. My electronic kit, in the Catch Me cover</figcaption></figure>
+    <figure class="osu"><video id="drum" controls preload="none" playsinline width="960" height="540" poster="assets/drum-505.jpg" src="assets/drum-505.mp4"></video><figcaption id="drumcap">Figure 12. My drum cover of 505</figcaption></figure>
     <div>
       <p data-i18n="dm_p">I've played the drums since I was a teenager. These are some of my covers.</p>
-      <table>
+      <table class="maps">
         <thead><tr><th data-i18n="mh1">Song</th><th data-i18n="mh3">Video</th></tr></thead>
         <tbody>
-          <tr><th>505<small>Arctic Monkeys</small></th><td><a href="https://drive.google.com/file/d/1-9TVmhYUcqhjw3hIjsRS0WNNq_h0WBeI/view" data-i18n="watch">Watch</a></td></tr>
-          <tr><th>Catch Me<small>THE ORAL CIGARETTES</small></th><td><a href="https://drive.google.com/file/d/1SMLUIhY78lASOCh2dm2Lg7hgN2L68NFM/view" data-i18n="watch">Watch</a></td></tr>
-          <tr><th>I Love You Bibeh<small>The Changcuters</small></th><td><a href="https://drive.google.com/file/d/1xupHL8jvpr7b7kntQW74CSsG-y5H0d6a/view" data-i18n="watch">Watch</a></td></tr>
-          <tr><th>Wind<small data-i18n="wn">Akeboshi, the first ending of Naruto</small></th><td><a href="https://drive.google.com/file/d/1xaPenC-UIVCIHLRFKNsuoV8iFHqfB1lv/view" data-i18n="watch">Watch</a></td></tr>
+          <tr class="on"><th><a href="assets/drum-505.mp4">505</a><small>Arctic Monkeys</small></th><td>4:09</td></tr>
+          <tr><th><a href="assets/drum-catch-me.mp4">Catch Me</a><small>THE ORAL CIGARETTES</small></th><td>3:13</td></tr>
+          <tr><th><a href="assets/drum-bibeh.mp4">I Love You Bibeh</a><small>The Changcuters</small></th><td>4:13</td></tr>
+          <tr><th><a href="assets/drum-wind.mp4">Wind</a><small data-i18n="wn">Akeboshi, the first ending of Naruto</small></th><td>1:57</td></tr>
         </tbody>
       </table>
     </div>
@@ -652,7 +652,7 @@ const T = {
     s7:"Keahlian dan sertifikat", k1:"Hardware", k1d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360", k2:"Software", k3:"Server dan alat", k4d:"Deteksi objek dengan YOLOv8n, API model bahasa (Groq)", k5:"Jaringan", k5d:"Router MikroTik dan Cisco, tiga kursus CCNAv7 (2022 sampai 2024)", k6:"Bahasa", k6d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar sendiri setiap hari selama dua tahun)", k7:"Sertifikat", k7d:"Hardware Installation Supervisor, BNSP (Oktober 2026). JLPT N2 (Juli 2026) dan N3 (Juli 2025). Kaggle Learn: Intro to Deep Learning, Computer Vision (Desember 2026).",
     s71:"Proyek kelompok di kampus", c1:"Deteksi dini kebakaran: turret dengan sensor api, gas, dan suhu yang mengirim notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya yang panelnya mengikuti matahari, dengan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai, dengan monitoring IoT", c4:"Aplikasi dan situs web agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan buzzer",
     s8:"Fitur yang tidak tercantum", s81:"Menggambar", dr_p:"Saya bertekad menggambar setiap hari di Clip Studio Paint, dan sampai di hari ke-37. Empat ini favorit saya. Buka salah satu untuk melihat proses menggambarnya.", cap8:"Gambar 8. Hari ke-28", cap9:"Gambar 9. Hari ke-29", cap10:"Gambar 10. Hari ke-30,5", cap11:"Gambar 11. Hari ke-37",
-    who28:"Lala dari To Love Ru", who29:"Alice, ibunya Klee, dari Genshin Impact", who30:"Fern dari Frieren, dengan telinga kucing", who37:"Model @cguabinga sebagai karakter anime", s82:"Drum", cap12:"Gambar 12. Drum elektrik saya, di cover Catch Me", dm_p:"Saya bermain drum sejak remaja. Ini beberapa cover saya.", mh1:"Lagu", mh3:"Video", wn:"Akeboshi, ending pertama Naruto", watch:"Tonton", oa1:"TK from Ling Tosite Sigure", of1:"Tokyo Ghoul", ot2:"Toosenbo", of2:"Hatsune Miku song", oa3:"KISIDA KYODAN & THE AKEBOSHI ROCKETS", of3:"A Certain Scientific Railgun T", ot4:"Rising Rainbow", oa4:"Misokkasu", of4:"Food Wars!", ot5:"Seishun Seminar", of5:"We Never Learn", of6:"Terra Formars", ot7:"S.M.L", oa7:"Afilia Saga", of7:"NouCome", oa8:"Iguchi Yuka", of8:"A Certain Scientific Railgun S", ot9:"Yowamushi na Honoo", of9:"Yowamushi Pedal", s83:"Map osu!", os_p:"Saya juga membuat map untuk osu!, sebuah game ritme. Map adalah levelnya: setiap lingkaran dan slider saya letakkan dengan tangan, dan bunyi setiap ketukannya saya pilih dengan mendengarkan lagunya, supaya keduanya mengikuti instrumennya. Sejauh ini sudah 59 yang saya unggah. Di video ini, program bernama danser memainkan sembilan di antaranya tanpa miss. Hak atas lagu dan gambar latarnya milik para artisnya.", cap13:"Gambar 13. #, dimainkan oleh danser", oh1:"Dari", oh2:"Halaman di osu!", whole:"seluruh map", chorus:"reff terakhir", dr_full:"Ukuran penuh", dr_close:"Tutup", ft7:"Di luar jam kerja: menggambar, bermain drum, dan membuat map osu!",
+    who28:"Lala dari To Love Ru", who29:"Alice, ibunya Klee, dari Genshin Impact", who30:"Fern dari Frieren, dengan telinga kucing", who37:"Model @cguabinga sebagai karakter anime", s82:"Drum", cap12:"Gambar 12. Cover drum saya: #", dm_p:"Saya bermain drum sejak remaja. Ini beberapa cover saya.", mh1:"Lagu", mh3:"Video", wn:"Akeboshi, ending pertama Naruto", oa1:"TK from Ling Tosite Sigure", of1:"Tokyo Ghoul", ot2:"Toosenbo", of2:"Hatsune Miku song", oa3:"KISIDA KYODAN & THE AKEBOSHI ROCKETS", of3:"A Certain Scientific Railgun T", ot4:"Rising Rainbow", oa4:"Misokkasu", of4:"Food Wars!", ot5:"Seishun Seminar", of5:"We Never Learn", of6:"Terra Formars", ot7:"S.M.L", oa7:"Afilia Saga", of7:"NouCome", oa8:"Iguchi Yuka", of8:"A Certain Scientific Railgun S", ot9:"Yowamushi na Honoo", of9:"Yowamushi Pedal", s83:"Map osu!", os_p:"Saya juga membuat map untuk osu!, sebuah game ritme. Map adalah levelnya: setiap lingkaran dan slider saya letakkan dengan tangan, dan bunyi setiap ketukannya saya pilih dengan mendengarkan lagunya, supaya keduanya mengikuti instrumennya. Sejauh ini sudah 59 yang saya unggah. Di video ini, program bernama danser memainkan sembilan di antaranya tanpa miss. Hak atas lagu dan gambar latarnya milik para artisnya.", cap13:"Gambar 13. #, dimainkan oleh danser", oh1:"Dari", oh2:"Halaman di osu!", whole:"seluruh map", chorus:"reff terakhir", dr_full:"Ukuran penuh", dr_close:"Tutup", ft7:"Di luar jam kerja: menggambar, bermain drum, dan membuat map osu!",
     s9:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Formulir riwayat hidup ala Jepang yang bisa dicoret-coret", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
     s10:"Riwayat revisi", rv5:"23 Desember 2026. Menambahkan bagian 8 dengan gambar, cover drum, dan map osu! saya. Memperbarui deskripsi Nagy-Chan.", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet, dengan gambar baru untuk semua proyek. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
   },
@@ -716,12 +716,12 @@ const T = {
     s7:"スキルと資格", k1:"ハードウェア", k1d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360", k2:"ソフトウェア", k3:"サーバー・ツール", k4d:"YOLOv8nによる物体検出、LLMのAPI（Groq）", k5:"ネットワーク", k5d:"MikroTikとCiscoのルーター、CCNAv7の講座3つ（2022〜2024年）", k6:"言語", k6d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）", k7:"資格・講座", k7d:"Hardware Installation Supervisor、BNSP（2026年10月）。日本語能力試験N2（2026年7月）、N3（2025年7月）。Kaggle Learn：Intro to Deep Learning、Computer Vision（2026年12月）。",
     s71:"大学のグループプロジェクト", c1:"火災の早期検知：炎・ガス・温度センサー付きの旋回台とTelegram通知", c2:"SoltharinE：パネルが太陽を追いかける充電ステーション（IoT監視つき）", c3:"Hallent：唐辛子畑の自動農薬散布機（IoT監視つき）", c4:"旅行代理店のアプリとWebサイト（CodeIgniter、Android Studio）", c5:"ブザー付きの心拍センサー",
     s8:"仕様書にない機能", s81:"イラスト", dr_p:"Clip Studio Paintで毎日1枚描くことに挑戦し、37日目まで続けました。特に気に入っている4枚です。開くと、描いている様子が見られます。", cap8:"図8　28日目", cap9:"図9　29日目", cap10:"図10　30.5日目", cap11:"図11　37日目",
-    who28:"『To LOVEる』のララ", who29:"『原神』のアリス（クレーの母）", who30:"『葬送のフリーレン』のフェルン\n（猫耳）", who37:"モデルの@cguabingaさんを\nアニメキャラクター風に", s82:"ドラム", cap12:"図12　自分の電子ドラム（Catch Meのカバーから）", dm_p:"10代からドラムを叩いています。カバーの一部です。", mh1:"曲", mh3:"動画", wn:"Akeboshi（『NARUTO』の最初のエンディング）", watch:"見る", oa1:"TK from 凛として時雨", of1:"東京喰種トーキョーグール", ot2:"とおせんぼ", of2:"初音ミクの楽曲", oa3:"岸田教団＆THE明星ロケッツ", of3:"とある科学の超電磁砲T", ot4:"ライジングレインボウ", oa4:"ミソッカス", of4:"食戟のソーマ", ot5:"セイシュンゼミナール", of5:"ぼくたちは勉強ができない", of6:"テラフォーマーズ", ot7:"S・M・L☆", oa7:"アフィリア・サーガ", of7:"俺の脳内選択肢が、学園ラブコメを全力で邪魔している", oa8:"井口裕香", of8:"とある科学の超電磁砲S", ot9:"弱虫な炎", of9:"弱虫ペダル", s83:"osu!の譜面", os_p:"リズムゲーム「osu!」の譜面（マップ）も作っています。丸やスライダーを一つずつ手で置き、叩いたときの音も曲をよく聴いて選び、どちらも楽器の音に合わせています。これまでに59個を公開しました。動画では、そのうちの9つを、danserというプログラムがミスなしで自動プレイしています。曲と背景画像の権利は各アーティストにあります。", cap13:"図13　#（danserによる自動プレイ）", oh1:"作品", oh2:"osu!のページ", whole:"全体", chorus:"最後のサビ", dr_full:"大きい画像", dr_close:"閉じる", ft7:"趣味はイラスト、ドラム、osu!の譜面づくり",
+    who28:"『To LOVEる』のララ", who29:"『原神』のアリス（クレーの母）", who30:"『葬送のフリーレン』のフェルン\n（猫耳）", who37:"モデルの@cguabingaさんを\nアニメキャラクター風に", s82:"ドラム", cap12:"図12　#のドラムカバー", dm_p:"10代からドラムを叩いています。カバーの一部です。", mh1:"曲", mh3:"動画", wn:"Akeboshi（『NARUTO』の最初のエンディング）", oa1:"TK from 凛として時雨", of1:"東京喰種トーキョーグール", ot2:"とおせんぼ", of2:"初音ミクの楽曲", oa3:"岸田教団＆THE明星ロケッツ", of3:"とある科学の超電磁砲T", ot4:"ライジングレインボウ", oa4:"ミソッカス", of4:"食戟のソーマ", ot5:"セイシュンゼミナール", of5:"ぼくたちは勉強ができない", of6:"テラフォーマーズ", ot7:"S・M・L☆", oa7:"アフィリア・サーガ", of7:"俺の脳内選択肢が、学園ラブコメを全力で邪魔している", oa8:"井口裕香", of8:"とある科学の超電磁砲S", ot9:"弱虫な炎", of9:"弱虫ペダル", s83:"osu!の譜面", os_p:"リズムゲーム「osu!」の譜面（マップ）も作っています。丸やスライダーを一つずつ手で置き、叩いたときの音も曲をよく聴いて選び、どちらも楽器の音に合わせています。これまでに59個を公開しました。動画では、そのうちの9つを、danserというプログラムがミスなしで自動プレイしています。曲と背景画像の権利は各アーティストにあります。", cap13:"図13　#（danserによる自動プレイ）", oh1:"作品", oh2:"osu!のページ", whole:"全体", chorus:"最後のサビ", dr_full:"大きい画像", dr_close:"閉じる", ft7:"趣味はイラスト、ドラム、osu!の譜面づくり",
     s9:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"ペンで落書きできる履歴書", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
     s10:"改訂履歴", rv5:"2026年12月23日　セクション8（イラスト、ドラムのカバー、osu!の譜面）を追加。Nagy-Chanの説明を更新。", rv4:"2026年12月23日　データシートの形に作り直し、各プロジェクトの画像を更新。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
   }
 };
-const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", cap13:"Figure 13. #, played by danser", pg:"Page # of 6" };
+const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", cap12:"Figure 12. My drum cover of #", cap13:"Figure 13. #, played by danser", pg:"Page # of 6" };
 let lang = 'en';
 const tr = (k, n) => ((T[lang] && T[lang][k]) || EN[k]).replace('#', n);
 
@@ -739,7 +739,7 @@ function setLang(l) {
   document.documentElement.lang = l;
   document.querySelectorAll('.sw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   try { localStorage.setItem('lang', l); } catch (e) {}
-  timing.relabel(); osuCaption();
+  timing.relabel(); players.forEach(p => p.caption());
 }
 
 /* timing diagram: the firmware's rules, sped up */
@@ -847,17 +847,21 @@ sd.querySelector('button').addEventListener('click', () => sd.close());
 sd.addEventListener('click', e => { if (e.target === sd) sd.close(); });
 sd.addEventListener('close', () => { sdv.pause(); sdv.removeAttribute('src'); sdv.load(); });
 
-/* osu! maps: every song plays in the one player above the table */
-const osu = document.getElementById('osu'), maps = [...document.querySelectorAll('.maps tbody tr')];
-osu.volume = .6;
-function osuCaption() { document.getElementById('osucap').textContent = tr('cap13', document.querySelector('.maps .on a').textContent); }
-maps.forEach(row => row.querySelector('a').addEventListener('click', function (e) {
-  if (!plain(e)) return;
-  e.preventDefault();
-  maps.forEach(r => r.classList.toggle('on', r === row));
-  osu.poster = this.href.replace('.mp4', '.jpg'); osu.src = this.href; osuCaption(); osu.play().catch(() => {});
-  osu.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-}));
+/* drum covers and osu! maps: every song in a table plays in the one player next to it */
+const players = [['drum', 'cap12'], ['osu', 'cap13']].map(([id, key]) => {
+  const video = document.getElementById(id), rows = [...video.closest('.pair, .sheet').querySelectorAll('.maps tbody tr')].filter(r => r.querySelector('a').href.includes('/' + id + '-'));
+  const caption = () => { document.getElementById(id + 'cap').textContent = tr(key, rows.find(r => r.className === 'on').querySelector('a').textContent); };
+  video.volume = .6;
+  video.addEventListener('play', () => players.forEach(p => { if (p.video !== video) p.video.pause(); }));
+  rows.forEach(row => row.querySelector('a').addEventListener('click', function (e) {
+    if (!plain(e)) return;
+    e.preventDefault();
+    rows.forEach(r => r.className = r === row ? 'on' : '');
+    video.poster = this.href.replace('.mp4', '.jpg'); video.src = this.href; caption(); video.play().catch(() => {});
+    video.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }));
+  return { video, caption };
+});
 
 document.querySelectorAll('.sw button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 let start = '';
