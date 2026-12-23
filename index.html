@@ -165,7 +165,7 @@
     .sheet { padding: 0; margin: 0 0 18px; max-width: none; } #final, #projects, #experience, #contact { break-before: page; }
     .part, figure, tr, .blocks, .timing { break-inside: avoid; } h2, h3 { break-after: avoid; }
     .part { grid-template-columns: 210px 1fr; padding: 10px 0; } .part img { height: 118px; } .front, .pair { gap: 0 24px; }
-    video { display: none; } .po { display: block !important; } .sheet > .foot { margin-top: 14px; }
+    video { display: none; } .po { display: block !important; } .foot { display: none; } .blocks { grid-template-columns: 1fr 26px 1.15fr 50px .9fr 50px 1.15fr 26px 1.1fr; font-size: 9pt; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sw span::after { transition: none; } }
 </style>
@@ -388,7 +388,7 @@
   </article>
 
   <article class="part">
-    <a href="https://github.com/Nagy354/wifi-watchdog"><img src="assets/wifi-watchdog.jpg" alt="Log: adapter restarted at 12:44:06, connection back at 12:45:14" loading="lazy" style="object-position:center"></a>
+    <a href="https://github.com/Nagy354/wifi-watchdog"><img src="assets/wifi-watchdog.jpg" alt="Pen trace on chart paper: the Wi-Fi drops, the watchdog restarts it at 12:44:06, back online at 12:45:14" loading="lazy" style="object-position:center"></a>
     <div>
       <h3>WiFi Watchdog</h3>
       <p class="meta" data-i18n="m_wd">Windows background program, 2026</p>
@@ -492,7 +492,7 @@
           <tr><th data-i18n="pin6">Email</th><td><a href="mailto:elganegan@gmail.com">elganegan@gmail.com</a></td></tr>
           <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/in/elegan-bf">elegan-bf</a></td></tr>
           <tr><th>GitHub</th><td><a href="https://github.com/Nagy354">Nagy354</a></td></tr>
-          <tr><th data-i18n="pin5">About me</th><td><a href="https://nagy354.github.io/nagy-bio/" data-i18n="or_bio">The less formal page</a></td></tr>
+          <tr><th data-i18n="pin5">About me</th><td><a href="https://nagy354.github.io/nagy-bio/" data-i18n="or_bio">A Japanese résumé form you can draw on</a></td></tr>
           <tr><th data-i18n="or_pdf">On paper</th><td><a href="#" id="print" data-i18n="or_pdf2">Print this, or save it as a PDF</a></td></tr>
         </tbody>
       </table>
@@ -574,7 +574,7 @@ const T = {
     x3w:"Jul 2022 sampai Agu 2026", x3t:"D4 Teknologi Rekayasa Komputer", x3d:"IPB University, Bogor. IPK 3,53 dari 4,00, cum laude.",
     s7:"Keahlian dan sertifikat", k1:"Hardware", k1d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360", k2:"Software", k3:"Server dan alat", k4d:"Deteksi objek dengan YOLOv8n, API model bahasa (Groq)", k5:"Jaringan", k5d:"Router MikroTik dan Cisco, tiga kursus CCNAv7 (2022 sampai 2024)", k6:"Bahasa", k6d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar sendiri setiap hari selama dua tahun)", k7:"Sertifikat", k7d:"Hardware Installation Supervisor, BNSP (Oktober 2026). JLPT N2 (Juli 2026) dan N3 (Juli 2025). Kaggle Learn: Intro to Deep Learning, Computer Vision (Desember 2026).",
     s71:"Proyek kelompok di kampus", c1:"Deteksi dini kebakaran: turret dengan sensor api, gas, dan suhu yang mengirim notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya yang panelnya mengikuti matahari, dengan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai, dengan monitoring IoT", c4:"Aplikasi dan situs web agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan buzzer",
-    s8:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Halaman yang lebih santai", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
+    s8:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Formulir riwayat hidup ala Jepang yang bisa dicoret-coret", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
     s9:"Riwayat revisi", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
   },
   ja: {
@@ -636,7 +636,7 @@ const T = {
     x3w:"2022年7月〜2026年8月", x3t:"応用科学学士（D4）コンピュータ工学技術学科", x3d:"IPB大学、ボゴール。GPA 3.53/4.00、優等。",
     s7:"スキルと資格", k1:"ハードウェア", k1d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360", k2:"ソフトウェア", k3:"サーバー・ツール", k4d:"YOLOv8nによる物体検出、LLMのAPI（Groq）", k5:"ネットワーク", k5d:"MikroTikとCiscoのルーター、CCNAv7の講座3つ（2022〜2024年）", k6:"言語", k6d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）", k7:"資格・講座", k7d:"Hardware Installation Supervisor、BNSP（2026年10月）。日本語能力試験N2（2026年7月）、N3（2025年7月）。Kaggle Learn：Intro to Deep Learning、Computer Vision（2026年12月）。",
     s71:"大学のグループプロジェクト", c1:"火災の早期検知：炎・ガス・温度センサー付きの旋回台とTelegram通知", c2:"SoltharinE：パネルが太陽を追いかける充電ステーション（IoT監視つき）", c3:"Hallent：唐辛子畑の自動農薬散布機（IoT監視つき）", c4:"旅行代理店のアプリとWebサイト（CodeIgniter、Android Studio）", c5:"ブザー付きの心拍センサー",
-    s8:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"もっと気軽な自己紹介ページ", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
+    s8:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"ペンで落書きできる履歴書", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
     s9:"改訂履歴", rv4:"2026年12月23日　データシートの形に作り直し。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
   }
 };
