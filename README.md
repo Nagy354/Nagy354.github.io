@@ -2,7 +2,7 @@
 
 *Built December 2026*
 
-My portfolio: final project, personal projects, experience, skills and a few drawings, in English, Indonesian and Japanese.
+My portfolio: final project, personal projects, experience, skills, and my drawings, drum covers and osu! maps, in English, Indonesian and Japanese.
 
 **Live:** https://nagy354.github.io
 
@@ -11,10 +11,11 @@ It's laid out as a component datasheet lying on the green perfboard my final pro
 ## Files
 
 - `index.html`: the whole page, plain HTML, CSS and JavaScript with no build step
-- `assets/`: pictures and the demo video
+- `assets/`: pictures, the demo video, the speed draws (`drawing-*.mp4`) and the osu! maps (`osu-*.mp4`, recorded with [danser](https://github.com/Wieku/danser-go))
 
 ## Editing
 
 - English text lives in the HTML. Every piece has a `data-i18n` key, and the Indonesian and Japanese versions are in `T` near the bottom of the file under the same key.
+- A new drum cover is one row in section 8.2. A new osu! map is one row in section 8.3 plus a video and a picture with the same name in `assets/`; the player picks both up from the link.
 - A new project is one `<article class="part">` plus its keys in `T.id` and `T.ja`.
 - After an update, add a line to the revision history (section 10) and change the date code on the chip: two digits for the year, two for the week.

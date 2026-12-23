@@ -100,6 +100,21 @@
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; align-items: start; }
   .row { display: flex; gap: 18px; align-items: flex-start; }
   .four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 18px; }
+  .sd { display: block; position: relative; }
+  .sd::before, .sd::after { content: ""; position: absolute; left: 0; bottom: 0; width: 38px; height: 38px; background: #000; }
+  .sd::after { background: #fff; clip-path: polygon(14px 10px, 28px 19px, 14px 28px); }
+  .sd:hover::before, .sd:focus-visible::before { background: var(--blue); }
+  small { display: block; font-size: 13px; font-weight: 400; line-height: 1.4; white-space: pre-line; }
+  dialog { border: 0; padding: 0; background: #fff; width: min(94vw, 720px, (94vh - 74px) * 2 / 3); min-width: 280px; }
+  dialog::backdrop { background: rgba(0, 0, 0, .8); }
+  dialog video { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; background: #fff; }
+  dialog p { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0; padding: 9px 12px; font-size: 13.500px; border-top: 1px solid #000; }
+  dialog b { flex: 1 1 130px; line-height: 1.35; }
+  dialog button { font: 700 14px/1.2 var(--face); background: #000; color: #fff; border: 0; padding: 9px 14px; cursor: pointer; }
+  .osu video { background: #000; aspect-ratio: 16 / 9; }
+  .maps tbody th, .maps thead th { white-space: normal; }
+  .maps .on > * { background: var(--head); }
+  .maps span { white-space: nowrap; }
 
   /* timing diagram */
   .timing { border: 1px solid #000; }
@@ -140,6 +155,7 @@
     .part { gap: 12px; }
     .row { gap: 10px; }
     .four { grid-template-columns: 1fr 1fr; gap: 0 10px; }
+    .maps .w { display: none; }
     h1 { font-size: 28px; } .role { font-size: 17px; }
     .board { height: 300px; }
     .chip { top: 80px; width: 360px; margin-left: -180px; }
@@ -168,7 +184,7 @@
     .sheet { padding: 0; margin: 0 0 18px; max-width: none; } .sheet + .sheet .run { display: none; } #projects { break-before: page; }
     .part, figure, tr, .blocks, .timing { break-inside: avoid; } h2, h3 { break-after: avoid; }
     .part { grid-template-columns: 210px 1fr; padding: 10px 0; } .part img { height: 118px; } .front, .pair { gap: 0 24px; }
-    video { display: none; } .po { display: block !important; } .small { max-width: 46%; } .small figure { margin: 0; } .foot { display: none; } .blocks { grid-template-columns: 1fr 26px 1.15fr 50px .9fr 50px 1.15fr 26px 1.1fr; font-size: 9pt; }
+    video, .osu, .sd::before, .sd::after { display: none; } .po { display: block !important; } .small { max-width: 46%; } .small figure { margin: 0; } .foot { display: none; } .blocks { grid-template-columns: 1fr 26px 1.15fr 50px .9fr 50px 1.15fr 26px 1.1fr; font-size: 9pt; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sw span::after { transition: none; } }
 </style>
@@ -216,6 +232,7 @@
         <li data-i18n="ft4">Two internships: an IoT dashboard and a Linux server</li>
         <li data-i18n="ft5">D4 in Computer Engineering Technology, IPB University, 2026, GPA 3.53 of 4.00</li>
         <li data-i18n="ft6">Seven personal projects you can open or download today</li>
+        <li><a href="#hobbies" data-i18n="ft7">Off the clock: draws, plays the drums and makes osu! maps</a></li>
       </ul>
       <h2><span class="no">2</span> <span data-i18n="s2">Applications</span></h2>
       <ul>
@@ -488,13 +505,50 @@
   <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. E, December 2026</span></div>
   <h2><span class="no">8</span> <span data-i18n="s8">Undocumented features</span></h2>
   <h3 style="margin-top:8px"><span class="no">8.1</span> <span data-i18n="s81">Drawing</span></h3>
-  <p data-i18n="dr_p">I set out to draw something every day in Clip Studio Paint and got to day 37. These four are my favorites. Open one to see all of it.</p>
+  <p data-i18n="dr_p">I set out to draw something every day in Clip Studio Paint and got to day 37. These four are my favorites. Open one to watch it being drawn.</p>
   <div class="four">
-    <figure><a href="assets/drawing-28.jpg"><img src="assets/drawing-28-small.jpg" width="520" height="520" alt="Drawing of a girl with pink twin tails reaching one big hand toward you" loading="lazy"></a><figcaption data-i18n="cap8">Figure 8. Day 28</figcaption></figure>
-    <figure><a href="assets/drawing-29.jpg"><img src="assets/drawing-29-small.jpg" width="520" height="520" alt="Drawing of an elf with pale hair, a hat with white feathers and a black glove at her chin" loading="lazy"></a><figcaption data-i18n="cap9">Figure 9. Day 29</figcaption></figure>
-    <figure><a href="assets/drawing-30.jpg"><img src="assets/drawing-30-small.jpg" width="520" height="520" alt="Drawing of a girl with cat ears and long purple hair, next to the Japanese word nyan" loading="lazy"></a><figcaption data-i18n="cap10">Figure 10. Day 30.5</figcaption></figure>
-    <figure><a href="assets/drawing-37.jpg"><img src="assets/drawing-37-small.jpg" width="520" height="520" alt="Drawing of a girl with short dark blue hair taking a photo of herself in a mirror" loading="lazy"></a><figcaption data-i18n="cap11">Figure 11. Day 37</figcaption></figure>
+    <figure><a class="sd" href="assets/drawing-28.jpg"><img src="assets/drawing-28-small.jpg" width="520" height="520" alt="Drawing of a girl with pink twin tails reaching one big hand toward you" loading="lazy"></a><figcaption><span data-i18n="cap8">Figure 8. Day 28</span><small data-i18n="who28">Lala from To Love Ru</small></figcaption></figure>
+    <figure><a class="sd" href="assets/drawing-29.jpg"><img src="assets/drawing-29-small.jpg" width="520" height="520" alt="Drawing of a woman with pointed ears, pale hair, a hat with white feathers and a black glove at her chin" loading="lazy"></a><figcaption><span data-i18n="cap9">Figure 9. Day 29</span><small data-i18n="who29">Alice, Klee's mother, from Genshin Impact</small></figcaption></figure>
+    <figure><a class="sd" href="assets/drawing-30.jpg"><img src="assets/drawing-30-small.jpg" width="520" height="520" alt="Drawing of a girl with cat ears and long purple hair, next to the Japanese word nyan" loading="lazy"></a><figcaption><span data-i18n="cap10">Figure 10. Day 30.5</span><small data-i18n="who30">Fern from Frieren, with cat ears</small></figcaption></figure>
+    <figure><a class="sd" href="assets/drawing-37.jpg"><img src="assets/drawing-37-small.jpg" width="520" height="520" alt="Drawing of a girl with short dark blue hair taking a photo of herself in a mirror" loading="lazy"></a><figcaption><span data-i18n="cap11">Figure 11. Day 37</span><small data-i18n="who37">My own character, posed after @cguabinga</small></figcaption></figure>
   </div>
+  <h3><span class="no">8.2</span> <span data-i18n="s82">Drums</span></h3>
+  <div class="pair">
+    <figure><img src="assets/drums.jpg" width="1000" height="562" alt="Electronic drum kit in front of a green curtain, two drumsticks coming in from the right" loading="lazy"><figcaption data-i18n="cap12">Figure 12. My electronic kit, in the Catch Me cover</figcaption></figure>
+    <div>
+      <p data-i18n="dm_p">I've played the drums since I was a teenager. These are some of my covers.</p>
+      <table>
+        <thead><tr><th data-i18n="mh1">Song</th><th data-i18n="mh3">Video</th></tr></thead>
+        <tbody>
+          <tr><th>505<small>Arctic Monkeys</small></th><td><a href="https://drive.google.com/file/d/1-9TVmhYUcqhjw3hIjsRS0WNNq_h0WBeI/view" data-i18n="watch">Watch</a></td></tr>
+          <tr><th>Catch Me<small>THE ORAL CIGARETTES</small></th><td><a href="https://drive.google.com/file/d/1SMLUIhY78lASOCh2dm2Lg7hgN2L68NFM/view" data-i18n="watch">Watch</a></td></tr>
+          <tr><th>I Love You Bibeh<small>The Changcuters</small></th><td><a href="https://drive.google.com/file/d/1xupHL8jvpr7b7kntQW74CSsG-y5H0d6a/view" data-i18n="watch">Watch</a></td></tr>
+          <tr><th>Wind<small data-i18n="wn">Akeboshi, the first ending of Naruto</small></th><td><span data-i18n="soon">Coming soon</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h3><span class="no">8.3</span> <span data-i18n="s83">osu! maps</span></h3>
+  <p data-i18n="os_p">I also make maps for osu!, a rhythm game. A map is a level: every circle and slider is placed by hand to fit the song. I've uploaded 59 so far. In these videos a program called danser plays nine of them without a miss, so you can follow the patterns. The songs belong to their artists.</p>
+  <figure class="osu">
+    <video id="osu" controls preload="none" playsinline width="960" height="540" poster="assets/osu-unravel.jpg" src="assets/osu-unravel.mp4"></video>
+    <figcaption id="osucap">Figure 13. unravel, played by danser</figcaption>
+  </figure>
+  <table class="maps">
+    <thead><tr><th data-i18n="mh1">Song</th><th class="w" data-i18n="oh1">From</th><th class="w">BPM</th><th data-i18n="mh3">Video</th><th data-i18n="oh2">Page on osu!</th></tr></thead>
+    <tbody>
+          <tr class="on"><th><a href="assets/osu-unravel.mp4">unravel</a><small data-i18n="oa1">TK from Ling Tosite Sigure</small></th><td class="w" data-i18n="of1">Tokyo Ghoul</td><td class="w">135</td><td>0:51 <span data-i18n="chorus">last chorus</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1830568">fallen</a></td></tr>
+          <tr><th><a href="assets/osu-toosenbo.mp4" data-i18n="ot2">Toosenbo</a><small>wowaka</small></th><td class="w" data-i18n="of2">Hatsune Miku song</td><td class="w">222</td><td>1:57 <span data-i18n="whole">whole map</span></td><td><a href="https://osu.ppy.sh/beatmapsets/2149726">Extra_</a></td></tr>
+          <tr><th><a href="assets/osu-nameless-story.mp4">nameless story</a><small data-i18n="oa3">KISIDA KYODAN &amp; THE AKEBOSHI ROCKETS</small></th><td class="w" data-i18n="of3">A Certain Scientific Railgun T</td><td class="w">194</td><td>0:43 <span data-i18n="chorus">last chorus</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1348292">unnamed tale</a></td></tr>
+          <tr><th><a href="assets/osu-rising-rainbow.mp4" data-i18n="ot4">Rising Rainbow</a><small data-i18n="oa4">Misokkasu</small></th><td class="w" data-i18n="of4">Food Wars!</td><td class="w">195</td><td>1:31 <span data-i18n="whole">whole map</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1418912">Rain</a></td></tr>
+          <tr><th><a href="assets/osu-seishun.mp4" data-i18n="ot5">Seishun Seminar</a><small>Study</small></th><td class="w" data-i18n="of5">We Never Learn</td><td class="w">133</td><td>0:41 <span data-i18n="chorus">last chorus</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1548304">Adolescent</a></td></tr>
+          <tr><th><a href="assets/osu-amazing-break.mp4">AMAZING BREAK</a><small>TERRASPEX</small></th><td class="w" data-i18n="of6">Terra Formars</td><td class="w">145</td><td>1:33 <span data-i18n="whole">whole map</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1875152">SORROW</a></td></tr>
+          <tr><th><a href="assets/osu-sml.mp4" data-i18n="ot7">S.M.L</a><small data-i18n="oa7">Afilia Saga</small></th><td class="w" data-i18n="of7">NouCome</td><td class="w">200</td><td>0:47 <span data-i18n="chorus">last chorus</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1683002">Sweet Melty Love</a></td></tr>
+          <tr><th><a href="assets/osu-grow-slowly.mp4">Grow Slowly</a><small data-i18n="oa8">Iguchi Yuka</small></th><td class="w" data-i18n="of8">A Certain Scientific Railgun S</td><td class="w">157</td><td>1:31 <span data-i18n="whole">whole map</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1308498">Dream of tomorrow</a></td></tr>
+          <tr><th><a href="assets/osu-yowamushi.mp4" data-i18n="ot9">Yowamushi na Honoo</a><small>Dirty Old Men</small></th><td class="w" data-i18n="of9">Yowamushi Pedal</td><td class="w">202</td><td>1:29 <span data-i18n="whole">whole map</span></td><td><a href="https://osu.ppy.sh/beatmapsets/1893207">Flames</a></td></tr>
+    </tbody>
+  </table>
   <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="5">Page 5 of 6</span></div>
 </section>
 
@@ -518,7 +572,7 @@
       <h2><span class="no">10</span> <span data-i18n="s10">Revision history</span></h2>
       <table>
         <tbody>
-          <tr><td class="num">E</td><td data-i18n="rv5">23 December 2026. Added four of my drawings and updated the description of Nagy-Chan.</td></tr>
+          <tr><td class="num">E</td><td data-i18n="rv5">23 December 2026. Added section 8 with my drawings, drum covers and osu! maps. Updated the description of Nagy-Chan.</td></tr>
           <tr><td class="num">D</td><td data-i18n="rv4">23 December 2026. Redrawn as a datasheet, with new pictures of every project. Added the timing diagram you can try and the errata.</td></tr>
           <tr><td class="num">C</td><td data-i18n="rv3">23 December 2026. Corrected what I did in the Linux internship. Added WiFi Watchdog and Pairwise Ranker.</td></tr>
           <tr><td class="num">B</td><td data-i18n="rv2">6 December 2026. Added Chartbeat and Kitbeat.</td></tr>
@@ -530,6 +584,11 @@
   <div class="foot"><a href="mailto:elganegan@gmail.com?subject=Mistake%20on%20your%20site" data-i18n="fb">Found a mistake? Tell me</a><span class="pg" data-n="6">Page 6 of 6</span></div>
 </section>
 </main>
+
+<dialog id="sd" aria-labelledby="sdt">
+  <video controls muted loop playsinline width="720" height="1080"></video>
+  <p><b id="sdt"></b><a href="assets/drawing-37.jpg" data-i18n="dr_full">Full size</a><button type="button" data-i18n="dr_close">Close</button></p>
+</dialog>
 
 <script>
 const T = {
@@ -592,9 +651,10 @@ const T = {
     x3w:"Jul 2022 sampai Agu 2026", x3t:"D4 Teknologi Rekayasa Komputer", x3d:"IPB University, Bogor. IPK 3,53 dari 4,00, cum laude.",
     s7:"Keahlian dan sertifikat", k1:"Hardware", k1d:"ESP32, Arduino (C++), sensor, perakitan rangkaian, Fusion 360", k2:"Software", k3:"Server dan alat", k4d:"Deteksi objek dengan YOLOv8n, API model bahasa (Groq)", k5:"Jaringan", k5d:"Router MikroTik dan Cisco, tiga kursus CCNAv7 (2022 sampai 2024)", k6:"Bahasa", k6d:"Indonesia (bahasa ibu), Inggris, Jepang (JLPT N2, belajar sendiri setiap hari selama dua tahun)", k7:"Sertifikat", k7d:"Hardware Installation Supervisor, BNSP (Oktober 2026). JLPT N2 (Juli 2026) dan N3 (Juli 2025). Kaggle Learn: Intro to Deep Learning, Computer Vision (Desember 2026).",
     s71:"Proyek kelompok di kampus", c1:"Deteksi dini kebakaran: turret dengan sensor api, gas, dan suhu yang mengirim notifikasi Telegram", c2:"SoltharinE: stasiun pengisian tenaga surya yang panelnya mengikuti matahari, dengan monitoring IoT", c3:"Hallent: penyemprot pestisida otomatis untuk tanaman cabai, dengan monitoring IoT", c4:"Aplikasi dan situs web agen perjalanan (CodeIgniter, Android Studio)", c5:"Sensor detak jantung dengan buzzer",
-    s8:"Fitur yang tidak tercantum", s81:"Menggambar", dr_p:"Saya bertekad menggambar setiap hari di Clip Studio Paint, dan sampai di hari ke-37. Empat ini favorit saya. Buka salah satu untuk melihat seluruh gambarnya.", cap8:"Gambar 8. Hari ke-28", cap9:"Gambar 9. Hari ke-29", cap10:"Gambar 10. Hari ke-30,5", cap11:"Gambar 11. Hari ke-37",
+    s8:"Fitur yang tidak tercantum", s81:"Menggambar", dr_p:"Saya bertekad menggambar setiap hari di Clip Studio Paint, dan sampai di hari ke-37. Empat ini favorit saya. Buka salah satu untuk melihat proses menggambarnya.", cap8:"Gambar 8. Hari ke-28", cap9:"Gambar 9. Hari ke-29", cap10:"Gambar 10. Hari ke-30,5", cap11:"Gambar 11. Hari ke-37",
+    who28:"Lala dari To Love Ru", who29:"Alice, ibunya Klee, dari Genshin Impact", who30:"Fern dari Frieren, dengan telinga kucing", who37:"Karakter saya sendiri, posenya mengacu pada @cguabinga", s82:"Drum", cap12:"Gambar 12. Drum elektrik saya, di cover Catch Me", dm_p:"Saya bermain drum sejak remaja. Ini beberapa cover saya.", mh1:"Lagu", mh3:"Video", wn:"Akeboshi, ending pertama Naruto", watch:"Tonton", soon:"Segera", oa1:"TK from Ling Tosite Sigure", of1:"Tokyo Ghoul", ot2:"Toosenbo", of2:"Hatsune Miku song", oa3:"KISIDA KYODAN & THE AKEBOSHI ROCKETS", of3:"A Certain Scientific Railgun T", ot4:"Rising Rainbow", oa4:"Misokkasu", of4:"Food Wars!", ot5:"Seishun Seminar", of5:"We Never Learn", of6:"Terra Formars", ot7:"S.M.L", oa7:"Afilia Saga", of7:"NouCome", oa8:"Iguchi Yuka", of8:"A Certain Scientific Railgun S", ot9:"Yowamushi na Honoo", of9:"Yowamushi Pedal", s83:"Map osu!", os_p:"Saya juga membuat map untuk osu!, sebuah game ritme. Map adalah levelnya: setiap lingkaran dan slider saya letakkan dengan tangan supaya pas dengan lagunya. Sejauh ini sudah 59 yang saya unggah. Di video ini, program bernama danser memainkan sembilan di antaranya tanpa miss, supaya polanya mudah diikuti. Hak atas lagunya milik para artisnya.", cap13:"Gambar 13. #, dimainkan oleh danser", oh1:"Dari", oh2:"Halaman di osu!", whole:"seluruh map", chorus:"reff terakhir", dr_full:"Ukuran penuh", dr_close:"Tutup", ft7:"Di luar jam kerja: menggambar, bermain drum, dan membuat map osu!",
     s9:"Informasi pemesanan", or_p:"Stok tinggal satu. Untuk pekerjaan, proyek, atau pertanyaan, silakan tulis dalam bahasa Indonesia, Inggris, atau Jepang.", or_bio:"Formulir riwayat hidup ala Jepang yang bisa dicoret-coret", or_pdf:"Di kertas", or_pdf2:"Cetak, atau simpan sebagai PDF",
-    s10:"Riwayat revisi", rv5:"23 Desember 2026. Menambahkan empat gambar saya dan memperbarui deskripsi Nagy-Chan.", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet, dengan gambar baru untuk semua proyek. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
+    s10:"Riwayat revisi", rv5:"23 Desember 2026. Menambahkan bagian 8 dengan gambar, cover drum, dan map osu! saya. Memperbarui deskripsi Nagy-Chan.", rv4:"23 Desember 2026. Digambar ulang sebagai datasheet, dengan gambar baru untuk semua proyek. Menambahkan diagram waktu yang bisa dicoba dan errata.", rv3:"23 Desember 2026. Memperbaiki bagian saya di magang Linux. Menambahkan WiFi Watchdog dan Pairwise Ranker.", rv2:"6 Desember 2026. Menambahkan Chartbeat dan Kitbeat.", rv1:"6 Desember 2026. Versi pertama, dalam tiga bahasa."
   },
   ja: {
     skip:"本文へ", pin1:"卒業研究", pin2:"プロジェクト", pin3:"経験", pin4:"スキル", pin5:"自己紹介", pin6:"メール",
@@ -655,12 +715,13 @@ const T = {
     x3w:"2022年7月〜2026年8月", x3t:"応用科学学士（D4）コンピュータ工学技術学科", x3d:"IPB大学、ボゴール。GPA 3.53/4.00、優等。",
     s7:"スキルと資格", k1:"ハードウェア", k1d:"ESP32、Arduino（C++）、センサー、回路の組み立て、Fusion 360", k2:"ソフトウェア", k3:"サーバー・ツール", k4d:"YOLOv8nによる物体検出、LLMのAPI（Groq）", k5:"ネットワーク", k5d:"MikroTikとCiscoのルーター、CCNAv7の講座3つ（2022〜2024年）", k6:"言語", k6d:"インドネシア語（母語）、英語、日本語（N2、2年間毎日独学）", k7:"資格・講座", k7d:"Hardware Installation Supervisor、BNSP（2026年10月）。日本語能力試験N2（2026年7月）、N3（2025年7月）。Kaggle Learn：Intro to Deep Learning、Computer Vision（2026年12月）。",
     s71:"大学のグループプロジェクト", c1:"火災の早期検知：炎・ガス・温度センサー付きの旋回台とTelegram通知", c2:"SoltharinE：パネルが太陽を追いかける充電ステーション（IoT監視つき）", c3:"Hallent：唐辛子畑の自動農薬散布機（IoT監視つき）", c4:"旅行代理店のアプリとWebサイト（CodeIgniter、Android Studio）", c5:"ブザー付きの心拍センサー",
-    s8:"仕様書にない機能", s81:"イラスト", dr_p:"Clip Studio Paintで毎日1枚描くことに挑戦し、37日目まで続けました。特に気に入っている4枚です。開くと全体が見られます。", cap8:"図8　28日目", cap9:"図9　29日目", cap10:"図10　30.5日目", cap11:"図11　37日目",
+    s8:"仕様書にない機能", s81:"イラスト", dr_p:"Clip Studio Paintで毎日1枚描くことに挑戦し、37日目まで続けました。特に気に入っている4枚です。開くと、描いている様子が見られます。", cap8:"図8　28日目", cap9:"図9　29日目", cap10:"図10　30.5日目", cap11:"図11　37日目",
+    who28:"『To LOVEる』のララ", who29:"『原神』のアリス（クレーの母）", who30:"『葬送のフリーレン』のフェルン\n（猫耳）", who37:"オリジナルキャラクター\n（ポーズ参考：@cguabinga）", s82:"ドラム", cap12:"図12　自分の電子ドラム（Catch Meのカバーから）", dm_p:"10代からドラムを叩いています。カバーの一部です。", mh1:"曲", mh3:"動画", wn:"Akeboshi（『NARUTO』の最初のエンディング）", watch:"見る", soon:"準備中", oa1:"TK from 凛として時雨", of1:"東京喰種トーキョーグール", ot2:"とおせんぼ", of2:"初音ミクの楽曲", oa3:"岸田教団＆THE明星ロケッツ", of3:"とある科学の超電磁砲T", ot4:"ライジングレインボウ", oa4:"ミソッカス", of4:"食戟のソーマ", ot5:"セイシュンゼミナール", of5:"ぼくたちは勉強ができない", of6:"テラフォーマーズ", ot7:"S・M・L☆", oa7:"アフィリア・サーガ", of7:"俺の脳内選択肢が、学園ラブコメを全力で邪魔している", oa8:"井口裕香", of8:"とある科学の超電磁砲S", ot9:"弱虫な炎", of9:"弱虫ペダル", s83:"osu!の譜面", os_p:"リズムゲーム「osu!」の譜面（マップ）も作っています。丸やスライダーを一つずつ、曲に合わせて手で置いていきます。これまでに59個を公開しました。動画では、そのうちの9つを、danserというプログラムがミスなしで自動プレイしています。配置の流れに注目してください。曲の権利は各アーティストにあります。", cap13:"図13　#（danserによる自動プレイ）", oh1:"作品", oh2:"osu!のページ", whole:"全体", chorus:"最後のサビ", dr_full:"大きい画像", dr_close:"閉じる", ft7:"趣味はイラスト、ドラム、osu!の譜面づくり",
     s9:"ご注文について", or_p:"在庫は1名です。お仕事、プロジェクト、ご質問など、日本語・英語・インドネシア語でご連絡ください。", or_bio:"ペンで落書きできる履歴書", or_pdf:"紙で", or_pdf2:"印刷、またはPDFで保存",
-    s10:"改訂履歴", rv5:"2026年12月23日　イラスト4枚を追加。Nagy-Chanの説明を更新。", rv4:"2026年12月23日　データシートの形に作り直し、各プロジェクトの画像を更新。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
+    s10:"改訂履歴", rv5:"2026年12月23日　セクション8（イラスト、ドラムのカバー、osu!の譜面）を追加。Nagy-Chanの説明を更新。", rv4:"2026年12月23日　データシートの形に作り直し、各プロジェクトの画像を更新。試せるタイミングチャートとエラッタを追加。", rv3:"2026年12月23日　Linuxインターンの担当内容を訂正。WiFi WatchdogとPairwise Rankerを追加。", rv2:"2026年12月6日　ChartbeatとKitbeatを追加。", rv1:"2026年12月6日　初版（3言語）。"
   }
 };
-const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", pg:"Page # of 6" };
+const EN = { st0:"Example: one person walks past, then another one stays.", st1:"Someone is there: # s", st2:"12 seconds reached. Photo taken and sent to the cloud.", st3:"The AI found a person. Telegram alert sent.", st4:"Left after # s. No photo, no alert.", st5:"Gone. The photo is still being checked.", cap13:"Figure 13. #, played by danser", pg:"Page # of 6" };
 let lang = 'en';
 const tr = (k, n) => ((T[lang] && T[lang][k]) || EN[k]).replace('#', n);
 
@@ -678,7 +739,7 @@ function setLang(l) {
   document.documentElement.lang = l;
   document.querySelectorAll('.sw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   try { localStorage.setItem('lang', l); } catch (e) {}
-  timing.relabel();
+  timing.relabel(); osuCaption();
 }
 
 /* timing diagram: the firmware's rules, sped up */
@@ -772,6 +833,31 @@ const timing = (() => {
   example();
   return { relabel() { say(...said); draw(); } };
 })();
+
+/* drawings: open the speed draw in a window (without JavaScript the link shows the drawing) */
+const sd = document.getElementById('sd'), sdv = sd.querySelector('video'), plain = e => !(e.ctrlKey || e.metaKey || e.shiftKey);
+document.querySelectorAll('a.sd').forEach(a => a.addEventListener('click', e => {
+  if (!plain(e) || !sd.showModal) return;
+  e.preventDefault();
+  sdv.poster = a.href; sdv.src = a.href.replace('.jpg', '.mp4'); sd.querySelector('a').href = a.href;
+  sd.querySelector('b').textContent = [...a.nextElementSibling.children].map(n => n.textContent).join(' / ');
+  sd.showModal(); sdv.play().catch(() => {});
+}));
+sd.querySelector('button').addEventListener('click', () => sd.close());
+sd.addEventListener('click', e => { if (e.target === sd) sd.close(); });
+sd.addEventListener('close', () => { sdv.pause(); sdv.removeAttribute('src'); sdv.load(); });
+
+/* osu! maps: every song plays in the one player above the table */
+const osu = document.getElementById('osu'), maps = [...document.querySelectorAll('.maps tbody tr')];
+osu.volume = .6;
+function osuCaption() { document.getElementById('osucap').textContent = tr('cap13', document.querySelector('.maps .on a').textContent); }
+maps.forEach(row => row.querySelector('a').addEventListener('click', function (e) {
+  if (!plain(e)) return;
+  e.preventDefault();
+  maps.forEach(r => r.classList.toggle('on', r === row));
+  osu.poster = this.href.replace('.mp4', '.jpg'); osu.src = this.href; osuCaption(); osu.play().catch(() => {});
+  osu.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}));
 
 document.querySelectorAll('.sw button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 let start = '';
