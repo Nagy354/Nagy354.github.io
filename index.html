@@ -165,7 +165,7 @@
     .sheet { padding: 0; margin: 0 0 18px; max-width: none; } #final, #projects, #experience, #contact { break-before: page; }
     .part, figure, tr, .blocks, .timing { break-inside: avoid; } h2, h3 { break-after: avoid; }
     .part { grid-template-columns: 210px 1fr; padding: 10px 0; } .part img { height: 118px; } .front, .pair { gap: 0 24px; }
-    video { display: none; } .po { display: block !important; } .foot { display: none; } .blocks { grid-template-columns: 1fr 26px 1.15fr 50px .9fr 50px 1.15fr 26px 1.1fr; font-size: 9pt; }
+    video { display: none; } .po { display: block !important; } .small { max-width: 58%; } .foot { display: none; } .blocks { grid-template-columns: 1fr 26px 1.15fr 50px .9fr 50px 1.15fr 26px 1.1fr; font-size: 9pt; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sw span::after { transition: none; } }
 </style>
@@ -332,7 +332,7 @@
 
   <h3><span class="no">4.6</span> <span data-i18n="s46">What I did</span></h3>
   <p data-i18n="did">The circuit, the 3D-printed case, the firmware, the cloud service and all 95 trials. The dashboard is my module in a platform I share with teammates.</p>
-  <div class="row">
+  <div class="row small">
     <figure style="flex:1.872"><img src="assets/case-design-fusion360.jpg" width="863" height="461" alt="3D model of the case in Fusion 360" loading="lazy"><figcaption data-i18n="cap6">Figure 6. The case in Fusion 360, printed in PLA</figcaption></figure>
     <figure style="flex:.7925"><img src="assets/telegram-alert.jpg" width="718" height="906" alt="Telegram alert with a photo of a person and the time" loading="lazy"><figcaption data-i18n="cap7">Figure 7. An alert</figcaption></figure>
   </div>
