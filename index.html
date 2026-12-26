@@ -178,6 +178,15 @@
     .wire::after { left: 14px; right: auto; top: 25px; border: 6px solid transparent; border-bottom: 0; border-top: 9px solid #000; }
     .part img { height: auto; max-height: 230px; }
   }
+  /* on a phone the dates stand above the text, so the text gets the whole width */
+  @media screen and (max-width: 560px) {
+    .when thead { display: none; }
+    .when tbody, .when tr, .when td { display: block; }
+    .when tr { border-top: 1px solid var(--hair); padding: 8px 0 9px; }
+    .when tr:first-child { border-top: 0; }
+    .when td { border: 0; padding: 0 6px; }
+    .when td.num { font-weight: 400; color: var(--soft); margin-bottom: 1px; }
+  }
   @media (max-width: 358px) { .chip { width: 316px; margin-left: -158px; } .chip ol { width: 116px; } .chip .body { left: 116px; width: 84px; } .chip .body b { font-size: 14px; } .chip .body::before { left: 29px; } .chip a { font-size: 13px; } .chip i { width: 22px; } .chip .t { padding: 1px 3px; } }
   @media print {
     body { background: none; font-size: 10.500pt; } .board, .rows, .timing .ctl { display: none; }
@@ -477,7 +486,7 @@
 <section class="sheet" id="experience">
   <div class="run"><b>NAGY354</b><span data-i18n="rev">Rev. F, December 2026</span></div>
   <h2><span class="no">6</span> <span data-i18n="s6">Experience and education</span></h2>
-  <table>
+  <table class="when">
     <thead><tr><th data-i18n="xh1">When</th><th data-i18n="xh2">What</th></tr></thead>
     <tbody>
       <tr><td class="num" data-i18n="x1w">Aug to Dec 2025</td><td><b data-i18n="x1t">IoT Engineer Intern</b><br><span data-i18n="x1o">PT Synergy Dua Kawan Sejati, South Jakarta</span><br><span data-i18n="x1d">Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</span></td></tr>
